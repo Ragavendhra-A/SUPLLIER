@@ -1,0 +1,2001 @@
+Supplier,Material,Unit Cost,Quality,Density,Delivery Days,Service Rating,Reliability,Experience (Years),Approval Status,Score
+Delta Corp,plastic,60.5,8.3,2.71,13,2,7,15,Approved with Deviation,5.86
+Gamma Industries,rubber,54.18,5.7,7.89,22,3,3,13,Approved,4.24
+Alpha Supplies,aluminum,86.5,2,1.21,29,9,4,2,Not Approved,2.77
+Beta Traders,plastic,65.79,5.3,1.37,6,10,9,17,Approved with Deviation,7.3
+Beta Traders,plastic,43.69,7.8,4.4,22,1,3,19,Approved,4.96
+Alpha Supplies,aluminum,31.44,8.2,3.07,28,6,1,9,Approved with Deviation,4.53
+Epsilon Ltd,steel,28.43,9.5,3.59,30,5,8,4,Not Approved,5.22
+Delta Corp,glass,32.67,2.7,2.46,26,8,8,12,Approved with Deviation,5.12
+Gamma Industries,copper,61.39,8.9,6.32,24,3,8,8,Approved with Deviation,5.01
+Alpha Supplies,copper,51.61,7.8,7.82,7,5,4,19,Not Approved,6.59
+Gamma Industries,plastic,15.78,6.6,4.36,30,5,3,13,Not Approved,4.76
+Delta Corp,rubber,15.1,9.2,1.66,6,2,1,13,Approved,6.14
+Beta Traders,rubber,79.89,5.2,5.85,25,7,7,10,Approved with Deviation,4.52
+Beta Traders,plastic,25.23,2,5.48,1,2,1,15,Approved with Deviation,5.03
+Beta Traders,glass,27.56,4,7.91,24,10,10,3,Approved,5.51
+Beta Traders,rubber,75.61,2.1,5.44,9,8,7,4,Approved,4.74
+Epsilon Ltd,plastic,72.03,2.5,3.39,3,5,6,10,Approved,5.12
+Gamma Industries,rubber,53.54,9.5,4.42,18,1,8,7,Approved with Deviation,5.27
+Beta Traders,aluminum,97.47,7,4.37,14,2,1,1,Not Approved,3.03
+Epsilon Ltd,steel,19.44,7,4.52,30,2,3,13,Not Approved,4.33
+Delta Corp,plastic,72.37,9.3,5.39,4,7,7,8,Approved with Deviation,6.71
+Beta Traders,glass,87.57,9.3,2.24,17,9,3,13,Not Approved,5.69
+Epsilon Ltd,rubber,80.29,9.6,4.24,17,6,8,3,Not Approved,5.41
+Epsilon Ltd,rubber,17.08,8.2,2.99,15,7,10,9,Approved,7.11
+Gamma Industries,aluminum,92.12,4.6,4.23,29,3,2,5,Approved,2.23
+Epsilon Ltd,copper,90.43,6.6,5.75,7,6,4,15,Approved with Deviation,5.62
+Beta Traders,steel,66.24,4.1,6.11,27,3,9,20,Not Approved,4.83
+Delta Corp,rubber,44.31,3,7.07,24,6,3,8,Not Approved,3.79
+Beta Traders,copper,49.93,8.9,6.04,6,10,7,10,Approved with Deviation,7.43
+Alpha Supplies,plastic,21.28,3,2.3,15,8,3,20,Approved with Deviation,5.93
+Epsilon Ltd,aluminum,81.83,9.5,5.87,4,2,3,16,Approved,5.86
+Delta Corp,steel,95.24,2,7.36,28,7,8,8,Not Approved,3.45
+Gamma Industries,steel,54.88,4.1,1.23,19,6,5,16,Not Approved,5.08
+Epsilon Ltd,glass,24.31,6.5,7.65,5,10,10,7,Approved with Deviation,7.63
+Epsilon Ltd,aluminum,98.83,1.7,7.87,30,9,3,11,Approved,2.98
+Beta Traders,copper,96.3,8.9,1.78,29,7,8,18,Approved with Deviation,5.5
+Epsilon Ltd,glass,83.79,5.3,5.31,11,3,2,9,Approved,3.99
+Beta Traders,plastic,83.9,1.6,7.62,26,1,1,12,Not Approved,2.03
+Epsilon Ltd,copper,85.62,4.3,5.24,12,3,9,2,Not Approved,4.23
+Alpha Supplies,rubber,12.05,6.8,1.22,24,5,1,16,Approved with Deviation,5.18
+Delta Corp,glass,62.99,4.3,1.1,14,3,1,12,Approved,3.98
+Delta Corp,plastic,61.16,7.7,5.05,20,3,6,3,Approved with Deviation,4.36
+Gamma Industries,glass,39.46,6,7.14,17,2,5,19,Not Approved,5.45
+Epsilon Ltd,glass,46.5,6.6,6.7,15,10,8,10,Approved with Deviation,6.57
+Gamma Industries,glass,63.86,7.8,5.11,7,4,5,17,Approved with Deviation,6.26
+Gamma Industries,glass,90.54,9.7,2.42,30,7,1,7,Approved with Deviation,3.81
+Alpha Supplies,glass,28.49,1.6,5.09,4,9,6,5,Approved with Deviation,5.75
+Alpha Supplies,aluminum,26.51,8.6,3.61,28,10,5,4,Approved,5.51
+Alpha Supplies,steel,96.92,9.6,6.46,2,6,9,8,Approved,6.68
+Alpha Supplies,rubber,51,6.6,1.79,19,10,6,18,Approved with Deviation,6.54
+Delta Corp,steel,40.38,2.7,5.6,15,6,3,14,Approved with Deviation,4.83
+Delta Corp,copper,87.06,2.6,2.9,5,10,6,2,Approved,4.93
+Beta Traders,rubber,29.27,4.3,0.74,18,9,1,4,Approved with Deviation,4.52
+Epsilon Ltd,steel,77.24,2,6.84,26,6,10,4,Not Approved,3.71
+Epsilon Ltd,glass,43.65,8.2,4.82,22,1,1,8,Approved,3.92
+Gamma Industries,aluminum,66.21,3.3,7.22,4,9,1,15,Approved with Deviation,5.53
+Delta Corp,glass,61.01,2.1,4.5,27,1,3,9,Approved,2.48
+Epsilon Ltd,steel,93.69,1.8,6.52,10,8,5,17,Approved with Deviation,5.01
+Alpha Supplies,steel,78.81,3.4,4.3,14,1,9,1,Not Approved,3.64
+Alpha Supplies,plastic,24.23,7.4,2.41,26,10,6,5,Not Approved,5.66
+Beta Traders,rubber,11.46,1.6,2,13,2,10,12,Approved with Deviation,5.48
+Gamma Industries,steel,55.58,7.6,2.05,20,6,7,3,Approved,5.03
+Beta Traders,steel,63.66,8.2,0.74,21,1,10,1,Not Approved,4.51
+Gamma Industries,steel,63.88,8.4,4.44,11,8,6,6,Not Approved,6.04
+Epsilon Ltd,plastic,30.75,8.6,0.58,9,3,9,7,Not Approved,6.48
+Beta Traders,steel,46.73,5,4.79,7,3,10,9,Not Approved,5.96
+Gamma Industries,plastic,33.11,6.4,4.5,28,4,4,19,Approved,5.04
+Epsilon Ltd,rubber,35.13,9.3,0.59,6,5,8,17,Approved with Deviation,7.66
+Beta Traders,plastic,86.03,6.5,4.74,18,1,7,11,Approved,4.33
+Delta Corp,rubber,47.09,3.5,6.14,5,5,5,7,Not Approved,5.19
+Beta Traders,steel,40.66,5.8,4.72,30,7,6,4,Not Approved,4.3
+Epsilon Ltd,glass,81.04,5.7,6.74,8,4,4,18,Not Approved,5.44
+Delta Corp,copper,19.61,3.7,6.46,10,7,6,10,Not Approved,5.98
+Epsilon Ltd,copper,18.14,9.2,3.92,23,8,5,7,Not Approved,6.01
+Gamma Industries,plastic,78.86,6.9,4.29,3,5,8,5,Approved,5.82
+Delta Corp,plastic,26.56,7.1,6.39,29,3,6,4,Not Approved,4.24
+Alpha Supplies,plastic,37.17,8.8,3.65,19,6,6,19,Not Approved,6.66
+Delta Corp,plastic,94.28,4.8,5.73,27,2,6,3,Approved with Deviation,2.67
+Alpha Supplies,aluminum,38.18,2.5,2.09,19,7,5,12,Approved,4.86
+Epsilon Ltd,copper,56.21,9.2,0.69,20,1,9,5,Approved,5.04
+Alpha Supplies,plastic,16.35,1.5,2.57,27,10,4,9,Approved,4.53
+Epsilon Ltd,rubber,99.25,6.5,6.75,20,10,1,5,Approved,4
+Delta Corp,aluminum,49.85,5.7,3.76,2,2,6,19,Not Approved,6.38
+Alpha Supplies,aluminum,39.32,6.1,4.41,24,2,6,3,Not Approved,3.96
+Epsilon Ltd,glass,32.41,2.1,2.67,26,7,2,4,Approved with Deviation,3.35
+Epsilon Ltd,rubber,94.09,8,2.91,21,3,3,16,Not Approved,4.39
+Beta Traders,glass,73.69,4,6.32,16,9,9,2,Approved with Deviation,4.98
+Gamma Industries,aluminum,33.04,5.1,6.1,17,1,6,11,Approved with Deviation,4.77
+Delta Corp,copper,73.68,6.2,4.51,27,1,10,3,Approved,3.71
+Alpha Supplies,plastic,73.17,6.9,2.44,2,6,4,15,Not Approved,6.27
+Delta Corp,aluminum,17.14,4.4,5.23,12,7,3,8,Approved,5.42
+Delta Corp,glass,72.57,5.3,2.13,14,5,6,10,Approved,4.94
+Alpha Supplies,glass,19.76,7,6.44,18,8,8,10,Approved,6.55
+Epsilon Ltd,glass,33.26,6.6,3.23,27,1,10,20,Not Approved,5.67
+Alpha Supplies,glass,76.66,3.9,7.53,9,3,4,6,Approved,4.03
+Beta Traders,plastic,56.29,2.4,5.37,13,3,8,2,Approved,4.07
+Beta Traders,glass,65.95,9.2,5.05,21,6,7,11,Not Approved,5.73
+Delta Corp,plastic,85.42,3.2,1.84,5,8,1,20,Approved with Deviation,5.38
+Beta Traders,steel,12.44,8,7.33,19,3,6,15,Approved,6.12
+Beta Traders,glass,38.23,9.9,1.5,24,2,10,17,Approved with Deviation,6.38
+Beta Traders,glass,23.01,1,7.07,29,7,4,19,Not Approved,4.5
+Delta Corp,steel,71.43,5.8,3.87,13,7,2,9,Approved,4.75
+Gamma Industries,copper,19.6,7.4,7.46,20,10,7,14,Approved with Deviation,6.95
+Alpha Supplies,plastic,18.62,5.5,5.99,12,7,4,12,Approved,6.07
+Epsilon Ltd,aluminum,53.22,2.1,3,21,1,7,10,Approved with Deviation,3.67
+Epsilon Ltd,aluminum,29.97,6.7,7.68,17,10,9,9,Not Approved,6.78
+Gamma Industries,glass,24.96,6.5,6.15,6,3,1,11,Approved with Deviation,5.45
+Alpha Supplies,aluminum,81.51,9.1,2.03,27,8,9,7,Not Approved,5.37
+Beta Traders,steel,70.6,8.2,6.79,11,7,7,12,Not Approved,6.35
+Delta Corp,glass,37.37,4.9,6.46,3,2,3,17,Approved with Deviation,5.74
+Epsilon Ltd,copper,70.22,4.3,1.34,6,5,6,14,Approved with Deviation,5.61
+Beta Traders,plastic,59.21,4.4,5.42,18,2,5,7,Not Approved,3.87
+Delta Corp,rubber,59.26,4.5,4.37,1,4,8,18,Not Approved,6.59
+Alpha Supplies,rubber,62.64,1.8,2.05,19,1,3,13,Not Approved,3.23
+Epsilon Ltd,rubber,44.68,8.8,7.68,10,5,9,14,Approved with Deviation,7.07
+Alpha Supplies,glass,54.04,6.4,6.22,16,5,2,12,Approved,4.85
+Epsilon Ltd,rubber,79.24,3.6,1.4,6,4,1,11,Approved,4.21
+Alpha Supplies,copper,15.55,8.7,4.47,21,1,4,18,Not Approved,5.71
+Delta Corp,glass,74.23,5.7,1.32,2,4,9,10,Not Approved,6.09
+Beta Traders,aluminum,22.62,7.6,4.34,5,2,10,14,Approved with Deviation,7.2
+Beta Traders,aluminum,61.49,5.4,3.92,13,3,10,18,Approved with Deviation,6.09
+Alpha Supplies,plastic,18.18,4.2,1.93,8,1,9,2,Approved with Deviation,5.18
+Gamma Industries,copper,68.37,3.8,5.52,19,5,1,1,Approved,2.94
+Gamma Industries,copper,57.6,5.7,6.61,15,8,8,12,Approved,6.08
+Epsilon Ltd,plastic,97.19,1.3,7.01,10,1,3,2,Approved,2.39
+Alpha Supplies,copper,99.8,8.1,4.71,5,3,9,9,Not Approved,5.76
+Gamma Industries,rubber,13.98,8.9,1.1,19,2,10,16,Approved,6.8
+Gamma Industries,aluminum,11.29,4.8,5.96,3,6,2,15,Approved,6.42
+Delta Corp,copper,30.07,9.7,0.54,18,1,1,17,Approved,5.36
+Epsilon Ltd,rubber,71.37,7.6,6.91,16,5,9,18,Approved,6.33
+Beta Traders,aluminum,94.59,6.9,6.32,12,3,4,12,Approved with Deviation,4.61
+Delta Corp,copper,50.23,9.7,3.5,16,9,5,18,Not Approved,7.07
+Delta Corp,glass,73.01,5,0.95,8,4,6,19,Approved with Deviation,5.8
+Gamma Industries,aluminum,94.76,8.1,3.46,21,4,2,9,Not Approved,3.87
+Epsilon Ltd,glass,80.03,6.7,2.61,8,5,5,15,Approved with Deviation,5.73
+Alpha Supplies,rubber,42.6,4.5,1.71,15,4,6,3,Not Approved,4.49
+Beta Traders,rubber,53.54,7.3,3.14,27,5,9,5,Approved with Deviation,4.83
+Beta Traders,plastic,18.7,1.9,6.16,27,10,9,3,Approved with Deviation,4.87
+Gamma Industries,plastic,46.43,6.8,5.33,17,7,9,10,Approved,6.18
+Delta Corp,plastic,20.66,4.8,3.48,7,6,3,19,Approved,6.46
+Alpha Supplies,glass,92.6,8.5,2.57,4,2,3,1,Approved,4.37
+Gamma Industries,glass,77.21,3.5,3.54,20,10,3,8,Not Approved,4.26
+Beta Traders,plastic,70.47,7.8,2.95,22,7,5,1,Approved,4.41
+Beta Traders,glass,47.58,8.7,2.28,15,4,5,9,Not Approved,5.55
+Epsilon Ltd,glass,34.21,2.1,6.05,4,6,7,7,Approved with Deviation,5.62
+Epsilon Ltd,rubber,44.25,2.6,5.39,29,9,10,17,Not Approved,5.55
+Alpha Supplies,copper,46.22,6.8,1.61,29,5,3,20,Not Approved,4.93
+Epsilon Ltd,glass,65.32,5.6,5.49,2,10,4,7,Approved with Deviation,6.13
+Gamma Industries,aluminum,39.48,8.8,7.8,18,10,10,3,Not Approved,6.69
+Alpha Supplies,steel,53.73,6.3,7.89,10,4,6,19,Approved,6.21
+Epsilon Ltd,glass,97.32,6.7,3.19,24,5,2,13,Approved with Deviation,3.81
+Alpha Supplies,rubber,98.99,5.6,4.14,30,3,1,19,Not Approved,3.16
+Alpha Supplies,glass,91.03,5.8,6.38,25,10,8,16,Approved with Deviation,5.53
+Alpha Supplies,copper,74.93,6.6,5.59,3,3,1,3,Approved,4.32
+Alpha Supplies,steel,20.35,4.7,0.77,3,1,10,19,Not Approved,7.01
+Epsilon Ltd,steel,52.9,6.8,2.76,2,7,4,10,Approved,6.33
+Epsilon Ltd,glass,69.91,7.4,2.65,12,6,4,14,Not Approved,5.68
+Epsilon Ltd,copper,74.6,2,1.03,13,10,5,18,Approved,5.51
+Epsilon Ltd,glass,15.99,2.1,1.67,12,2,1,5,Not Approved,3.71
+Gamma Industries,aluminum,48.83,5.9,7.2,22,5,8,17,Not Approved,5.71
+Alpha Supplies,plastic,96.8,8.2,4.23,15,9,5,17,Approved with Deviation,6.06
+Gamma Industries,rubber,11.7,1.5,4.91,4,3,4,10,Approved with Deviation,5.16
+Epsilon Ltd,plastic,97.38,7.1,4.21,24,5,2,6,Approved with Deviation,3.36
+Epsilon Ltd,rubber,73.3,9.2,5.86,16,10,1,9,Approved,5.5
+Alpha Supplies,copper,48.07,7.1,2.83,2,10,7,4,Approved,6.92
+Beta Traders,copper,90.12,6.3,1.39,1,10,5,17,Not Approved,6.87
+Alpha Supplies,plastic,67.29,3.3,0.82,13,4,4,19,Not Approved,4.91
+Delta Corp,aluminum,13.76,5.2,6.05,29,3,4,14,Not Approved,4.5
+Gamma Industries,plastic,74.4,2.2,5.38,8,8,6,8,Approved,4.99
+Beta Traders,glass,63.97,7.6,3.33,2,2,10,4,Not Approved,6.03
+Epsilon Ltd,plastic,18.54,2.4,7.52,11,10,6,11,Not Approved,6.19
+Delta Corp,plastic,78.35,4.9,6.68,17,3,2,3,Approved,3.15
+Delta Corp,copper,95.35,9.3,4.26,5,10,10,7,Approved with Deviation,7.12
+Alpha Supplies,plastic,20.83,1.1,7.72,5,8,8,5,Approved with Deviation,5.85
+Alpha Supplies,steel,55.43,8.5,7.57,25,10,8,7,Approved,5.93
+Epsilon Ltd,copper,18.42,7.9,7.86,3,3,10,1,Approved,6.63
+Beta Traders,steel,12.15,8.6,2.5,15,8,3,19,Not Approved,7.11
+Beta Traders,aluminum,71.98,6.4,5.09,2,1,7,15,Approved,5.89
+Epsilon Ltd,rubber,98.56,4.6,3.23,3,8,1,1,Approved,4.17
+Beta Traders,steel,58.19,2.3,5.78,19,3,2,13,Not Approved,3.55
+Gamma Industries,aluminum,91.87,8.7,7.12,15,10,9,19,Approved with Deviation,7.14
+Epsilon Ltd,plastic,31.45,1.6,3.45,7,10,1,6,Not Approved,4.98
+Beta Traders,plastic,13.55,9.1,3.87,12,2,1,14,Approved with Deviation,5.82
+Gamma Industries,rubber,55.67,8.3,7.89,30,5,8,13,Approved,5.25
+Epsilon Ltd,steel,83.2,7,6.78,29,2,7,15,Approved with Deviation,4.19
+Epsilon Ltd,steel,33.62,7.6,1.3,9,10,1,13,Approved with Deviation,6.54
+Alpha Supplies,plastic,12.18,4.1,4.03,29,3,2,11,Approved,3.78
+Beta Traders,aluminum,83.18,5.2,2.91,3,4,2,2,Approved with Deviation,4.14
+Gamma Industries,rubber,56.39,6.4,5.86,18,3,9,2,Approved with Deviation,4.68
+Epsilon Ltd,glass,29.39,4.6,5.64,5,3,2,18,Approved with Deviation,5.75
+Beta Traders,rubber,31.51,5.2,4.86,29,8,6,9,Not Approved,4.91
+Beta Traders,plastic,64.18,6.6,5.17,23,1,8,4,Approved with Deviation,3.97
+Alpha Supplies,copper,29.92,6.2,3.38,6,5,3,6,Approved,5.54
+Delta Corp,steel,15.68,1.4,0.66,17,9,4,5,Approved,4.74
+Beta Traders,rubber,57.71,8.8,5.92,28,4,10,5,Not Approved,5
+Delta Corp,copper,18.93,7.5,7.8,6,6,5,1,Approved with Deviation,6.04
+Beta Traders,glass,82.57,3.4,5.12,16,2,7,4,Approved,3.52
+Delta Corp,rubber,51.55,6.7,5.89,23,3,1,13,Approved,4.11
+Epsilon Ltd,glass,83.76,5.5,5.89,25,3,2,10,Approved with Deviation,3.18
+Delta Corp,copper,84.14,3.9,4.66,4,7,4,11,Approved,5.23
+Gamma Industries,glass,33.01,7.1,7.79,28,6,9,11,Approved,5.63
+Beta Traders,rubber,19.54,4.9,3,6,7,5,16,Approved with Deviation,6.79
+Alpha Supplies,aluminum,78.92,2,4.89,18,2,5,3,Not Approved,2.79
+Epsilon Ltd,steel,79.06,8.9,4.76,2,10,1,20,Approved with Deviation,7.11
+Alpha Supplies,plastic,55.55,1.1,7.91,4,5,8,17,Not Approved,5.85
+Beta Traders,copper,25.57,3.2,0.57,20,8,6,3,Not Approved,4.75
+Delta Corp,copper,97.54,6.2,6.74,28,4,3,5,Approved,2.84
+Beta Traders,plastic,68.17,4,3.38,21,3,2,19,Approved,4.05
+Epsilon Ltd,aluminum,15.83,6.8,3.07,27,4,6,16,Approved with Deviation,5.52
+Epsilon Ltd,steel,83.45,9.7,1.06,14,8,2,14,Approved with Deviation,5.8
+Gamma Industries,rubber,59.81,5,6.29,11,7,9,18,Approved,6.62
+Epsilon Ltd,glass,18.19,8.7,7.75,23,1,8,19,Approved with Deviation,6.21
+Delta Corp,glass,15.93,5.5,1.97,18,9,5,12,Not Approved,6.16
+Beta Traders,rubber,12.24,3,1.41,15,10,7,7,Not Approved,5.99
+Delta Corp,rubber,45.68,1.1,2.97,29,7,9,18,Not Approved,4.85
+Delta Corp,glass,82.37,8.9,6.14,12,7,5,19,Not Approved,6.47
+Gamma Industries,steel,67.21,4.5,7.89,4,10,2,1,Not Approved,5
+Alpha Supplies,glass,25.21,3.7,6.04,28,7,5,13,Approved,4.77
+Alpha Supplies,rubber,17.39,8.4,4.53,21,2,9,7,Approved,5.69
+Delta Corp,steel,79.15,1.1,1.2,18,9,2,14,Not Approved,4.03
+Alpha Supplies,glass,23.85,4.6,5.61,5,9,8,4,Not Approved,6.58
+Epsilon Ltd,aluminum,46.82,6.2,2.81,29,2,2,9,Approved,3.38
+Gamma Industries,rubber,26.62,3.7,3.86,27,2,5,4,Approved,3.39
+Beta Traders,glass,32.78,9.2,5.99,1,9,1,10,Not Approved,7.03
+Epsilon Ltd,rubber,20.53,8.9,2.93,3,9,7,14,Not Approved,8.22
+Gamma Industries,steel,55.75,1.7,1.02,20,1,3,14,Not Approved,3.32
+Delta Corp,plastic,93.78,1.3,2.72,17,1,1,12,Approved,2.42
+Beta Traders,steel,89.59,4,2.17,29,3,4,5,Not Approved,2.45
+Gamma Industries,copper,23.93,4.1,5.02,10,6,7,9,Approved,5.92
+Epsilon Ltd,steel,92.76,5.1,4.5,21,2,10,2,Approved,3.68
+Beta Traders,rubber,22.95,1.1,1.62,17,4,2,18,Approved,4.49
+Epsilon Ltd,steel,38.33,1.1,3.96,25,10,7,12,Not Approved,4.93
+Delta Corp,rubber,70.28,7.6,4.21,14,9,5,15,Not Approved,6.26
+Beta Traders,copper,48.74,1.2,3.19,25,1,10,1,Not Approved,3.07
+Beta Traders,steel,18.98,5.9,4,11,4,1,6,Approved,4.86
+Alpha Supplies,copper,51.27,8.6,5.32,28,9,4,11,Approved,5.36
+Delta Corp,steel,83.31,8.7,3.83,15,2,4,13,Approved,4.87
+Alpha Supplies,rubber,46.8,7.7,7.95,13,4,2,17,Approved with Deviation,5.65
+Beta Traders,glass,64.77,8.2,3.46,29,3,10,10,Approved,4.94
+Delta Corp,glass,82.06,2.5,3.31,30,5,7,4,Not Approved,2.87
+Delta Corp,copper,31.9,8.4,1.77,3,1,4,20,Approved,6.75
+Epsilon Ltd,aluminum,33.22,2.9,6.03,14,2,9,4,Not Approved,4.6
+Gamma Industries,rubber,42,8.1,2.41,27,2,4,10,Approved with Deviation,4.34
+Gamma Industries,aluminum,86.98,4.5,7.56,3,4,8,8,Approved,5.3
+Gamma Industries,copper,72.21,5.8,5.7,3,5,6,18,Approved,6.38
+Delta Corp,plastic,15.15,1.8,7.93,4,7,4,16,Approved,6.22
+Delta Corp,rubber,41.48,2.8,3.01,17,4,1,4,Approved,3.35
+Delta Corp,plastic,33.06,7.4,5.5,19,3,7,15,Approved,5.84
+Alpha Supplies,aluminum,58.55,9.6,7.58,16,7,10,19,Approved,7.45
+Gamma Industries,plastic,78.93,1,1.87,20,2,8,13,Approved with Deviation,3.66
+Alpha Supplies,plastic,73.97,2.6,5.23,13,4,8,2,Approved with Deviation,3.99
+Alpha Supplies,copper,79.45,2.6,2.36,25,5,10,10,Approved with Deviation,4.16
+Epsilon Ltd,aluminum,76.91,7.7,5.24,4,10,6,11,Approved,6.84
+Alpha Supplies,steel,60.96,7.8,1.72,21,5,3,8,Approved with Deviation,4.55
+Alpha Supplies,plastic,32.37,6.3,2.22,16,2,6,16,Not Approved,5.61
+Gamma Industries,aluminum,13.82,3.4,1.93,4,6,7,12,Approved,6.56
+Gamma Industries,copper,34.01,4.9,5.82,12,8,2,6,Approved,5.12
+Epsilon Ltd,steel,11.78,1.8,5.12,21,6,9,4,Approved,4.83
+Gamma Industries,plastic,27.9,6.3,6.28,13,4,3,17,Not Approved,5.8
+Beta Traders,plastic,82.38,2.3,5.88,18,3,5,19,Not Approved,4.15
+Beta Traders,plastic,52.41,9.4,6.58,7,6,3,3,Approved with Deviation,5.7
+Beta Traders,aluminum,86.77,8.6,6.84,11,4,5,13,Approved,5.51
+Gamma Industries,aluminum,20.75,7.7,4.25,1,1,1,14,Not Approved,6.01
+Epsilon Ltd,steel,68.77,2.6,7.27,27,2,10,1,Not Approved,3.06
+Gamma Industries,glass,25.21,2.6,0.81,15,3,4,8,Approved,4.29
+Delta Corp,copper,69.88,5.7,1.17,14,10,10,5,Approved,6.03
+Gamma Industries,copper,68.24,3.2,1.66,11,8,4,16,Approved with Deviation,5.38
+Gamma Industries,glass,87.43,6,1.54,25,4,9,2,Not Approved,3.82
+Epsilon Ltd,rubber,98.5,4.2,5.84,14,6,5,7,Not Approved,4.1
+Epsilon Ltd,aluminum,11.09,9.8,5.22,24,2,5,9,Not Approved,5.42
+Alpha Supplies,steel,92.31,7.7,2.91,28,10,1,20,Approved with Deviation,4.94
+Delta Corp,glass,83.25,5.9,0.97,30,4,1,13,Approved,3.16
+Epsilon Ltd,aluminum,95.27,6.7,5.31,4,6,5,12,Not Approved,5.69
+Beta Traders,plastic,86.69,1.9,7.59,14,4,3,1,Approved,2.77
+Gamma Industries,copper,73.73,9,4.55,5,5,8,13,Approved with Deviation,6.79
+Alpha Supplies,plastic,37.28,3.8,4.31,2,6,7,18,Not Approved,6.87
+Gamma Industries,glass,86.41,1.2,1.54,16,3,1,14,Approved with Deviation,3.03
+Alpha Supplies,aluminum,53.81,5.6,2.51,7,3,3,6,Approved with Deviation,4.7
+Gamma Industries,steel,37.8,9.1,2.75,24,9,6,11,Not Approved,6.23
+Gamma Industries,copper,17.54,9.4,6.07,20,2,9,2,Approved with Deviation,5.58
+Gamma Industries,aluminum,22.29,7.5,6.7,28,10,7,8,Not Approved,5.95
+Alpha Supplies,copper,72.88,7.3,6.58,21,5,3,10,Approved,4.42
+Delta Corp,aluminum,81.39,3.4,0.77,18,3,3,2,Approved with Deviation,2.81
+Delta Corp,plastic,73.15,5.2,6.14,22,2,1,2,Approved,2.58
+Beta Traders,glass,96.02,3,7.73,17,8,5,9,Approved,4.15
+Epsilon Ltd,aluminum,83.44,9.8,0.79,21,6,1,14,Not Approved,4.91
+Gamma Industries,steel,42.96,2.4,6.05,30,5,1,17,Not Approved,3.51
+Gamma Industries,steel,18.92,4,7.83,19,8,1,11,Approved with Deviation,4.92
+Gamma Industries,glass,51.05,3.7,6.52,5,4,3,1,Approved with Deviation,4.27
+Alpha Supplies,aluminum,89.99,1.9,5.11,13,3,1,10,Not Approved,3.01
+Alpha Supplies,aluminum,29.99,3.6,3.1,26,10,5,6,Approved with Deviation,4.74
+Gamma Industries,aluminum,12.6,2.3,5.72,8,3,8,3,Not Approved,5.11
+Gamma Industries,rubber,59.11,5.6,7.43,27,4,3,6,Not Approved,3.43
+Gamma Industries,aluminum,77.73,4.5,1.03,24,10,6,16,Approved,5.23
+Alpha Supplies,rubber,96.37,3.9,4.84,16,3,5,4,Approved with Deviation,3.27
+Delta Corp,aluminum,42.87,1.8,2.14,30,10,8,10,Approved,4.67
+Beta Traders,rubber,73.7,7.8,1.19,17,4,10,5,Approved with Deviation,5.3
+Delta Corp,plastic,77.47,7.2,7.54,1,2,6,18,Approved,6.26
+Gamma Industries,glass,73.67,4.6,3.45,11,4,1,12,Approved,4.23
+Alpha Supplies,steel,38.05,3,6.86,21,6,3,2,Approved with Deviation,3.63
+Epsilon Ltd,plastic,11.64,1.1,6.8,8,7,7,2,Approved,5.26
+Alpha Supplies,steel,28.48,7.9,3.66,12,3,3,18,Approved with Deviation,6.1
+Alpha Supplies,rubber,41.28,8.7,2.13,9,2,5,15,Not Approved,6.2
+Delta Corp,plastic,50.99,7.3,3.13,8,10,5,15,Approved,7.04
+Gamma Industries,plastic,12.88,9.7,1.53,21,6,9,5,Approved with Deviation,6.47
+Gamma Industries,steel,37,8.9,4.37,24,7,1,19,Approved,5.75
+Gamma Industries,copper,54.47,2,6.86,8,9,1,18,Approved with Deviation,5.4
+Epsilon Ltd,aluminum,68.72,7.5,1.14,20,5,9,5,Not Approved,5.11
+Alpha Supplies,aluminum,68.42,9.7,7.47,16,10,3,9,Approved with Deviation,5.97
+Beta Traders,plastic,31.15,5.4,4.8,19,2,2,13,Not Approved,4.42
+Beta Traders,rubber,55.61,3.1,1.45,17,5,8,13,Approved,5.08
+Alpha Supplies,rubber,26.38,2.5,7.86,4,1,1,15,Not Approved,4.76
+Alpha Supplies,glass,64.64,8.6,4.22,9,6,2,17,Approved,6.13
+Epsilon Ltd,plastic,32.04,7.4,7.42,10,5,6,2,Approved,5.63
+Beta Traders,glass,28.9,7.5,2.62,1,1,4,3,Approved,5.47
+Gamma Industries,steel,90.88,6.7,3.31,12,7,5,19,Approved,5.9
+Epsilon Ltd,rubber,20.68,7.7,1.18,14,4,10,5,Approved with Deviation,6.27
+Epsilon Ltd,plastic,24.12,5.1,3.18,21,8,5,6,Approved with Deviation,5.16
+Epsilon Ltd,aluminum,86.92,2.9,5.43,29,10,8,7,Not Approved,4.07
+Gamma Industries,aluminum,10.56,8.2,7.49,20,5,4,15,Not Approved,6.12
+Epsilon Ltd,plastic,72.88,6.8,7.88,22,10,9,19,Approved with Deviation,6.58
+Gamma Industries,rubber,66.73,4.4,6.88,16,9,10,20,Approved with Deviation,6.66
+Delta Corp,steel,73.74,7.6,1.06,11,2,3,13,Approved with Deviation,4.91
+Gamma Industries,glass,80.5,6.3,2.55,18,1,4,17,Not Approved,4.38
+Delta Corp,steel,43.42,9.6,7.6,4,3,6,15,Approved with Deviation,6.98
+Beta Traders,aluminum,48.42,4,0.64,20,1,2,1,Not Approved,2.77
+Gamma Industries,copper,94.4,6.3,5.69,14,3,3,19,Approved,4.74
+Gamma Industries,copper,75.3,8.2,1.61,15,9,6,1,Approved,5.34
+Delta Corp,steel,77.52,3.6,7.84,20,6,4,19,Approved with Deviation,4.65
+Alpha Supplies,aluminum,12.98,7.6,6.53,27,5,7,15,Not Approved,5.95
+Alpha Supplies,glass,26.34,2.8,4.47,11,7,7,15,Approved with Deviation,6.16
+Gamma Industries,steel,70.36,4.4,2.88,22,1,5,15,Not Approved,3.88
+Gamma Industries,copper,78.97,9.2,5.83,8,10,10,6,Approved with Deviation,7.07
+Delta Corp,plastic,54.46,7.8,2.53,24,1,3,3,Not Approved,3.47
+Delta Corp,glass,89.19,9,5.19,19,7,10,15,Approved with Deviation,6.37
+Gamma Industries,copper,39.65,4,6.69,23,8,6,4,Not Approved,4.57
+Gamma Industries,rubber,82.7,1.4,1.18,24,10,3,20,Not Approved,4.39
+Beta Traders,aluminum,32.44,5.2,1.57,9,10,7,15,Approved with Deviation,7.13
+Gamma Industries,aluminum,26.15,2.2,5.18,23,7,8,12,Approved with Deviation,5.16
+Delta Corp,rubber,55.85,7.3,1.56,22,6,9,18,Approved,6.26
+Gamma Industries,steel,76.5,6.4,3.31,12,6,7,15,Approved with Deviation,5.91
+Epsilon Ltd,glass,64.35,6.8,5.63,5,1,6,10,Approved with Deviation,5.36
+Epsilon Ltd,aluminum,36.33,5.3,4.35,13,10,4,10,Approved,6
+Alpha Supplies,plastic,11.78,6,3.26,14,7,9,20,Approved with Deviation,7.49
+Epsilon Ltd,glass,50.06,9.9,4.37,6,5,4,18,Approved with Deviation,7.03
+Epsilon Ltd,glass,65.54,7,2.51,11,2,5,1,Approved,4.31
+Delta Corp,copper,50.49,6.2,2.56,3,1,8,12,Approved with Deviation,6.03
+Alpha Supplies,copper,83.18,2.4,1.62,15,3,10,8,Not Approved,4.28
+Delta Corp,rubber,77.2,7.3,5.89,2,1,6,15,Approved with Deviation,5.84
+Beta Traders,glass,15.6,4.9,5.02,1,8,5,20,Approved,7.63
+Gamma Industries,copper,46.69,2.9,5.26,14,7,3,4,Not Approved,4.25
+Delta Corp,plastic,46.04,9.7,6.86,8,3,5,6,Approved,5.87
+Gamma Industries,plastic,70.11,9.6,6.9,23,4,2,8,Not Approved,4.34
+Beta Traders,glass,20.91,9.8,5.08,29,2,6,2,Approved with Deviation,4.56
+Beta Traders,glass,30.44,5.3,7.3,25,8,10,5,Approved with Deviation,5.51
+Epsilon Ltd,glass,86.85,7.3,3.28,9,2,1,12,Approved,4.41
+Alpha Supplies,rubber,17.26,8.6,0.79,14,4,4,7,Not Approved,5.75
+Gamma Industries,glass,89.1,7.9,3.2,21,6,4,18,Approved,5.19
+Beta Traders,aluminum,59.96,2,2.57,22,5,3,12,Approved with Deviation,3.63
+Alpha Supplies,plastic,82.68,4.1,2.42,24,9,9,7,Approved,4.7
+Epsilon Ltd,steel,72.8,8.4,5.67,21,2,3,3,Not Approved,3.66
+Beta Traders,copper,60,9.9,7.04,11,1,7,17,Not Approved,6.32
+Delta Corp,plastic,83.98,5.5,6.76,2,9,9,9,Approved with Deviation,6.58
+Alpha Supplies,glass,75.6,9.5,7.14,15,1,9,6,Not Approved,5.22
+Epsilon Ltd,steel,84.98,8.6,1.45,1,5,6,6,Approved with Deviation,5.98
+Delta Corp,plastic,82.54,5.9,2.31,17,8,4,6,Not Approved,4.56
+Delta Corp,copper,66.77,3.2,3.14,11,4,6,2,Not Approved,4.06
+Epsilon Ltd,aluminum,83.02,8.8,6.81,12,2,2,7,Approved with Deviation,4.34
+Epsilon Ltd,copper,58.1,6.5,5.9,18,9,3,2,Approved,4.68
+Alpha Supplies,rubber,82.97,3.2,7.62,13,4,6,12,Approved with Deviation,4.43
+Gamma Industries,glass,30.93,7.9,2.98,24,7,2,16,Approved,5.57
+Beta Traders,copper,20.92,2.9,5.16,20,10,2,17,Not Approved,5.51
+Alpha Supplies,aluminum,36.87,7.1,7.05,24,5,7,5,Approved with Deviation,4.94
+Alpha Supplies,glass,99.19,5.4,4.45,9,3,2,6,Approved,3.69
+Alpha Supplies,aluminum,89.1,2.8,5.07,16,7,1,6,Approved with Deviation,3.31
+Epsilon Ltd,copper,84.77,9.2,7.47,1,5,1,5,Approved with Deviation,5.28
+Delta Corp,aluminum,40.73,5.2,1.98,5,6,1,19,Approved,6.07
+Gamma Industries,plastic,49.3,2,1.28,23,5,7,12,Approved with Deviation,4.33
+Alpha Supplies,plastic,76.75,4.1,2.93,5,5,8,9,Approved with Deviation,5.46
+Beta Traders,aluminum,50.98,6.1,1.7,22,4,7,8,Not Approved,4.74
+Gamma Industries,steel,74.03,1.2,4.66,7,2,9,3,Approved with Deviation,4.04
+Delta Corp,plastic,69.53,6.7,7.82,9,1,1,8,Approved with Deviation,4.1
+Epsilon Ltd,plastic,88.04,7,6.59,3,7,10,1,Not Approved,6
+Gamma Industries,rubber,83.75,8.4,6.71,8,1,9,17,Approved,6.17
+Delta Corp,copper,15.08,9.7,0.87,11,9,8,9,Not Approved,7.71
+Delta Corp,glass,70.04,6.4,6.6,12,7,7,16,Approved,6.23
+Gamma Industries,aluminum,29.49,2.3,5.97,3,8,8,15,Approved,6.84
+Gamma Industries,rubber,27.56,8.3,5.99,13,9,2,14,Approved,6.58
+Delta Corp,aluminum,51.33,2.9,4.33,29,1,5,14,Approved,3.33
+Alpha Supplies,glass,94.39,6.8,3.53,3,3,3,20,Approved with Deviation,5.64
+Delta Corp,copper,32.71,4.9,1.29,1,7,7,15,Approved,7.15
+Gamma Industries,glass,89.69,7.7,6.98,11,8,5,6,Approved,5.36
+Beta Traders,rubber,88.62,4,6.79,13,9,2,1,Not Approved,3.83
+Alpha Supplies,copper,72.07,4.2,5.55,7,10,6,1,Approved,5.27
+Beta Traders,aluminum,80.35,2.4,7.14,22,7,3,12,Not Approved,3.71
+Epsilon Ltd,glass,56.21,1.7,4.85,14,10,10,19,Approved with Deviation,6.49
+Gamma Industries,glass,58.19,3.3,6.94,24,3,4,2,Not Approved,2.89
+Delta Corp,copper,69.9,5.6,7.07,24,6,10,14,Approved,5.42
+Epsilon Ltd,steel,16.43,1.1,5.2,14,10,6,6,Not Approved,5.39
+Alpha Supplies,steel,19.81,6.7,0.79,4,5,4,8,Not Approved,6.23
+Epsilon Ltd,copper,20.58,9.4,4.86,27,6,9,3,Approved with Deviation,5.75
+Epsilon Ltd,aluminum,95.5,5.5,2.62,29,9,9,1,Approved with Deviation,4.01
+Epsilon Ltd,glass,65.17,8.6,5.41,28,8,7,14,Approved with Deviation,5.68
+Alpha Supplies,aluminum,27.02,8.4,7.16,10,10,9,4,Approved,7.26
+Beta Traders,rubber,43.46,8.7,7.4,15,9,10,3,Approved with Deviation,6.66
+Delta Corp,copper,63.91,4.5,3.95,4,1,2,16,Approved with Deviation,4.82
+Gamma Industries,aluminum,11.73,8.4,1.22,6,2,1,14,Approved with Deviation,6.1
+Gamma Industries,glass,41.85,4.1,2.4,13,6,6,12,Approved with Deviation,5.53
+Alpha Supplies,aluminum,17.65,8.9,6.75,4,3,4,14,Approved,6.85
+Beta Traders,copper,49.41,3.7,0.75,26,4,7,3,Approved with Deviation,3.64
+Delta Corp,rubber,69.74,2.2,6.3,3,3,2,3,Approved with Deviation,3.67
+Delta Corp,plastic,84.81,9.4,4.08,4,9,1,12,Approved,6.24
+Gamma Industries,copper,78.24,6.3,4.45,21,4,4,20,Approved,4.89
+Epsilon Ltd,steel,86.81,4.7,3.7,6,5,7,7,Approved with Deviation,5.06
+Beta Traders,glass,53.24,8.5,2,19,6,8,8,Approved with Deviation,5.83
+Beta Traders,plastic,80.66,3,7.92,21,2,4,11,Approved,3.22
+Gamma Industries,glass,20.83,8.7,1.72,17,8,2,15,Approved with Deviation,6.42
+Alpha Supplies,steel,57.79,8.5,7.9,1,8,3,7,Approved,6.44
+Beta Traders,rubber,26.23,1.1,0.54,19,7,8,12,Approved,5.21
+Gamma Industries,glass,83.89,9.4,0.86,4,2,2,15,Approved with Deviation,5.58
+Alpha Supplies,plastic,69.6,8.3,4.4,19,1,7,14,Approved with Deviation,5.1
+Gamma Industries,rubber,88.54,6.1,0.68,24,4,5,3,Approved,3.37
+Delta Corp,steel,54.22,2.5,3.55,6,3,1,10,Not Approved,4.14
+Beta Traders,aluminum,78.83,9.3,6.37,14,4,5,13,Approved with Deviation,5.57
+Alpha Supplies,plastic,53.49,8.6,4.93,8,4,2,3,Approved,5.01
+Epsilon Ltd,copper,82.57,9.7,4.84,9,8,2,20,Approved,6.6
+Beta Traders,rubber,68.45,4,5.61,23,5,3,2,Approved with Deviation,3.09
+Beta Traders,copper,58.84,6.7,4.1,11,8,1,6,Approved with Deviation,5.02
+Beta Traders,copper,20.15,2.4,4.48,26,6,10,3,Not Approved,4.57
+Gamma Industries,glass,64.07,5.4,5.22,19,9,5,1,Not Approved,4.53
+Epsilon Ltd,rubber,56.87,4.2,4.25,3,1,4,5,Approved,4.41
+Beta Traders,copper,86.53,6.6,6.06,20,5,1,5,Approved,3.46
+Alpha Supplies,steel,93.85,9.2,6.46,19,6,6,11,Approved,5.29
+Beta Traders,plastic,64.98,1.8,0.53,14,5,6,10,Approved,4.35
+Gamma Industries,aluminum,54.08,9.7,6.96,11,3,4,10,Approved with Deviation,5.7
+Epsilon Ltd,steel,53.83,5.9,2.98,21,10,7,11,Approved with Deviation,5.85
+Alpha Supplies,plastic,91.68,8.3,3.32,25,6,6,20,Approved,5.42
+Epsilon Ltd,rubber,23.91,7.4,6.46,11,6,4,5,Approved,5.76
+Gamma Industries,glass,26.19,2,5.68,24,1,2,6,Not Approved,2.81
+Beta Traders,glass,91.63,1.1,3.34,19,8,6,1,Not Approved,3.25
+Epsilon Ltd,aluminum,33.25,8.7,6.57,24,4,7,13,Not Approved,5.77
+Epsilon Ltd,rubber,12.54,2.3,5.56,5,10,4,20,Approved,7.04
+Gamma Industries,plastic,52.58,8,1.02,28,2,2,16,Approved with Deviation,4.24
+Delta Corp,rubber,48.37,1.1,1.1,23,7,6,2,Approved,3.56
+Epsilon Ltd,glass,40.04,7.9,1.42,1,6,1,9,Not Approved,6.14
+Gamma Industries,aluminum,34.13,9.4,2.5,3,7,8,20,Not Approved,8.42
+Gamma Industries,aluminum,39.17,4.7,2.49,29,6,2,6,Not Approved,3.57
+Epsilon Ltd,copper,94.4,2.2,7.1,12,8,1,15,Approved with Deviation,4.2
+Beta Traders,rubber,34.08,5.5,3.76,13,3,10,2,Not Approved,5.32
+Epsilon Ltd,rubber,86.88,5.9,6.91,12,2,2,18,Approved with Deviation,4.53
+Gamma Industries,aluminum,58.49,7.6,7.8,6,2,2,13,Not Approved,5.32
+Beta Traders,aluminum,87.91,2.3,8,13,3,5,7,Approved,3.5
+Delta Corp,copper,98.49,7.6,4.08,22,8,5,17,Approved with Deviation,5.3
+Delta Corp,rubber,57.95,4.2,5.78,2,4,5,12,Not Approved,5.59
+Alpha Supplies,glass,23.87,7.6,4.57,28,4,9,4,Not Approved,5.05
+Alpha Supplies,rubber,92.59,7.2,3.55,5,6,2,1,Approved with Deviation,4.49
+Delta Corp,steel,87.19,9,6.99,1,10,7,14,Approved with Deviation,7.53
+Gamma Industries,aluminum,18.59,9.2,7.54,21,1,2,20,Approved with Deviation,5.61
+Gamma Industries,glass,31.78,9.9,7.59,15,6,10,1,Approved with Deviation,6.48
+Alpha Supplies,plastic,62.61,2.5,2.06,13,6,6,18,Not Approved,5.34
+Alpha Supplies,plastic,53.07,2.6,7.78,23,2,5,1,Approved,2.82
+Epsilon Ltd,glass,85.19,1.4,4.01,6,7,4,16,Approved with Deviation,4.95
+Gamma Industries,glass,63.75,3.4,2.11,25,1,7,5,Approved,3.13
+Alpha Supplies,steel,21.02,2.9,4.62,21,9,3,16,Not Approved,5.36
+Epsilon Ltd,copper,13.95,7.2,0.57,26,7,4,3,Not Approved,4.87
+Beta Traders,glass,65.35,6.3,3.91,26,3,2,8,Not Approved,3.4
+Alpha Supplies,copper,93.37,6.4,1.2,24,6,7,16,Approved with Deviation,4.93
+Gamma Industries,glass,44.15,8,0.82,2,8,6,1,Approved,6.48
+Beta Traders,steel,81.49,10,0.59,4,5,2,2,Not Approved,5.21
+Beta Traders,copper,11.11,5.5,0.82,29,6,2,16,Approved with Deviation,4.9
+Delta Corp,rubber,94.16,8.2,4.12,20,9,5,9,Not Approved,5.17
+Delta Corp,aluminum,25.28,2.1,5.09,19,5,7,10,Approved,4.82
+Epsilon Ltd,copper,63.14,2.9,2.01,20,5,4,19,Not Approved,4.57
+Epsilon Ltd,copper,11.63,4.8,3.27,14,6,1,6,Approved with Deviation,4.85
+Gamma Industries,steel,77.98,1.2,4.36,9,6,8,7,Not Approved,4.6
+Epsilon Ltd,copper,77.53,8,7.4,6,8,2,18,Approved with Deviation,6.39
+Beta Traders,rubber,73.58,3.3,2.47,1,8,4,5,Approved with Deviation,5.16
+Beta Traders,rubber,70.09,4.7,0.66,5,6,8,4,Not Approved,5.46
+Beta Traders,steel,73.81,5.7,3.85,28,5,10,9,Approved,4.59
+Beta Traders,plastic,70.93,5.3,7.65,9,10,7,1,Approved,5.52
+Beta Traders,rubber,16.51,9,6.97,12,9,9,5,Approved with Deviation,7.33
+Delta Corp,aluminum,72.53,6.7,6.74,19,3,6,16,Approved with Deviation,5.04
+Delta Corp,plastic,26.77,3.6,2.56,29,5,8,10,Approved,4.59
+Beta Traders,glass,38.31,1.5,7.82,16,8,3,13,Not Approved,4.78
+Alpha Supplies,copper,38.2,3.2,3.4,7,8,4,6,Approved with Deviation,5.35
+Beta Traders,glass,62.91,4.9,6.49,14,6,9,3,Approved,5.08
+Gamma Industries,aluminum,23.82,7.9,2.42,10,10,2,14,Approved,6.91
+Epsilon Ltd,plastic,87.81,9.7,3.25,21,4,4,1,Approved with Deviation,4
+Alpha Supplies,copper,72.02,9.4,1,24,5,1,20,Approved with Deviation,5.1
+Epsilon Ltd,plastic,13.54,7.9,5.81,11,7,7,16,Approved,7.44
+Beta Traders,steel,64.03,9.8,7.24,1,3,1,11,Approved,5.86
+Gamma Industries,rubber,75.69,5,3.72,7,4,10,13,Approved with Deviation,5.97
+Epsilon Ltd,steel,39.47,5.2,5.58,3,6,9,10,Not Approved,6.75
+Gamma Industries,plastic,70.11,5.2,1.33,18,5,3,9,Approved with Deviation,4.16
+Delta Corp,rubber,96.31,9,5.55,15,3,1,5,Not Approved,3.83
+Alpha Supplies,rubber,65.5,1.6,3.23,14,8,6,16,Approved,5.2
+Beta Traders,plastic,69.69,3.9,5.27,24,6,8,4,Approved with Deviation,4.03
+Delta Corp,rubber,81.89,4.3,2.62,25,9,7,14,Approved with Deviation,4.91
+Epsilon Ltd,aluminum,39.14,6.9,3.77,3,1,4,14,Approved with Deviation,5.89
+Alpha Supplies,steel,62.29,8.7,4.07,10,1,10,3,Approved with Deviation,5.51
+Alpha Supplies,copper,11.41,9.4,6.81,27,3,7,1,Approved,4.98
+Gamma Industries,glass,12.69,6.2,6.11,7,3,10,17,Not Approved,7.31
+Beta Traders,copper,18.71,8.7,4.93,13,4,8,17,Not Approved,7.17
+Beta Traders,copper,61.33,7.8,1.72,23,3,2,3,Approved,3.58
+Gamma Industries,rubber,45.61,6.6,1.85,19,8,10,4,Not Approved,5.87
+Gamma Industries,glass,58.94,3.4,0.87,16,2,9,12,Approved with Deviation,4.78
+Alpha Supplies,glass,87.13,2.5,3.86,17,5,5,11,Not Approved,3.88
+Gamma Industries,copper,75.12,1.1,6.91,6,4,8,1,Approved,4.07
+Delta Corp,rubber,56.03,8.8,3.28,15,2,8,14,Approved,5.97
+Alpha Supplies,glass,62.48,4.3,7.09,5,8,8,15,Not Approved,6.61
+Gamma Industries,steel,61.41,6.2,5.48,28,8,5,18,Approved with Deviation,5.25
+Epsilon Ltd,steel,22.15,9.7,4.92,29,10,6,20,Not Approved,7.07
+Epsilon Ltd,copper,62.5,5.6,0.81,22,6,10,14,Approved with Deviation,5.67
+Beta Traders,glass,58.32,2.5,3.65,22,9,10,20,Not Approved,6.01
+Gamma Industries,plastic,68.56,1.3,3.65,1,8,6,15,Approved,5.89
+Delta Corp,copper,60.73,1.9,2.03,11,10,8,12,Not Approved,5.84
+Epsilon Ltd,copper,10.4,1.8,7.08,8,3,9,6,Not Approved,5.42
+Delta Corp,copper,69.9,6.8,6.16,1,8,8,7,Approved,6.67
+Beta Traders,aluminum,84.36,3,6.75,4,9,1,7,Approved with Deviation,4.59
+Alpha Supplies,rubber,25.02,8.4,4.43,18,1,2,6,Not Approved,4.5
+Delta Corp,steel,35.23,4.3,2.91,28,6,4,20,Not Approved,4.96
+Gamma Industries,rubber,99.77,4.8,6.56,20,2,7,19,Approved,4.41
+Epsilon Ltd,aluminum,79.46,6.3,6.95,26,10,3,20,Approved with Deviation,5.28
+Gamma Industries,glass,35.88,9,1.6,20,9,3,20,Approved with Deviation,6.73
+Gamma Industries,glass,90.47,5.2,6.14,28,5,6,11,Not Approved,3.79
+Delta Corp,plastic,91.77,5.7,2.54,18,7,8,12,Approved with Deviation,5.21
+Gamma Industries,plastic,86.74,5.1,0.52,12,4,5,1,Approved,3.84
+Gamma Industries,steel,98.8,3.9,3.05,21,6,8,13,Not Approved,4.47
+Gamma Industries,rubber,18.45,6.6,6.83,10,8,1,7,Approved with Deviation,5.75
+Alpha Supplies,rubber,77.12,6,2.53,14,8,7,8,Not Approved,5.46
+Delta Corp,steel,46.07,9.1,4.07,26,2,2,19,Approved with Deviation,4.92
+Delta Corp,copper,19.08,9.5,1.16,23,3,10,18,Approved with Deviation,6.88
+Epsilon Ltd,glass,50.52,5.9,3.84,12,9,8,17,Not Approved,6.95
+Beta Traders,copper,28.33,2,5.22,27,10,1,1,Not Approved,3.4
+Epsilon Ltd,aluminum,12.48,1.7,4.18,3,6,4,7,Approved,5.48
+Delta Corp,glass,30.27,1,3.55,21,9,3,4,Approved,3.95
+Gamma Industries,rubber,30.67,3.6,5.81,14,9,8,14,Approved,6.43
+Gamma Industries,copper,66.86,3.9,2.58,24,4,7,2,Not Approved,3.48
+Alpha Supplies,glass,98.16,2.7,1.9,22,8,8,17,Not Approved,4.78
+Beta Traders,rubber,98.69,3.3,6.29,5,2,5,12,Not Approved,4.3
+Delta Corp,aluminum,69.24,5.2,4.58,21,3,8,7,Approved with Deviation,4.28
+Delta Corp,steel,91.43,3.5,3.51,8,8,10,9,Approved,5.67
+Delta Corp,steel,31.35,9.6,7.79,20,10,2,16,Approved with Deviation,6.62
+Delta Corp,plastic,98.57,4.1,2.11,4,9,1,18,Approved,5.42
+Epsilon Ltd,aluminum,87.86,8.3,5.21,15,8,8,7,Not Approved,5.77
+Epsilon Ltd,copper,27.79,3.3,6.97,27,5,7,5,Approved with Deviation,4.12
+Epsilon Ltd,copper,84.8,7.3,6.18,2,1,8,14,Approved,5.95
+Delta Corp,steel,26.05,2.5,1.65,21,1,10,8,Approved,4.46
+Delta Corp,glass,40.63,6.3,4.66,18,10,4,18,Approved,6.4
+Alpha Supplies,copper,58.52,7.8,5.67,30,3,2,8,Not Approved,3.53
+Delta Corp,plastic,89.43,5.7,2.12,20,8,6,3,Not Approved,4.29
+Gamma Industries,copper,96.94,4.9,4.02,3,2,4,14,Approved,4.78
+Epsilon Ltd,steel,39.9,10,2.96,1,2,3,13,Approved,6.56
+Gamma Industries,copper,48.07,4.4,7.55,13,8,10,9,Approved,6.17
+Gamma Industries,steel,66.4,4,3.46,13,5,5,16,Approved,5.14
+Alpha Supplies,aluminum,44.8,6,5.6,30,8,9,12,Not Approved,5.48
+Delta Corp,steel,31.46,4.3,4.49,13,10,3,3,Not Approved,5.2
+Epsilon Ltd,glass,24.7,7.3,7.63,25,10,2,1,Approved with Deviation,4.8
+Epsilon Ltd,steel,16.18,1.6,7.31,18,9,10,8,Approved with Deviation,5.83
+Gamma Industries,aluminum,13.41,4,6.8,25,10,4,12,Approved,5.43
+Epsilon Ltd,copper,16.83,7.6,1.84,19,5,10,11,Not Approved,6.58
+Delta Corp,copper,41,6.7,1.11,16,2,5,14,Not Approved,5.26
+Beta Traders,glass,60.65,2.3,5.7,27,8,6,4,Approved with Deviation,3.65
+Gamma Industries,aluminum,86.58,3.5,2.58,5,6,4,19,Approved,5.49
+Epsilon Ltd,aluminum,16.81,3.4,4.52,6,2,7,11,Approved,5.7
+Epsilon Ltd,steel,65.02,3.9,1.62,27,8,5,18,Approved with Deviation,4.8
+Beta Traders,steel,46.99,9,3.53,7,3,6,5,Approved,5.85
+Delta Corp,copper,37.18,4.1,4.53,25,7,5,10,Not Approved,4.65
+Gamma Industries,plastic,31.92,8,3.21,16,10,3,9,Not Approved,6.18
+Alpha Supplies,glass,42.4,7.9,3.85,26,2,3,9,Approved with Deviation,4.14
+Beta Traders,steel,72.14,1.6,3.05,9,3,9,14,Approved,4.99
+Gamma Industries,rubber,12.79,10,1.26,12,2,4,15,Approved with Deviation,6.53
+Epsilon Ltd,aluminum,46.74,9.7,2.56,12,1,5,5,Not Approved,5.21
+Alpha Supplies,copper,65.85,3.4,1.92,23,3,4,18,Approved,4.06
+Epsilon Ltd,aluminum,53.04,2.6,2.03,26,8,10,4,Approved with Deviation,4.49
+Epsilon Ltd,steel,93.96,3.3,2.94,3,4,6,6,Approved with Deviation,4.5
+Delta Corp,copper,70.27,9.9,7.01,11,2,2,14,Approved with Deviation,5.34
+Gamma Industries,rubber,58.71,2.5,1.77,27,9,10,1,Approved with Deviation,4.24
+Alpha Supplies,plastic,62.86,3.1,7.06,23,8,6,1,Not Approved,3.82
+Epsilon Ltd,aluminum,97.64,2.5,4.31,15,9,8,12,Approved with Deviation,4.99
+Epsilon Ltd,plastic,19.72,9,2.53,12,1,8,5,Not Approved,5.93
+Epsilon Ltd,plastic,28.36,6.8,4.82,6,3,4,4,Approved with Deviation,5.38
+Delta Corp,glass,12.13,9.6,5.93,10,1,5,12,Not Approved,6.37
+Beta Traders,rubber,94.05,6.4,5.01,16,10,9,2,Approved with Deviation,5.3
+Epsilon Ltd,aluminum,29.14,3.1,3.89,14,2,5,11,Approved,4.62
+Epsilon Ltd,copper,23.74,9.9,5.53,18,1,3,6,Not Approved,4.97
+Gamma Industries,aluminum,16.34,8.3,3.56,13,9,5,18,Approved with Deviation,7.5
+Epsilon Ltd,glass,83.12,6.2,5.77,22,9,4,18,Approved,5.33
+Gamma Industries,plastic,57.32,2.3,7.97,18,6,1,18,Approved,4.3
+Alpha Supplies,aluminum,16.26,5.3,2.74,3,5,4,11,Approved with Deviation,6.29
+Alpha Supplies,steel,16.32,7.5,6.56,4,3,10,11,Approved,7.26
+Alpha Supplies,glass,82.02,1.5,1.58,2,3,6,9,Approved,4.46
+Delta Corp,glass,44.49,9.3,4.33,1,2,2,1,Approved with Deviation,5.3
+Beta Traders,rubber,54.43,2.4,2.82,22,6,4,17,Not Approved,4.47
+Gamma Industries,glass,94.53,7.7,1.08,10,6,2,20,Approved,5.66
+Epsilon Ltd,steel,98.01,8,3.95,26,9,5,5,Approved with Deviation,4.37
+Delta Corp,steel,66.59,9.2,6.45,9,1,6,9,Not Approved,5.47
+Beta Traders,glass,12.16,6.8,4.55,11,5,3,5,Approved with Deviation,5.52
+Beta Traders,aluminum,63.09,5,5.93,20,1,8,19,Approved with Deviation,5
+Delta Corp,plastic,11.45,1,0.54,29,5,8,18,Approved with Deviation,4.89
+Delta Corp,rubber,73.45,8.3,4.73,22,4,5,9,Approved,4.62
+Alpha Supplies,rubber,75.42,5.1,3.61,21,9,8,9,Approved,5.21
+Gamma Industries,rubber,91.74,2.5,1.99,14,1,8,17,Approved,4.32
+Beta Traders,aluminum,42.03,4,1.53,26,10,10,3,Not Approved,5.16
+Epsilon Ltd,rubber,77.33,3.7,2.78,9,10,1,19,Approved with Deviation,5.56
+Delta Corp,aluminum,66.21,2.4,7.84,27,8,4,3,Not Approved,3.21
+Gamma Industries,plastic,77.32,7.7,6.29,4,8,4,15,Approved,6.54
+Alpha Supplies,plastic,30.82,4.3,6.63,16,10,1,7,Approved,5.01
+Epsilon Ltd,copper,49.36,1.9,3.55,12,8,7,17,Approved with Deviation,5.86
+Alpha Supplies,copper,71.04,6.9,0.65,27,10,4,12,Not Approved,5.01
+Epsilon Ltd,aluminum,10.12,5.8,6.36,9,1,7,8,Approved,5.71
+Alpha Supplies,copper,47.45,9.2,7.72,28,3,9,14,Approved,5.61
+Beta Traders,steel,11.08,2.4,2.75,10,3,2,4,Approved,4.2
+Beta Traders,rubber,31.19,7.1,2.74,15,4,1,6,Approved with Deviation,4.65
+Delta Corp,glass,86.26,8.5,7.92,14,10,5,19,Approved,6.65
+Beta Traders,aluminum,95.65,8,4.2,28,6,5,8,Approved,4.05
+Beta Traders,aluminum,28.04,6.5,4.78,5,4,1,7,Approved,5.32
+Epsilon Ltd,rubber,53.38,5,2.48,24,1,2,4,Approved,2.85
+Epsilon Ltd,glass,17.05,6.9,0.99,16,7,6,14,Approved with Deviation,6.56
+Beta Traders,steel,22.83,1.3,1.69,20,5,6,18,Approved,5.08
+Delta Corp,steel,56.45,5.1,4.63,26,10,5,17,Not Approved,5.46
+Epsilon Ltd,copper,56.39,5.9,1.67,9,3,9,20,Approved,6.53
+Gamma Industries,rubber,51.98,7,5.79,11,6,6,18,Approved,6.54
+Beta Traders,aluminum,72.97,9.3,4.99,14,5,8,20,Approved,6.78
+Epsilon Ltd,copper,56.48,4.2,5.13,7,7,7,6,Approved,5.58
+Beta Traders,copper,76.11,6.3,0.72,11,9,9,12,Not Approved,6.49
+Epsilon Ltd,steel,11.11,7.7,3.53,26,8,1,12,Approved,5.39
+Delta Corp,steel,26.04,5.9,5.85,4,4,10,11,Approved,6.95
+Gamma Industries,plastic,41.19,9.6,2.75,8,10,7,5,Approved,7.19
+Delta Corp,glass,90.57,4.2,6.28,14,4,1,15,Not Approved,3.92
+Beta Traders,rubber,62.41,1.2,1.86,19,6,6,14,Approved with Deviation,4.39
+Alpha Supplies,aluminum,97.96,5.1,1.56,14,7,1,5,Approved with Deviation,3.69
+Delta Corp,copper,42.17,5.6,7.31,30,6,5,7,Approved with Deviation,4.16
+Beta Traders,rubber,59.23,2.9,4.55,18,8,2,1,Not Approved,3.57
+Gamma Industries,copper,14.19,6.2,7.98,27,10,6,6,Approved with Deviation,5.58
+Delta Corp,glass,20.46,3.1,4.66,13,5,10,1,Not Approved,5.27
+Epsilon Ltd,glass,45.62,9.6,1.5,21,5,8,1,Approved,5.36
+Delta Corp,rubber,64.48,8.2,2.92,4,7,2,9,Approved,5.93
+Delta Corp,aluminum,76.89,5.8,6.34,27,6,1,17,Not Approved,4.03
+Gamma Industries,rubber,69.54,7.5,4.85,21,4,7,20,Approved with Deviation,5.71
+Epsilon Ltd,steel,96.18,6.1,1.19,4,4,3,7,Approved with Deviation,4.59
+Beta Traders,copper,32.84,2.2,2.54,23,3,2,20,Approved with Deviation,4.16
+Gamma Industries,glass,82.23,2.2,1.44,30,8,8,1,Approved,3.18
+Alpha Supplies,glass,24.94,1.2,0.54,22,6,10,4,Approved with Deviation,4.6
+Epsilon Ltd,steel,21.22,1.3,7.76,24,2,2,10,Not Approved,3.19
+Gamma Industries,rubber,52.89,4.7,1.93,3,1,2,13,Approved,4.87
+Alpha Supplies,glass,29.48,9.2,3.36,26,4,5,5,Approved,4.89
+Delta Corp,plastic,49.63,3.8,6.1,21,7,4,5,Not Approved,4.14
+Delta Corp,aluminum,70.36,2.1,4.6,6,4,10,15,Approved with Deviation,5.69
+Beta Traders,rubber,41.2,7.2,4.88,11,10,7,18,Approved,7.49
+Epsilon Ltd,glass,22.57,7.7,3.32,6,1,8,12,Not Approved,6.55
+Epsilon Ltd,aluminum,59.52,1.9,5.18,26,3,1,6,Not Approved,2.3
+Beta Traders,copper,67.65,9.5,1.61,12,2,3,4,Not Approved,4.64
+Delta Corp,copper,55.81,1.9,3.77,10,7,5,19,Not Approved,5.6
+Gamma Industries,aluminum,53.78,1.9,3.53,22,8,5,19,Approved,4.98
+Delta Corp,glass,13.4,3.7,5.89,23,9,10,2,Approved with Deviation,5.51
+Delta Corp,steel,86.75,6,4.77,26,2,1,4,Approved,2.42
+Epsilon Ltd,rubber,15.69,5.6,1.13,6,8,2,14,Approved with Deviation,6.53
+Gamma Industries,aluminum,76.88,8.7,5.94,16,7,8,13,Not Approved,6.25
+Gamma Industries,plastic,23.69,7.6,1.21,29,1,1,5,Not Approved,3.41
+Delta Corp,steel,48.65,1.9,2.98,14,2,6,10,Approved,4.17
+Delta Corp,copper,26.4,1.1,7.23,2,1,5,11,Not Approved,4.92
+Gamma Industries,steel,96.44,5.3,7.35,2,1,7,9,Approved,4.86
+Delta Corp,aluminum,41.6,2.4,6.11,4,1,8,13,Approved,5.41
+Epsilon Ltd,rubber,39.97,2.7,2.47,23,4,2,3,Approved,3.03
+Delta Corp,glass,86.25,6.3,5.37,18,1,3,20,Not Approved,4.37
+Gamma Industries,steel,18.45,3,6.15,5,9,1,12,Approved with Deviation,5.89
+Beta Traders,aluminum,28.66,3.1,2.31,30,6,1,17,Approved,4.02
+Gamma Industries,rubber,11.2,5.6,5.22,14,5,9,2,Not Approved,5.77
+Beta Traders,copper,61.06,7.3,3.89,10,10,1,19,Approved,6.45
+Delta Corp,rubber,15.41,9.3,4.83,23,8,9,17,Not Approved,7.42
+Gamma Industries,aluminum,18.37,2.2,2.31,30,3,3,10,Approved,3.31
+Epsilon Ltd,copper,99.22,4.2,4.43,12,7,10,13,Approved,5.58
+Gamma Industries,rubber,27.4,4.7,3.68,21,7,10,5,Not Approved,5.55
+Epsilon Ltd,steel,40.2,6.3,2.86,1,6,9,8,Not Approved,6.94
+Alpha Supplies,glass,87.15,8.2,5.27,4,5,5,16,Not Approved,6.27
+Epsilon Ltd,aluminum,22.79,7.6,7.53,21,5,6,17,Approved,6.2
+Epsilon Ltd,rubber,21.63,6.5,2.21,29,9,3,17,Approved with Deviation,5.62
+Delta Corp,plastic,40.73,4,2.26,3,3,3,10,Not Approved,5.14
+Alpha Supplies,steel,47.52,3.5,6.04,3,7,6,10,Approved with Deviation,5.99
+Epsilon Ltd,rubber,63.44,6.2,7.16,26,10,3,7,Approved,4.53
+Beta Traders,copper,55.54,4.7,5.33,3,6,3,7,Approved,5.28
+Gamma Industries,rubber,41.88,4.1,2.44,14,2,3,2,Approved with Deviation,3.66
+Delta Corp,steel,93.17,1,2.3,10,6,9,19,Approved with Deviation,5.31
+Epsilon Ltd,copper,68.14,1.6,4.32,5,4,9,3,Not Approved,4.64
+Delta Corp,aluminum,33.49,4.9,3.69,15,9,4,16,Not Approved,6.13
+Beta Traders,steel,48.09,3,3.93,17,7,1,9,Approved,4.12
+Delta Corp,glass,14.36,1.4,1.71,13,2,8,5,Not Approved,4.57
+Gamma Industries,steel,87.45,5.8,3.57,8,8,8,9,Approved,5.89
+Delta Corp,steel,67.12,2.8,1.47,26,2,3,1,Approved,2.14
+Alpha Supplies,copper,69.73,7.7,4.61,4,8,8,20,Approved,7.63
+Beta Traders,copper,74.14,5.9,5.12,30,2,2,15,Approved with Deviation,3.29
+Delta Corp,copper,23.17,9.6,7.49,29,8,1,12,Approved,5.39
+Gamma Industries,steel,89.19,2.5,7.08,18,6,9,14,Approved,4.76
+Epsilon Ltd,aluminum,71.05,7.3,5.65,2,6,2,16,Approved,6.16
+Alpha Supplies,aluminum,73.89,6.1,6.43,7,5,4,8,Approved with Deviation,5.09
+Epsilon Ltd,glass,62.88,9.1,5.96,22,10,7,10,Not Approved,6.21
+Gamma Industries,copper,98.25,5.4,4.36,17,10,6,5,Approved with Deviation,4.75
+Alpha Supplies,aluminum,63.58,2.7,2.58,10,3,5,14,Not Approved,4.67
+Epsilon Ltd,steel,93.29,6,7.76,19,1,10,14,Not Approved,4.73
+Delta Corp,plastic,32.13,4.1,5.34,14,6,8,16,Not Approved,6.2
+Alpha Supplies,plastic,81.57,3.7,2.48,23,2,6,2,Approved with Deviation,2.83
+Beta Traders,aluminum,88.67,7.9,0.72,27,1,7,8,Approved with Deviation,3.75
+Alpha Supplies,steel,55.93,8.8,2.69,4,10,3,16,Not Approved,7.3
+Delta Corp,steel,60,2.1,7.01,22,5,2,2,Approved with Deviation,2.75
+Delta Corp,copper,96.5,7.8,7.07,27,4,7,20,Approved,4.96
+Delta Corp,aluminum,68.31,7,4.91,29,8,6,8,Not Approved,4.64
+Gamma Industries,glass,52.53,1.5,4.34,16,1,6,3,Approved with Deviation,3.22
+Epsilon Ltd,rubber,82.78,3.8,3.94,12,9,1,3,Approved,3.94
+Epsilon Ltd,aluminum,13.33,8.8,1.11,7,2,6,9,Approved,6.47
+Beta Traders,glass,15.68,4.8,0.63,17,3,8,11,Approved,5.57
+Epsilon Ltd,rubber,27.96,2.4,2.67,17,7,4,19,Approved,5.5
+Beta Traders,aluminum,72.23,7.3,0.57,10,8,5,12,Approved,6.06
+Beta Traders,rubber,99.1,3.9,2.65,15,2,2,12,Approved with Deviation,3.29
+Delta Corp,plastic,11.17,8.4,1.06,23,4,8,3,Not Approved,5.5
+Epsilon Ltd,plastic,98.74,1.7,5.6,11,9,4,2,Approved with Deviation,3.73
+Delta Corp,rubber,62.72,3.8,3.93,8,4,3,6,Not Approved,4.29
+Alpha Supplies,glass,23.27,2.7,0.6,9,5,9,20,Approved,6.69
+Alpha Supplies,aluminum,88.79,2.5,4.35,10,2,9,2,Not Approved,3.8
+Epsilon Ltd,copper,64.02,1.9,6.74,13,2,4,16,Not Approved,4.15
+Alpha Supplies,plastic,81.88,9.3,0.88,30,2,5,2,Approved,3.33
+Alpha Supplies,copper,43.72,2.7,6.91,25,2,5,14,Approved with Deviation,3.82
+Delta Corp,glass,24.08,4.1,3.62,23,3,6,2,Approved with Deviation,3.93
+Alpha Supplies,copper,44.17,7.5,2.78,28,5,7,4,Approved with Deviation,4.57
+Gamma Industries,steel,51.82,4.4,3.06,14,5,3,20,Not Approved,5.37
+Delta Corp,rubber,75.65,4.3,5.26,27,6,2,3,Approved,2.85
+Alpha Supplies,glass,62.85,6.6,3.66,28,8,6,16,Not Approved,5.31
+Beta Traders,plastic,34.36,6.2,6.88,4,10,9,4,Not Approved,7.11
+Gamma Industries,steel,44.05,6.3,7.8,3,8,8,11,Approved,7.12
+Alpha Supplies,rubber,20.36,8.9,3.77,14,7,4,3,Approved with Deviation,5.92
+Beta Traders,aluminum,41.56,6.9,3.48,8,5,7,17,Not Approved,6.8
+Beta Traders,plastic,69.45,5.7,6.23,20,5,6,13,Not Approved,4.89
+Alpha Supplies,aluminum,54.44,7.1,1.64,21,4,8,20,Approved,6
+Beta Traders,aluminum,86.25,6.4,3.93,16,9,8,12,Not Approved,5.87
+Beta Traders,steel,57.28,8,6.33,15,10,1,18,Not Approved,6.24
+Gamma Industries,rubber,36.26,3.4,4.77,26,9,3,6,Approved,4.15
+Epsilon Ltd,copper,30.91,8.3,5.48,11,10,8,2,Approved,6.81
+Alpha Supplies,copper,28.56,7,1.15,17,9,8,9,Approved with Deviation,6.56
+Beta Traders,plastic,31.27,3.5,4.54,11,3,4,10,Approved with Deviation,4.8
+Gamma Industries,rubber,27.58,1.4,5.69,25,7,7,17,Approved with Deviation,5.07
+Epsilon Ltd,steel,88.08,9.2,3.38,22,10,7,6,Approved with Deviation,5.55
+Epsilon Ltd,aluminum,85.18,4.5,2.89,6,5,5,8,Approved with Deviation,4.82
+Delta Corp,rubber,24.58,4.3,6.5,21,2,1,7,Not Approved,3.57
+Beta Traders,copper,53.62,5.9,7.57,27,5,2,1,Approved with Deviation,3.2
+Beta Traders,plastic,92.04,1.8,1.63,16,7,1,4,Not Approved,2.91
+Gamma Industries,plastic,27.72,8.4,6.58,17,10,3,19,Approved with Deviation,7.01
+Alpha Supplies,glass,87.5,6.2,2.88,25,8,10,11,Approved with Deviation,5.29
+Epsilon Ltd,rubber,16.89,3,3.86,5,10,3,16,Not Approved,6.66
+Delta Corp,copper,67.59,1.2,3.8,4,6,6,15,Approved,5.38
+Epsilon Ltd,glass,70.94,10,3.17,26,2,8,4,Approved,4.5
+Delta Corp,glass,10.26,6,6.16,8,1,1,13,Not Approved,5.29
+Gamma Industries,steel,24.37,7.5,6.55,4,3,10,17,Not Approved,7.59
+Alpha Supplies,aluminum,32.18,9.1,7.13,11,4,1,14,Approved with Deviation,5.9
+Epsilon Ltd,aluminum,60.23,3.8,7.76,9,10,2,13,Approved with Deviation,5.53
+Alpha Supplies,copper,88.14,5.7,6.67,14,10,6,5,Approved with Deviation,5.16
+Gamma Industries,glass,20.39,8.3,5.32,4,8,1,9,Approved,6.61
+Beta Traders,copper,78.58,3,0.75,1,3,10,17,Not Approved,6.08
+Alpha Supplies,rubber,75.12,9.9,1.41,13,8,8,13,Not Approved,6.86
+Delta Corp,glass,95.55,3.9,3.25,30,5,9,11,Approved with Deviation,3.77
+Gamma Industries,glass,28.66,8.6,1.55,16,4,3,9,Approved with Deviation,5.45
+Delta Corp,steel,22.87,4.2,1.72,20,3,7,13,Not Approved,5.14
+Epsilon Ltd,plastic,26.1,7.6,1.22,20,3,3,6,Not Approved,4.65
+Alpha Supplies,copper,83.57,7.8,7.63,15,2,9,17,Approved,5.73
+Delta Corp,rubber,84.86,9.7,7.11,16,4,7,4,Approved with Deviation,5.05
+Gamma Industries,glass,14.74,9.3,5,27,5,2,1,Approved with Deviation,4.46
+Gamma Industries,aluminum,97.19,3.6,6.43,24,6,8,12,Not Approved,4.16
+Beta Traders,copper,23.77,2.3,4.8,26,6,3,1,Approved with Deviation,3.3
+Alpha Supplies,copper,67.34,1.6,5.1,25,3,4,18,Approved,3.54
+Alpha Supplies,steel,51.32,7.1,4.96,2,9,2,9,Approved with Deviation,6.34
+Epsilon Ltd,plastic,10.7,7,2.85,5,2,1,8,Not Approved,5.46
+Beta Traders,plastic,76.29,4.5,0.67,9,6,8,13,Approved,5.73
+Gamma Industries,rubber,43.19,1.6,5.91,21,10,3,9,Approved with Deviation,4.4
+Beta Traders,glass,51.06,5.2,2.22,3,9,3,15,Approved,6.5
+Gamma Industries,aluminum,83.64,9.1,5.55,3,8,4,2,Approved with Deviation,5.82
+Alpha Supplies,copper,36.86,6.1,7.76,2,7,8,7,Not Approved,6.81
+Epsilon Ltd,glass,79.36,9.5,7.91,4,4,9,5,Approved,6.27
+Alpha Supplies,copper,53.13,3.3,7.34,3,9,5,10,Approved,6.01
+Epsilon Ltd,aluminum,42.81,5.7,0.7,12,8,1,20,Approved with Deviation,6.05
+Alpha Supplies,plastic,76.36,9.4,1.77,10,2,10,2,Approved with Deviation,5.52
+Alpha Supplies,steel,36.31,6.4,5.36,5,7,9,17,Approved,7.58
+Beta Traders,rubber,12.74,2.4,7.1,6,2,1,7,Approved,4.36
+Epsilon Ltd,rubber,63.11,9,5.22,18,4,3,11,Approved,5.03
+Epsilon Ltd,copper,51.69,5.6,2.31,24,9,7,2,Approved,4.79
+Beta Traders,plastic,99.68,1.1,2.65,11,10,1,13,Approved with Deviation,4.12
+Alpha Supplies,plastic,84.54,8,2.45,21,10,10,1,Approved with Deviation,5.51
+Delta Corp,glass,64.35,2.2,3.94,1,1,5,18,Approved,5.16
+Beta Traders,rubber,12.2,7.8,6.13,7,1,1,3,Approved with Deviation,4.94
+Beta Traders,steel,98.44,8.4,5.7,18,3,3,20,Approved,4.9
+Beta Traders,glass,93.76,10,7.42,8,9,6,3,Approved with Deviation,6.04
+Beta Traders,rubber,66.01,3,7.39,2,1,9,1,Approved,4.55
+Delta Corp,rubber,99.67,2,6.94,16,4,1,10,Not Approved,2.84
+Beta Traders,copper,88.51,9.2,6.7,12,10,2,12,Approved,5.91
+Delta Corp,copper,88.29,9.5,6.68,3,4,3,20,Approved,6.43
+Alpha Supplies,rubber,33.81,3.1,1.83,11,10,1,9,Not Approved,5.2
+Alpha Supplies,steel,93.22,5.4,2.71,2,5,2,19,Approved with Deviation,5.52
+Delta Corp,rubber,40.12,8.4,7.66,25,6,6,2,Not Approved,4.86
+Gamma Industries,plastic,25.47,1.9,6.24,19,1,9,18,Approved with Deviation,5.08
+Alpha Supplies,copper,57.7,2.6,3.51,5,6,4,9,Approved,5
+Gamma Industries,steel,91.46,10,1.97,4,8,7,2,Approved,6.26
+Epsilon Ltd,steel,10.79,2,3.77,8,7,6,17,Approved with Deviation,6.43
+Delta Corp,rubber,51.14,6.3,7.32,25,2,10,17,Approved with Deviation,5.4
+Epsilon Ltd,copper,61.59,9.2,1.8,28,6,8,13,Approved with Deviation,5.62
+Alpha Supplies,copper,84.77,8.2,3.6,14,7,3,14,Approved,5.49
+Epsilon Ltd,plastic,47.22,8.9,5.13,20,2,9,13,Not Approved,5.86
+Delta Corp,copper,40.11,6.7,2.12,24,7,2,14,Approved,5.04
+Epsilon Ltd,steel,96.41,3.6,5.52,28,10,4,7,Approved,3.53
+Gamma Industries,steel,36.84,6,6.21,20,9,2,8,Approved,5.06
+Delta Corp,aluminum,72.01,8.9,2.15,21,8,6,1,Approved,4.97
+Gamma Industries,glass,92.25,1.5,5.52,8,3,1,3,Approved with Deviation,2.71
+Delta Corp,plastic,78.58,8.5,3.21,13,8,4,2,Not Approved,5.1
+Delta Corp,plastic,93.26,9.9,1.73,19,6,6,8,Approved,5.21
+Epsilon Ltd,glass,81.93,4.3,7.52,28,8,8,6,Approved,4.11
+Beta Traders,copper,75.06,6,3.34,2,3,8,15,Approved with Deviation,6.22
+Gamma Industries,rubber,43.21,6.8,4.52,22,6,4,18,Approved,5.6
+Epsilon Ltd,plastic,44.74,4.6,4.8,12,9,7,13,Not Approved,6.32
+Epsilon Ltd,rubber,14.96,9.5,0.65,26,9,8,18,Approved,7.34
+Alpha Supplies,copper,11.22,5.5,7.83,25,9,4,9,Approved,5.39
+Epsilon Ltd,plastic,47.14,9.5,6.95,2,6,3,10,Not Approved,6.66
+Epsilon Ltd,plastic,29.39,2.1,4.57,20,5,10,19,Approved with Deviation,5.82
+Gamma Industries,glass,65.32,3.9,7.65,21,10,10,16,Not Approved,6.1
+Beta Traders,copper,52.8,5.6,7.68,28,10,7,16,Approved with Deviation,5.71
+Alpha Supplies,copper,62.05,3.4,1.48,20,4,10,1,Approved,4.09
+Epsilon Ltd,plastic,14.69,9.2,7.86,28,4,6,6,Not Approved,5.2
+Beta Traders,copper,34.35,4.9,1.12,3,1,9,10,Not Approved,6.01
+Epsilon Ltd,aluminum,97.75,1,7.1,25,6,4,18,Approved,3.42
+Alpha Supplies,copper,24.87,4.7,6.92,17,9,4,3,Approved,5.11
+Delta Corp,steel,47.13,8.5,6.46,24,6,5,19,Approved,5.97
+Delta Corp,steel,96.52,8.2,2.85,30,7,4,18,Not Approved,4.69
+Gamma Industries,aluminum,94.59,7.5,1.82,10,6,7,9,Approved with Deviation,5.54
+Gamma Industries,glass,96.85,8.4,7.42,12,3,5,14,Approved,5.18
+Beta Traders,rubber,70.71,6.4,1.6,23,6,9,14,Not Approved,5.49
+Delta Corp,plastic,96.64,5,6.44,3,5,8,13,Not Approved,5.78
+Beta Traders,steel,26.16,5.3,5.32,5,8,2,3,Approved,5.56
+Alpha Supplies,plastic,59.54,2.5,7.24,2,1,4,16,Not Approved,4.92
+Alpha Supplies,glass,75.54,6.3,5.32,16,10,8,12,Approved with Deviation,6.16
+Delta Corp,copper,21.07,2.8,6.02,30,4,7,8,Not Approved,3.99
+Beta Traders,plastic,97.14,4.4,6.84,4,3,9,8,Not Approved,5.06
+Gamma Industries,rubber,62.42,2.6,5.13,30,5,6,15,Approved with Deviation,3.86
+Gamma Industries,copper,77.95,4,2.03,9,3,5,18,Approved,5.08
+Beta Traders,rubber,76.78,7.5,2.36,11,4,1,9,Approved,4.54
+Epsilon Ltd,plastic,11.68,6.9,3.84,1,6,3,11,Approved,6.81
+Beta Traders,steel,92.35,7.9,2.78,28,2,3,2,Approved with Deviation,2.73
+Gamma Industries,plastic,42.33,9,1.59,24,3,1,6,Approved,4.12
+Beta Traders,glass,40.51,8.2,6.83,20,5,1,1,Approved with Deviation,4.17
+Alpha Supplies,aluminum,86.84,2.5,0.71,3,5,5,17,Not Approved,5.27
+Epsilon Ltd,copper,39.86,7.3,1.24,4,2,10,17,Approved,7.17
+Epsilon Ltd,glass,70.49,2.5,7.13,12,3,4,7,Approved with Deviation,3.72
+Beta Traders,rubber,11.72,1.1,1.96,11,7,9,2,Not Approved,5.36
+Gamma Industries,aluminum,44.57,6.4,3.19,15,1,5,9,Approved with Deviation,4.69
+Epsilon Ltd,plastic,41.6,5.2,4.31,8,2,9,5,Not Approved,5.41
+Delta Corp,glass,61.49,8.9,1.11,6,9,1,6,Approved,5.91
+Gamma Industries,steel,98.53,3.1,5.5,1,7,10,14,Approved with Deviation,6.18
+Epsilon Ltd,plastic,70.92,8.1,2.5,23,4,5,8,Not Approved,4.47
+Delta Corp,copper,13.93,2.6,3.48,17,4,8,18,Approved,5.83
+Alpha Supplies,steel,33.07,9.5,3.05,16,6,2,19,Approved,6.46
+Alpha Supplies,glass,70.49,6.8,6.92,17,5,7,8,Not Approved,5.07
+Epsilon Ltd,plastic,18.11,3.5,4.13,7,4,4,10,Approved with Deviation,5.41
+Delta Corp,rubber,18.11,7.9,7.82,8,6,9,16,Not Approved,7.73
+Alpha Supplies,aluminum,59.08,9,4.08,9,10,2,3,Not Approved,5.84
+Gamma Industries,aluminum,87.42,6.1,6.85,7,9,6,13,Approved,6.17
+Delta Corp,glass,62.74,1.6,2.43,27,1,4,10,Not Approved,2.58
+Alpha Supplies,rubber,22,1.2,2.16,21,3,2,19,Not Approved,4.18
+Gamma Industries,copper,83.84,5.7,2.26,17,8,9,19,Approved with Deviation,6.22
+Delta Corp,copper,68.01,5.4,2.28,10,9,3,16,Not Approved,5.89
+Beta Traders,copper,56.05,5.5,5.17,22,9,7,16,Approved,5.89
+Alpha Supplies,glass,80.33,4.5,1.96,5,8,6,5,Approved with Deviation,5.34
+Beta Traders,glass,62.12,2.2,6.62,23,8,1,10,Not Approved,3.57
+Alpha Supplies,plastic,50.16,5.5,1.08,8,4,6,14,Not Approved,5.86
+Gamma Industries,copper,81.46,2.4,3.12,27,1,10,7,Approved,3.13
+Alpha Supplies,copper,98.23,1.4,2.24,5,5,3,19,Approved with Deviation,4.6
+Delta Corp,glass,81.76,5.7,1.12,29,2,8,2,Approved,3.13
+Delta Corp,aluminum,30.24,2.7,2.23,9,9,5,7,Not Approved,5.61
+Epsilon Ltd,steel,59.07,1.7,1.72,7,3,7,1,Not Approved,4.06
+Gamma Industries,rubber,99.27,8,3.01,28,4,8,11,Not Approved,4.37
+Alpha Supplies,rubber,31.28,2.9,4.96,25,10,7,17,Approved with Deviation,5.77
+Delta Corp,rubber,37.01,9.8,2.95,28,5,8,19,Not Approved,6.41
+Beta Traders,steel,30.95,6.6,7.43,17,5,4,20,Not Approved,6.07
+Delta Corp,glass,65.98,3.8,3.57,2,1,7,5,Approved with Deviation,4.71
+Alpha Supplies,plastic,83.45,7.5,2.14,24,7,5,10,Approved,4.7
+Gamma Industries,steel,84.32,6.9,0.51,9,6,8,1,Approved,5.19
+Gamma Industries,aluminum,21.56,8.5,4.74,5,8,4,9,Approved,7.02
+Gamma Industries,aluminum,28.51,4.1,6.67,11,3,6,13,Approved with Deviation,5.48
+Epsilon Ltd,rubber,76.39,4.8,5.71,25,1,4,13,Not Approved,3.37
+Gamma Industries,rubber,45.29,1.4,1.61,25,10,9,11,Approved,5.11
+Beta Traders,steel,63.23,7.5,2.95,14,1,3,11,Approved,4.54
+Epsilon Ltd,rubber,17.66,7.5,0.66,15,3,1,11,Approved,5.16
+Alpha Supplies,copper,92.98,4.2,7.2,29,2,2,17,Approved,2.89
+Alpha Supplies,aluminum,41.44,1,6.85,29,3,10,16,Not Approved,4.3
+Alpha Supplies,aluminum,18.64,3.2,3.81,15,8,7,19,Not Approved,6.54
+Beta Traders,copper,76.9,10,2.07,4,8,8,3,Approved,6.7
+Gamma Industries,aluminum,80.18,7.9,2.95,23,3,8,17,Approved with Deviation,5.27
+Beta Traders,steel,51.33,8,4.62,6,8,7,4,Not Approved,6.48
+Alpha Supplies,aluminum,37.1,1.4,7.15,29,10,8,14,Approved with Deviation,5.04
+Beta Traders,aluminum,22.68,9.2,6.47,30,6,2,10,Approved,4.95
+Beta Traders,plastic,76.6,5.8,4.55,25,6,6,8,Not Approved,4.24
+Gamma Industries,steel,55.12,3.4,7.83,14,3,10,4,Approved,4.67
+Alpha Supplies,plastic,20.69,1.4,5.15,17,8,8,13,Not Approved,5.71
+Gamma Industries,rubber,47.93,4.6,5.23,7,4,10,6,Approved,5.78
+Beta Traders,aluminum,74.92,2.1,2.06,29,2,2,12,Not Approved,2.36
+Alpha Supplies,plastic,13.95,9.7,5.63,13,6,6,13,Not Approved,7.14
+Beta Traders,plastic,24.27,7.1,3.83,3,6,5,14,Not Approved,7.06
+Delta Corp,glass,31.17,5.6,2.22,10,9,9,13,Approved with Deviation,7.16
+Gamma Industries,steel,21.99,7,5.96,19,8,7,19,Approved with Deviation,6.98
+Beta Traders,aluminum,17.07,3.2,2.18,13,7,7,3,Not Approved,5.34
+Epsilon Ltd,rubber,90.27,2.2,2.44,4,9,5,6,Approved,4.87
+Delta Corp,steel,98.24,4.9,3.61,28,10,3,8,Approved with Deviation,3.69
+Delta Corp,glass,61.95,4,5.32,2,3,6,15,Approved,5.71
+Gamma Industries,rubber,37.99,8.7,5.42,4,8,1,17,Not Approved,7.03
+Delta Corp,steel,82.94,1,5.39,1,9,9,3,Not Approved,5.31
+Delta Corp,glass,24.73,7.8,6.93,19,8,7,6,Approved with Deviation,6.12
+Gamma Industries,aluminum,30.32,2.7,2.6,4,9,2,15,Not Approved,6.09
+Beta Traders,glass,35.01,2.2,2.06,27,3,5,2,Not Approved,2.96
+Beta Traders,copper,58.81,1.3,4.89,8,6,9,10,Approved,5.34
+Epsilon Ltd,steel,13.82,9.4,6.76,18,9,2,16,Approved with Deviation,6.82
+Epsilon Ltd,steel,34.36,3.8,7.21,2,2,3,1,Not Approved,4.44
+Alpha Supplies,steel,85.07,9.3,5.21,6,1,2,7,Not Approved,4.66
+Epsilon Ltd,plastic,63.24,2.3,1.34,3,9,1,9,Approved,4.99
+Beta Traders,plastic,58.62,3.8,0.54,11,10,10,13,Approved with Deviation,6.62
+Beta Traders,copper,59.1,1.1,7.71,15,9,6,9,Approved,4.76
+Delta Corp,glass,76.9,4.3,5,19,10,10,2,Approved,5.09
+Delta Corp,aluminum,69.15,3.2,6.55,4,2,2,7,Not Approved,3.96
+Alpha Supplies,aluminum,13.77,6.1,4.24,1,9,10,14,Approved with Deviation,8.35
+Alpha Supplies,rubber,66.99,2.2,1.04,3,4,9,15,Approved,5.81
+Epsilon Ltd,aluminum,96.01,8.6,7.67,4,10,9,13,Approved with Deviation,7.34
+Epsilon Ltd,glass,74.39,4.2,1.89,30,6,6,16,Approved with Deviation,4.22
+Gamma Industries,plastic,60.03,7.8,7.17,13,10,6,7,Approved,6.22
+Alpha Supplies,plastic,60.09,1.5,2.98,28,10,4,4,Approved with Deviation,3.43
+Gamma Industries,copper,52.04,8.3,4.51,8,10,5,6,Not Approved,6.55
+Gamma Industries,rubber,68.43,6.7,0.57,1,8,1,7,Not Approved,5.62
+Epsilon Ltd,rubber,55.55,1.5,1.62,12,9,5,11,Approved with Deviation,5.09
+Gamma Industries,copper,26.11,9.4,3.19,22,8,1,5,Approved,5.25
+Alpha Supplies,steel,46.06,6.6,1.6,24,10,6,14,Approved,5.98
+Alpha Supplies,aluminum,31.86,8,7.98,22,7,5,17,Approved with Deviation,6.23
+Alpha Supplies,plastic,24.82,8.2,5.2,5,5,3,11,Approved,6.46
+Epsilon Ltd,plastic,26.46,3.1,5.56,19,7,4,9,Approved,4.78
+Delta Corp,copper,75.51,6.1,4.51,13,6,4,15,Approved with Deviation,5.35
+Epsilon Ltd,glass,86.87,7.3,2.31,29,3,5,16,Approved,4.12
+Delta Corp,copper,56.23,1.1,6.86,19,10,2,9,Approved,4.08
+Gamma Industries,glass,97.05,7.8,7.34,17,2,7,7,Approved with Deviation,4.35
+Beta Traders,aluminum,45.15,7.5,3.92,26,10,9,5,Not Approved,5.81
+Alpha Supplies,plastic,83.88,9.8,6.48,3,2,9,4,Approved,5.95
+Alpha Supplies,steel,12.27,3,1.09,8,6,9,16,Approved with Deviation,6.83
+Delta Corp,copper,87.38,2.8,5.86,27,6,8,13,Approved,4.02
+Alpha Supplies,aluminum,10.79,3.4,5.08,30,9,3,7,Approved,4.34
+Alpha Supplies,glass,91.69,1.6,6.71,29,5,4,1,Not Approved,1.94
+Gamma Industries,plastic,10.35,4.4,1.42,14,5,2,10,Approved,5.09
+Delta Corp,aluminum,18.43,3.4,1.63,5,8,5,18,Approved with Deviation,6.87
+Alpha Supplies,glass,39.31,7.5,4.21,7,6,5,3,Not Approved,5.82
+Alpha Supplies,rubber,98.54,3.6,4.46,7,8,8,3,Approved with Deviation,4.9
+Beta Traders,aluminum,14.45,4.7,2.32,4,7,2,15,Approved,6.43
+Delta Corp,rubber,44.37,7.1,6.51,13,1,5,19,Approved,5.71
+Beta Traders,rubber,43.07,4.4,0.73,9,2,6,4,Approved,4.63
+Beta Traders,copper,92.28,1,3.99,26,3,3,18,Approved,2.83
+Beta Traders,aluminum,18.12,9.5,4.75,27,3,8,4,Not Approved,5.28
+Epsilon Ltd,plastic,73.38,4.6,4.84,16,2,1,17,Approved,3.98
+Delta Corp,rubber,21.33,8.6,7.72,13,2,8,15,Approved,6.66
+Epsilon Ltd,aluminum,75.41,8.4,3.72,3,5,9,15,Approved with Deviation,7.07
+Gamma Industries,rubber,59.95,8.4,0.94,28,10,9,20,Approved with Deviation,6.76
+Delta Corp,steel,97.58,2.5,1.19,22,3,1,3,Approved,1.89
+Beta Traders,copper,79.68,2.5,6.18,7,4,2,16,Not Approved,4.44
+Alpha Supplies,copper,32.17,8.6,1.22,16,2,10,16,Approved,6.67
+Gamma Industries,rubber,75.48,3.5,2.98,29,7,8,5,Not Approved,3.76
+Alpha Supplies,rubber,99.1,4.8,7.39,27,1,1,16,Approved with Deviation,2.67
+Delta Corp,steel,79.95,8.2,7.63,26,7,10,4,Not Approved,5.06
+Beta Traders,rubber,49.69,9.5,6.77,6,6,4,11,Approved,6.58
+Beta Traders,copper,11.77,1.2,6.08,24,6,3,14,Approved with Deviation,4.36
+Alpha Supplies,glass,83.31,1.5,1.63,4,1,9,15,Not Approved,4.91
+Gamma Industries,plastic,85.88,1,4.09,1,8,8,12,Approved with Deviation,5.65
+Beta Traders,glass,46.86,8.1,6.12,26,8,2,7,Approved,4.71
+Epsilon Ltd,aluminum,55.08,6.1,6.33,10,9,3,10,Approved with Deviation,5.78
+Epsilon Ltd,rubber,57.38,9.5,7.78,6,5,7,17,Not Approved,7.21
+Beta Traders,rubber,40.49,9.4,5.95,6,4,10,19,Not Approved,7.9
+Alpha Supplies,plastic,30.62,3.1,7.91,15,2,5,16,Approved with Deviation,4.91
+Beta Traders,copper,68.69,2,2.65,1,2,1,13,Approved,4.23
+Gamma Industries,plastic,51.33,4.7,4.75,20,1,3,10,Not Approved,3.69
+Delta Corp,glass,96.46,3.2,7.05,4,4,6,20,Not Approved,5.43
+Gamma Industries,steel,93.56,6,5.97,20,1,10,8,Approved,4.21
+Beta Traders,copper,89.88,4.9,1.44,15,8,1,15,Approved with Deviation,4.61
+Gamma Industries,glass,57.57,8.4,4.2,8,2,9,9,Approved,6.11
+Alpha Supplies,rubber,39.28,6.8,5.69,27,1,8,13,Approved,4.8
+Alpha Supplies,rubber,82.11,3.2,6.44,24,8,9,11,Approved with Deviation,4.68
+Alpha Supplies,glass,50.55,1.5,6.21,28,8,4,20,Approved,4.48
+Delta Corp,glass,44.38,8.2,6.98,17,7,8,5,Approved,5.97
+Delta Corp,plastic,44.74,7.1,5.34,19,2,6,10,Approved,4.93
+Alpha Supplies,aluminum,33.45,8.4,5.71,10,4,6,4,Not Approved,5.81
+Gamma Industries,steel,33.87,8.5,7.46,17,4,5,2,Approved with Deviation,5.06
+Alpha Supplies,plastic,45.84,5.8,5.18,29,7,1,12,Approved,4.14
+Alpha Supplies,steel,23.14,3.2,3.1,18,4,9,15,Not Approved,5.67
+Delta Corp,plastic,57.19,8.5,3.52,19,2,10,4,Not Approved,5.18
+Alpha Supplies,plastic,79.05,8.1,6.71,22,1,4,4,Approved,3.52
+Delta Corp,copper,70.37,9.6,1.23,25,6,6,14,Approved with Deviation,5.55
+Delta Corp,glass,14.4,6.3,5.8,23,9,4,5,Not Approved,5.34
+Epsilon Ltd,steel,98.43,2.4,6.06,29,7,5,12,Not Approved,3.27
+Alpha Supplies,glass,34.63,7.9,7.92,10,9,1,17,Approved,6.67
+Gamma Industries,aluminum,19.05,2.3,6.71,5,7,10,10,Approved with Deviation,6.64
+Epsilon Ltd,glass,79.77,1.8,0.95,11,1,5,2,Not Approved,2.98
+Alpha Supplies,aluminum,72.32,7.5,5.37,13,5,9,4,Approved with Deviation,5.45
+Alpha Supplies,copper,27.4,2.2,0.59,21,1,3,16,Approved,3.93
+Delta Corp,aluminum,27.43,6.9,5.23,8,8,8,20,Approved,7.84
+Delta Corp,aluminum,34.39,7.3,0.81,24,6,8,11,Approved with Deviation,5.77
+Alpha Supplies,glass,77.91,8,1.72,26,10,3,16,Approved with Deviation,5.35
+Alpha Supplies,glass,73.62,4.8,1.86,10,6,5,5,Approved,4.71
+Alpha Supplies,steel,57.92,7.1,4.58,5,10,8,14,Approved,7.47
+Gamma Industries,plastic,36.46,1.5,5.26,6,5,6,3,Approved with Deviation,4.73
+Gamma Industries,rubber,42.3,3.8,3.49,10,9,3,15,Not Approved,5.88
+Alpha Supplies,rubber,32.65,1.1,1.52,27,10,1,11,Approved with Deviation,3.91
+Beta Traders,aluminum,43.86,4,2.34,7,8,3,18,Not Approved,6.18
+Gamma Industries,steel,64.68,3.1,1.05,27,1,5,11,Approved with Deviation,3.07
+Alpha Supplies,plastic,43.74,1.9,5.16,24,8,9,10,Approved with Deviation,4.92
+Beta Traders,aluminum,53.25,3.7,6.73,2,8,3,15,Not Approved,6.08
+Beta Traders,glass,49.73,1,1.01,1,4,2,12,Approved,4.69
+Beta Traders,aluminum,62.43,8,7.2,20,10,8,20,Not Approved,7.03
+Delta Corp,aluminum,40.29,1.2,1.11,11,3,4,2,Not Approved,3.6
+Epsilon Ltd,rubber,37.9,4.9,6.19,12,5,2,13,Approved,5.14
+Beta Traders,steel,63.05,6.7,3.53,10,8,8,12,Approved with Deviation,6.53
+Delta Corp,rubber,66.9,8.1,3.16,20,1,7,20,Approved with Deviation,5.48
+Beta Traders,plastic,63.62,3.1,6.88,9,6,8,19,Not Approved,6.09
+Delta Corp,glass,59.21,3.1,1.88,4,2,8,9,Approved,5.14
+Gamma Industries,plastic,18.01,7.8,1.66,12,3,1,11,Approved with Deviation,5.41
+Beta Traders,glass,35.54,2.3,5.83,15,2,4,2,Approved with Deviation,3.48
+Delta Corp,aluminum,95.42,8,5.75,12,4,7,7,Approved,5.04
+Gamma Industries,aluminum,93.21,1.1,2.49,12,1,5,19,Approved,3.85
+Delta Corp,aluminum,46.94,3.3,5.97,15,2,9,19,Not Approved,5.53
+Delta Corp,plastic,31.5,5.6,3.76,13,10,2,6,Approved,5.53
+Epsilon Ltd,plastic,13.89,7.8,3.95,1,10,1,12,Approved,7.33
+Alpha Supplies,plastic,17.66,3.9,0.5,6,3,3,14,Approved,5.57
+Gamma Industries,copper,86.93,7.8,7.13,6,4,1,9,Not Approved,4.78
+Delta Corp,steel,17.62,3.6,3.87,28,6,10,6,Approved with Deviation,4.94
+Gamma Industries,rubber,94.13,5.9,5.66,23,2,7,11,Approved with Deviation,3.91
+Alpha Supplies,rubber,45.14,9.8,6.7,12,2,8,14,Approved,6.53
+Gamma Industries,aluminum,17.23,2,4.71,15,7,4,12,Approved with Deviation,5.19
+Epsilon Ltd,copper,48.64,9.9,3.41,11,8,2,8,Approved,6.12
+Gamma Industries,glass,55.82,6,2.56,19,9,7,17,Approved with Deviation,6.27
+Alpha Supplies,copper,36.34,9.4,6.8,10,3,10,12,Not Approved,7.02
+Beta Traders,steel,11.22,3.7,5.52,13,4,4,14,Approved,5.46
+Gamma Industries,glass,56.6,6,2.87,14,3,2,9,Not Approved,4.34
+Alpha Supplies,aluminum,75.93,8.8,3.42,3,10,10,13,Approved,7.9
+Gamma Industries,aluminum,13.23,2.5,0.83,9,3,8,18,Approved,6.2
+Alpha Supplies,rubber,51.29,6.9,4.33,16,5,6,15,Not Approved,5.82
+Alpha Supplies,copper,82.05,9.8,0.54,7,2,6,3,Approved with Deviation,5.19
+Alpha Supplies,rubber,34.74,1.8,1.12,18,6,7,19,Not Approved,5.51
+Alpha Supplies,rubber,41.04,8.1,1.7,7,2,8,16,Approved with Deviation,6.74
+Delta Corp,copper,75.42,3.7,7.45,9,3,1,4,Approved with Deviation,3.41
+Alpha Supplies,steel,30.44,1.9,6.7,27,7,3,12,Approved with Deviation,4.02
+Beta Traders,glass,54.77,6.2,2.26,12,7,1,1,Not Approved,4.39
+Epsilon Ltd,glass,31.16,6.9,0.68,7,9,7,8,Approved,6.95
+Alpha Supplies,glass,64.21,5.4,0.51,13,6,6,3,Not Approved,4.78
+Delta Corp,glass,99.35,7.8,1.24,4,7,6,4,Not Approved,5.55
+Alpha Supplies,plastic,32.37,7.5,3.81,23,9,10,5,Approved with Deviation,6.21
+Delta Corp,copper,23.55,8.4,1.83,11,3,2,18,Approved with Deviation,6.19
+Delta Corp,rubber,53.11,2.8,3.65,9,1,4,1,Not Approved,3.49
+Gamma Industries,glass,67.26,7.8,2.96,3,6,10,7,Approved with Deviation,6.78
+Delta Corp,glass,26.66,3.5,7.5,29,3,7,15,Approved with Deviation,4.49
+Epsilon Ltd,copper,15.11,7.7,4.12,6,5,3,17,Approved with Deviation,6.89
+Epsilon Ltd,plastic,78.92,4.9,6.23,22,10,1,9,Approved,4.15
+Epsilon Ltd,plastic,51.3,2.9,5.04,25,9,3,2,Not Approved,3.59
+Beta Traders,plastic,66.75,4.6,5.5,22,6,2,5,Approved,3.53
+Gamma Industries,rubber,62.35,1.9,1.85,11,4,7,15,Approved,4.99
+Gamma Industries,glass,66.23,1.8,7.08,7,3,7,15,Not Approved,5.02
+Gamma Industries,aluminum,10.95,8.3,3.8,4,10,10,11,Approved,8.55
+Epsilon Ltd,aluminum,37.73,8.1,3.63,24,10,10,2,Not Approved,6.1
+Beta Traders,glass,53.14,5.9,7.95,3,7,7,17,Approved with Deviation,7.06
+Beta Traders,steel,63.19,2.2,5.92,29,1,2,10,Approved with Deviation,2.26
+Beta Traders,aluminum,74.65,6.3,6.39,16,8,5,10,Approved with Deviation,5.27
+Gamma Industries,rubber,98.54,4.8,3.29,29,8,6,8,Approved with Deviation,3.75
+Gamma Industries,rubber,78.3,4.7,3.39,14,4,4,11,Approved,4.36
+Alpha Supplies,steel,96.46,4.3,7.19,12,7,10,3,Not Approved,4.89
+Gamma Industries,aluminum,21.76,3.8,4.04,19,1,6,5,Approved with Deviation,4.09
+Gamma Industries,plastic,92.51,9.2,7.67,12,9,8,20,Approved,7.2
+Gamma Industries,steel,97.69,5.1,7.88,24,3,8,2,Approved with Deviation,3.25
+Gamma Industries,rubber,65.8,7.8,5,23,6,1,17,Approved with Deviation,4.86
+Gamma Industries,aluminum,12.59,8.4,3.19,5,10,10,13,Approved with Deviation,8.63
+Epsilon Ltd,copper,19.13,9.8,4.05,2,7,3,5,Not Approved,6.91
+Alpha Supplies,glass,42.98,2.6,3.67,15,6,6,10,Approved,4.93
+Epsilon Ltd,rubber,35.17,6.6,7.17,11,3,6,13,Approved with Deviation,5.88
+Epsilon Ltd,rubber,76.08,4.2,0.79,4,6,7,9,Not Approved,5.56
+Alpha Supplies,aluminum,89.68,7.3,5.38,19,10,8,8,Not Approved,5.65
+Alpha Supplies,aluminum,21.7,6.2,7.75,17,4,8,6,Approved,5.53
+Gamma Industries,rubber,70.73,6.8,6.78,2,10,7,9,Approved with Deviation,6.89
+Epsilon Ltd,steel,67.02,2.5,4.13,13,9,7,11,Approved,5.35
+Delta Corp,copper,65.24,6.4,7.04,24,10,10,6,Approved,5.65
+Delta Corp,steel,72.75,7.1,4.43,9,7,10,4,Approved with Deviation,6.08
+Epsilon Ltd,plastic,70.65,6.5,6.22,24,5,3,5,Approved with Deviation,3.72
+Gamma Industries,aluminum,57.15,5.4,0.61,5,4,4,19,Not Approved,6.01
+Epsilon Ltd,rubber,44.03,4.9,7.21,19,2,2,16,Not Approved,4.35
+Epsilon Ltd,steel,72.72,1.4,6.4,27,8,5,16,Approved with Deviation,4.04
+Gamma Industries,copper,26.21,1.3,5.39,7,6,6,2,Not Approved,4.85
+Gamma Industries,glass,84.28,6.7,3.21,13,9,6,2,Approved,5.11
+Beta Traders,aluminum,80.52,5,7.63,12,3,5,4,Approved,3.99
+Epsilon Ltd,glass,41.04,1.2,7.14,27,3,9,11,Not Approved,3.95
+Alpha Supplies,steel,60.67,2,5.44,16,3,3,6,Approved with Deviation,3.27
+Epsilon Ltd,glass,51.48,8.3,3.65,10,10,4,6,Approved,6.27
+Gamma Industries,plastic,76.57,4.7,2.53,28,3,10,5,Not Approved,3.75
+Alpha Supplies,copper,82.05,7,2.45,11,1,10,8,Not Approved,5.19
+Alpha Supplies,aluminum,23.97,3.3,0.82,20,3,6,10,Approved with Deviation,4.57
+Alpha Supplies,steel,41.09,9.1,2.61,6,6,1,8,Approved with Deviation,5.95
+Beta Traders,rubber,64.05,6.9,7.86,27,7,4,8,Not Approved,4.37
+Gamma Industries,plastic,46.32,7.2,7.1,18,7,5,1,Approved with Deviation,4.92
+Epsilon Ltd,rubber,60.01,5.1,3.66,15,6,5,19,Not Approved,5.69
+Delta Corp,rubber,15.34,8.5,4.84,17,7,4,7,Approved with Deviation,6.01
+Alpha Supplies,steel,22.95,1.6,3.23,7,10,10,14,Approved,7.06
+Alpha Supplies,steel,61.63,3,1.47,13,8,5,7,Approved with Deviation,4.78
+Alpha Supplies,plastic,25.43,9.2,6.46,26,3,5,11,Approved,5.25
+Beta Traders,copper,13.79,6.4,4.67,2,2,6,3,Not Approved,5.86
+Epsilon Ltd,plastic,54.97,9.2,2.53,1,5,3,1,Approved with Deviation,5.72
+Epsilon Ltd,rubber,44.09,8.9,4.05,16,3,8,6,Approved with Deviation,5.65
+Beta Traders,plastic,30.06,1.5,2.6,13,4,2,12,Approved,4.28
+Epsilon Ltd,aluminum,65.38,8.4,6.37,22,5,6,16,Not Approved,5.58
+Beta Traders,plastic,71.09,4,1.58,5,2,10,5,Approved with Deviation,5.08
+Gamma Industries,glass,92.88,7.6,5.6,14,6,10,15,Approved with Deviation,6.22
+Delta Corp,glass,50.73,6.4,0.92,20,8,6,14,Not Approved,5.84
+Gamma Industries,glass,39.91,9.9,4.36,12,9,5,18,Not Approved,7.53
+Beta Traders,glass,29.83,1.9,1,19,3,5,17,Approved,4.64
+Beta Traders,copper,44.7,5.3,2.02,26,5,1,20,Approved,4.56
+Epsilon Ltd,glass,35.81,4,3.37,15,5,3,14,Approved with Deviation,5.01
+Beta Traders,aluminum,67.85,3.3,6.51,25,9,4,13,Approved with Deviation,4.4
+Delta Corp,plastic,19.35,5.8,5.52,24,8,4,17,Approved with Deviation,5.84
+Delta Corp,rubber,83.19,9.6,2.95,15,1,1,11,Approved with Deviation,4.3
+Alpha Supplies,steel,83.74,9.1,1.81,11,10,4,19,Approved with Deviation,6.86
+Delta Corp,aluminum,42.45,8.8,1.96,5,3,1,19,Not Approved,6.31
+Beta Traders,aluminum,16.48,4,1.39,25,1,2,16,Not Approved,4.04
+Beta Traders,plastic,41.89,10,4.97,4,8,9,2,Approved with Deviation,7.3
+Delta Corp,rubber,60.56,1.2,6.22,20,4,4,1,Approved with Deviation,2.77
+Gamma Industries,copper,93.5,3.5,6.53,2,8,9,10,Approved with Deviation,5.96
+Beta Traders,aluminum,68.81,9.5,2.7,27,6,4,1,Not Approved,4.14
+Delta Corp,plastic,50.95,4.3,2.52,8,2,4,10,Not Approved,4.71
+Alpha Supplies,glass,15.86,5.5,3.35,12,9,1,3,Approved with Deviation,5.29
+Alpha Supplies,plastic,15.81,7.4,5,23,6,2,6,Approved with Deviation,4.86
+Delta Corp,copper,77.44,4.6,0.79,3,7,10,9,Approved,6.28
+Alpha Supplies,plastic,74.99,1.7,4.74,14,6,10,8,Approved,4.78
+Epsilon Ltd,glass,32.54,7.5,2.51,23,6,8,18,Approved,6.43
+Delta Corp,plastic,37.75,4.9,3.56,22,9,3,3,Approved,4.47
+Beta Traders,copper,19.99,7.4,1.84,3,4,9,19,Approved,7.86
+Alpha Supplies,rubber,90.29,6.4,4.83,11,2,1,5,Approved,3.52
+Alpha Supplies,glass,23.27,2.1,1.25,29,7,1,8,Approved,3.44
+Alpha Supplies,steel,31.76,5.3,1.58,12,2,1,9,Approved with Deviation,4.41
+Delta Corp,plastic,64.89,6.4,6.43,22,6,7,12,Not Approved,5.19
+Beta Traders,rubber,23.94,2,3.08,26,4,5,5,Approved with Deviation,3.53
+Gamma Industries,steel,38.22,8.4,6.55,1,1,9,19,Approved with Deviation,7.47
+Gamma Industries,steel,13.43,5.4,6.13,12,1,7,11,Not Approved,5.6
+Alpha Supplies,copper,21.22,7.1,7.16,22,4,5,3,Approved with Deviation,4.71
+Delta Corp,rubber,72.91,6.1,4.77,25,6,6,14,Approved with Deviation,4.81
+Beta Traders,rubber,12.77,9,1.5,7,9,7,15,Approved,8.17
+Epsilon Ltd,copper,43.14,3.8,6.17,24,7,5,19,Approved with Deviation,5.24
+Delta Corp,rubber,52.19,5.1,7.27,24,10,4,5,Not Approved,4.61
+Delta Corp,plastic,68.87,6.1,6.69,18,1,8,19,Approved,5.26
+Beta Traders,glass,19.69,5.4,0.78,23,4,6,11,Approved with Deviation,5.08
+Gamma Industries,rubber,20.86,8.1,5.92,25,7,3,11,Approved,5.47
+Beta Traders,glass,49.85,5.5,4.46,3,1,7,16,Not Approved,6.05
+Epsilon Ltd,glass,56.44,2.6,5.64,7,10,6,10,Approved with Deviation,5.86
+Beta Traders,rubber,45.96,6.1,3.34,27,10,7,8,Approved,5.38
+Beta Traders,rubber,20.98,8.5,4.48,21,7,2,18,Approved,6.19
+Gamma Industries,plastic,22.71,7.4,5,7,7,6,19,Approved,7.55
+Gamma Industries,plastic,93.41,2.9,3.51,12,6,5,16,Approved,4.73
+Beta Traders,aluminum,20.32,1.6,6.29,15,7,8,12,Not Approved,5.67
+Epsilon Ltd,plastic,38.58,1.3,7.54,20,2,10,17,Not Approved,4.92
+Beta Traders,aluminum,68.81,5.4,2.89,3,10,7,3,Approved,6.12
+Beta Traders,plastic,93.14,2.1,1.31,25,5,8,13,Not Approved,3.78
+Beta Traders,steel,74.52,1.2,7.94,18,7,7,10,Approved with Deviation,4.27
+Alpha Supplies,glass,60.17,9.1,3.96,29,7,2,9,Not Approved,4.51
+Delta Corp,rubber,40.69,8,2.36,14,7,8,9,Approved with Deviation,6.48
+Gamma Industries,copper,53.16,5.3,1.89,13,7,10,7,Approved with Deviation,5.97
+Alpha Supplies,plastic,88.83,9.7,1.61,13,6,1,6,Approved,4.74
+Alpha Supplies,plastic,49.95,1.5,4.27,11,3,1,2,Approved,3.07
+Beta Traders,glass,69.81,4.5,2.41,26,2,2,17,Not Approved,3.49
+Alpha Supplies,rubber,39.95,7.4,7.26,12,3,1,7,Not Approved,4.71
+Epsilon Ltd,aluminum,90.68,3.9,2.02,13,6,6,17,Approved with Deviation,5.13
+Epsilon Ltd,glass,60.21,2.1,3.14,21,7,7,17,Not Approved,4.99
+Alpha Supplies,plastic,52.59,9.5,7.57,26,4,7,18,Approved with Deviation,5.88
+Beta Traders,steel,72.58,1,6.42,24,1,10,4,Approved with Deviation,2.96
+Alpha Supplies,steel,86.31,5.2,7.86,23,3,7,19,Approved,4.64
+Epsilon Ltd,copper,47.74,3.9,4.05,1,1,2,8,Approved with Deviation,4.55
+Epsilon Ltd,copper,14.83,3,4.34,18,8,6,16,Approved with Deviation,5.98
+Gamma Industries,copper,29.24,3.7,0.54,21,7,7,11,Approved,5.33
+Beta Traders,aluminum,34.98,5.4,6.87,14,4,2,15,Approved,5.15
+Epsilon Ltd,rubber,96.18,3.1,4.44,8,10,4,17,Not Approved,5.52
+Gamma Industries,copper,35.91,3.4,6.04,17,2,2,5,Approved,3.48
+Gamma Industries,copper,90.04,9,7.59,23,10,1,4,Approved with Deviation,4.37
+Beta Traders,rubber,20.56,8.5,3.72,17,8,10,9,Not Approved,7.13
+Gamma Industries,rubber,43.46,1,6.36,4,6,4,1,Approved with Deviation,4.36
+Beta Traders,rubber,26.74,8.1,4.12,22,5,5,9,Approved,5.43
+Epsilon Ltd,glass,72.39,5.6,4.4,20,4,7,6,Not Approved,4.3
+Delta Corp,glass,82.65,3,3.37,7,1,4,19,Approved,4.57
+Alpha Supplies,copper,41.29,3.3,7.35,16,7,6,18,Not Approved,5.77
+Delta Corp,aluminum,35.86,8,6.1,30,8,6,4,Approved,4.96
+Epsilon Ltd,rubber,55.74,3.7,3.3,3,4,7,6,Approved with Deviation,5.3
+Delta Corp,steel,24.9,6.8,6.96,10,1,3,3,Not Approved,4.64
+Delta Corp,steel,46,5.1,3.52,17,8,4,13,Approved,5.47
+Beta Traders,rubber,20.56,7.2,1.72,17,6,1,5,Approved,4.92
+Alpha Supplies,copper,48.68,3.4,4.02,2,1,7,3,Approved,4.74
+Alpha Supplies,copper,37.35,9.3,4.35,29,4,5,12,Approved,5.12
+Epsilon Ltd,copper,79.14,7.1,6.92,30,4,4,8,Approved with Deviation,3.53
+Delta Corp,rubber,75.63,3.6,3.66,27,10,10,8,Approved with Deviation,4.89
+Beta Traders,rubber,84.78,7.6,1.32,16,7,2,2,Not Approved,4.18
+Beta Traders,steel,15.03,8.3,5.59,6,2,4,14,Not Approved,6.48
+Alpha Supplies,steel,34.5,1.7,5,13,10,2,14,Approved with Deviation,5.31
+Gamma Industries,plastic,23.37,8.4,6.4,6,7,2,2,Not Approved,5.93
+Alpha Supplies,aluminum,60.88,8.4,1.72,6,7,9,3,Approved with Deviation,6.49
+Beta Traders,rubber,66.72,2.3,5.19,21,1,8,12,Approved with Deviation,3.81
+Gamma Industries,copper,33.64,1.5,6.05,9,1,8,16,Approved with Deviation,5.25
+Epsilon Ltd,glass,92.79,9.2,1.68,30,6,4,17,Approved,4.72
+Gamma Industries,copper,80.48,2.5,2.27,28,9,1,2,Not Approved,2.58
+Gamma Industries,rubber,80.51,6.6,3.43,15,10,3,11,Approved,5.39
+Delta Corp,copper,82.3,3.1,4.14,28,4,8,17,Approved,4.09
+Gamma Industries,glass,56.39,6.5,3.01,22,1,2,17,Approved,4.21
+Beta Traders,plastic,57.32,4.7,2.4,21,7,5,13,Approved with Deviation,4.96
+Delta Corp,rubber,47.15,4.3,4.15,5,2,9,11,Not Approved,5.79
+Alpha Supplies,glass,84.98,1.2,5.61,6,8,4,13,Approved with Deviation,4.84
+Epsilon Ltd,glass,89.86,4.2,4.18,3,9,6,12,Not Approved,5.94
+Gamma Industries,steel,64.8,3.2,5.3,21,5,3,7,Not Approved,3.49
+Alpha Supplies,glass,63.73,4.1,5.56,10,2,10,4,Approved,4.8
+Beta Traders,steel,36.86,5.1,7.78,17,8,10,6,Not Approved,5.98
+Delta Corp,copper,24.81,1.3,2.25,5,4,8,7,Not Approved,5.38
+Delta Corp,steel,92.02,1.4,5.01,7,1,7,1,Approved with Deviation,3.21
+Alpha Supplies,plastic,27.2,5.7,1.5,10,8,3,17,Approved,6.49
+Alpha Supplies,copper,35.46,2.4,6.3,25,9,4,8,Approved,4.33
+Gamma Industries,aluminum,55.5,8.3,1.1,21,4,4,7,Not Approved,4.65
+Delta Corp,steel,42.05,3.8,6.68,13,3,1,3,Approved with Deviation,3.59
+Gamma Industries,glass,47.62,7.8,2.59,6,9,7,15,Approved with Deviation,7.47
+Beta Traders,glass,87.91,3,2.55,26,10,1,1,Not Approved,2.77
+Epsilon Ltd,glass,89.91,9.2,7.23,4,2,2,12,Not Approved,5.22
+Beta Traders,glass,64.35,5.2,3.29,3,2,9,3,Not Approved,5.25
+Gamma Industries,steel,71.75,4.8,3.06,11,2,1,15,Not Approved,4.23
+Gamma Industries,rubber,71.56,3,0.92,11,1,8,20,Not Approved,5.14
+Alpha Supplies,glass,75.01,9.4,1.52,14,2,6,19,Approved with Deviation,5.95
+Gamma Industries,steel,33.96,3.4,1.37,26,5,3,10,Approved,3.89
+Delta Corp,aluminum,72.09,1.6,5.86,11,8,2,20,Not Approved,5.01
+Gamma Industries,copper,49.11,1,1.51,16,9,3,9,Not Approved,4.37
+Gamma Industries,copper,81.46,6.8,2.84,8,8,3,3,Approved with Deviation,4.98
+Beta Traders,plastic,28.57,1.4,7.76,9,1,5,17,Not Approved,4.93
+Delta Corp,steel,33.46,5.4,3.99,30,9,9,10,Approved with Deviation,5.53
+Delta Corp,rubber,35.98,3.7,6.53,7,5,2,17,Approved with Deviation,5.56
+Beta Traders,glass,72.86,9.1,6.14,28,6,2,12,Approved,4.46
+Beta Traders,plastic,54.55,6.3,6.45,15,5,1,2,Approved,3.99
+Beta Traders,glass,78.26,6.3,5.56,30,6,8,20,Approved,5.19
+Alpha Supplies,glass,67.99,2.4,7.76,8,8,9,2,Approved with Deviation,5.13
+Epsilon Ltd,copper,84.18,3.7,0.53,21,7,3,5,Approved,3.45
+Gamma Industries,copper,54.52,2.5,1.8,8,1,4,16,Approved,4.6
+Alpha Supplies,plastic,86.9,8.4,4.99,4,3,10,13,Approved with Deviation,6.53
+Alpha Supplies,copper,50.76,3.5,3.64,19,2,1,3,Not Approved,2.85
+Delta Corp,plastic,75.42,5.1,3.19,14,6,8,3,Approved with Deviation,4.78
+Alpha Supplies,glass,53.81,9.6,7.9,24,10,4,12,Not Approved,6.01
+Beta Traders,plastic,71.12,1.2,5.59,17,4,9,9,Approved,4.16
+Gamma Industries,steel,65.64,4.1,4.68,24,1,3,1,Approved,2.41
+Delta Corp,steel,71,9.3,2.65,11,3,8,6,Not Approved,5.66
+Delta Corp,steel,23.34,7.1,7.86,3,2,9,6,Not Approved,6.47
+Alpha Supplies,copper,17.79,3.2,2.98,3,8,10,17,Approved,7.65
+Beta Traders,plastic,38.11,6.8,1.17,16,1,2,2,Approved with Deviation,3.82
+Beta Traders,copper,83.68,7.7,7.46,9,9,1,11,Not Approved,5.51
+Alpha Supplies,aluminum,25.01,6.5,1.14,24,10,8,12,Not Approved,6.42
+Gamma Industries,glass,56.31,5.2,1.12,21,7,10,5,Not Approved,5.22
+Alpha Supplies,plastic,64.9,5.4,2.6,30,6,7,4,Not Approved,3.86
+Alpha Supplies,copper,28.26,7.2,2.81,12,1,3,5,Not Approved,4.69
+Gamma Industries,steel,11.55,6.9,4.19,30,2,2,7,Not Approved,3.83
+Beta Traders,plastic,94.2,1.1,6.85,14,7,10,5,Approved,4.3
+Gamma Industries,copper,20.91,8.4,5.46,8,6,4,18,Not Approved,7.18
+Gamma Industries,rubber,37.77,6.2,3.47,14,5,2,12,Not Approved,5.19
+Beta Traders,rubber,44,2.6,7.02,22,7,5,14,Approved with Deviation,4.74
+Gamma Industries,glass,36.35,6.8,4.52,1,1,1,20,Approved,6.05
+Beta Traders,copper,88.68,7.5,1,18,5,1,10,Approved,4.12
+Epsilon Ltd,copper,71.77,6,3.12,7,3,6,12,Not Approved,5.41
+Beta Traders,rubber,90.01,6.1,7.4,29,10,4,4,Not Approved,3.84
+Epsilon Ltd,copper,77.85,5.2,5.77,3,2,4,8,Approved,4.67
+Beta Traders,copper,97.88,7.4,2.89,2,8,4,3,Approved with Deviation,5.4
+Alpha Supplies,aluminum,30.17,5,7.03,10,6,8,20,Approved,6.98
+Delta Corp,copper,21.13,2.1,6.23,8,9,10,3,Approved with Deviation,6.14
+Gamma Industries,rubber,21.5,8.1,4.21,16,3,7,7,Approved,5.76
+Beta Traders,aluminum,90.94,2,2.42,27,8,2,10,Approved,2.99
+Alpha Supplies,glass,31.86,1.3,3.04,17,4,2,10,Approved,3.8
+Gamma Industries,glass,95.45,2.9,4.15,30,3,5,6,Not Approved,2.3
+Delta Corp,aluminum,82.78,7.2,1.69,17,4,3,10,Not Approved,4.36
+Beta Traders,glass,28.98,2.4,5.65,5,10,6,13,Approved,6.59
+Delta Corp,rubber,56.4,1.6,3.87,25,3,6,14,Approved with Deviation,3.71
+Alpha Supplies,steel,20.31,2.4,6.84,16,7,4,4,Approved with Deviation,4.56
+Delta Corp,plastic,84.37,4.8,4.35,7,2,9,6,Approved with Deviation,4.83
+Gamma Industries,glass,22.25,9.2,0.82,8,10,3,18,Approved,7.77
+Beta Traders,steel,58.23,2.1,3.68,3,1,10,1,Approved with Deviation,4.57
+Delta Corp,glass,77.9,6.2,6.49,24,1,10,20,Not Approved,5.12
+Beta Traders,glass,44.98,7.5,7.97,20,1,10,12,Approved with Deviation,5.54
+Gamma Industries,plastic,87.53,5.1,1.68,1,5,10,17,Approved with Deviation,6.67
+Alpha Supplies,steel,55.93,8.8,3.95,13,2,3,9,Approved,4.98
+Beta Traders,aluminum,39.85,1.1,6.46,26,6,5,12,Not Approved,3.94
+Beta Traders,aluminum,62.43,2.8,7.17,5,9,10,1,Approved with Deviation,5.72
+Epsilon Ltd,glass,88.67,6.2,4.62,21,3,1,11,Approved with Deviation,3.43
+Delta Corp,steel,43.73,1.3,4.97,18,1,6,5,Approved,3.33
+Alpha Supplies,plastic,40.94,7.5,3.45,22,10,10,15,Not Approved,7.04
+Beta Traders,steel,72.01,3.3,4.16,6,8,5,11,Not Approved,5.45
+Gamma Industries,rubber,98.01,7.9,0.81,2,6,5,1,Approved with Deviation,5.2
+Delta Corp,copper,77.3,2.6,4.59,11,5,5,5,Not Approved,4
+Beta Traders,rubber,63.02,3,1.45,9,6,7,4,Not Approved,4.8
+Gamma Industries,steel,30.8,5.8,6.07,20,6,3,3,Approved,4.44
+Beta Traders,aluminum,57.39,5.7,7.36,21,4,1,7,Approved,3.65
+Epsilon Ltd,steel,30.67,4.3,5.1,14,9,2,7,Not Approved,5.14
+Alpha Supplies,rubber,40.49,4.2,6.52,16,3,3,13,Approved,4.54
+Alpha Supplies,copper,19.76,3.1,7.14,29,5,9,20,Not Approved,5.49
+Delta Corp,steel,57.69,5.6,7.34,3,7,1,18,Approved,6.1
+Beta Traders,plastic,84.34,3.8,5.38,14,3,4,1,Not Approved,3.19
+Epsilon Ltd,plastic,88.48,4.8,0.75,12,6,10,7,Approved with Deviation,5.26
+Beta Traders,copper,48.21,6.2,2.84,29,5,10,19,Approved with Deviation,5.76
+Beta Traders,steel,77.84,7.1,2.02,22,5,4,13,Not Approved,4.61
+Alpha Supplies,plastic,59.75,4,7.6,25,3,3,3,Approved,2.86
+Beta Traders,glass,21.84,7.3,4.1,23,5,3,13,Approved,5.27
+Alpha Supplies,rubber,80.36,7.8,7.13,22,8,1,16,Not Approved,4.94
+Beta Traders,plastic,37.95,9.2,6.07,15,1,9,8,Approved,5.87
+Epsilon Ltd,plastic,23.96,4.2,7.07,3,7,8,16,Approved with Deviation,7.23
+Delta Corp,glass,21.21,3.3,6.7,3,10,6,10,Approved with Deviation,6.79
+Beta Traders,steel,80.05,8.8,3.26,2,6,10,12,Not Approved,7.23
+Gamma Industries,aluminum,75.84,4.1,5.33,11,9,6,4,Not Approved,5
+Beta Traders,plastic,70.61,6.6,8,29,7,5,19,Not Approved,5.05
+Alpha Supplies,steel,37.63,5.7,2.02,9,5,6,13,Not Approved,6.1
+Gamma Industries,glass,45.9,4.9,1.02,11,7,7,20,Not Approved,6.66
+Alpha Supplies,aluminum,66.35,1.5,2.57,26,5,4,1,Approved,2.5
+Alpha Supplies,plastic,71.72,6.6,0.88,7,1,3,12,Approved with Deviation,4.78
+Delta Corp,rubber,86.21,5.2,1.85,6,7,10,7,Approved with Deviation,5.92
+Delta Corp,steel,15.67,8.5,2.94,19,7,5,11,Not Approved,6.32
+Alpha Supplies,copper,32.44,8.4,5.77,29,3,8,13,Approved,5.39
+Alpha Supplies,rubber,83.07,7.2,1.93,8,6,10,8,Not Approved,6.16
+Beta Traders,steel,88.51,3.3,2.62,21,9,3,2,Not Approved,3.38
+Alpha Supplies,plastic,86.7,5,4.26,2,9,1,2,Approved,4.72
+Epsilon Ltd,glass,94.31,1,3.05,16,9,8,16,Approved,4.97
+Alpha Supplies,copper,64.06,5.9,2.28,1,3,1,11,Approved with Deviation,5.08
+Gamma Industries,plastic,91.9,6.9,7.1,14,5,6,8,Not Approved,4.82
+Epsilon Ltd,steel,22.25,2.7,3.35,9,1,1,11,Approved with Deviation,4.23
+Epsilon Ltd,aluminum,39.32,9.9,5.41,5,1,7,2,Approved with Deviation,5.91
+Gamma Industries,copper,44.1,7.8,4.17,24,8,5,15,Approved,5.87
+Beta Traders,plastic,68.61,7.5,4.52,6,10,10,5,Approved,6.95
+Delta Corp,rubber,69.94,3.5,2.49,21,6,1,6,Approved,3.25
+Delta Corp,plastic,16.03,5,4.57,17,3,10,4,Approved,5.38
+Beta Traders,aluminum,63.78,9.8,6.9,24,10,6,14,Approved with Deviation,6.35
+Epsilon Ltd,steel,28.62,3.9,3.52,12,5,4,18,Approved,5.75
+Epsilon Ltd,aluminum,36.65,4.5,5.71,15,3,7,7,Not Approved,4.88
+Beta Traders,plastic,15.87,6.8,6.43,16,8,7,20,Not Approved,7.31
+Epsilon Ltd,aluminum,46.31,2.1,1.25,5,9,6,6,Approved with Deviation,5.59
+Beta Traders,steel,58.71,8.7,5.57,28,8,8,8,Approved with Deviation,5.49
+Gamma Industries,steel,76.99,3.6,0.6,21,3,10,18,Not Approved,4.97
+Epsilon Ltd,plastic,16.75,6.2,3.14,10,4,1,17,Approved with Deviation,5.85
+Gamma Industries,plastic,99.74,8.7,0.82,4,4,1,13,Approved,5.2
+Delta Corp,plastic,80.35,7.4,5.5,10,8,8,3,Approved with Deviation,5.73
+Epsilon Ltd,steel,33.39,1.6,1.6,17,3,9,2,Approved with Deviation,4.14
+Delta Corp,copper,85.84,9.2,6.63,9,4,5,12,Approved,5.7
+Alpha Supplies,copper,29.96,5.8,4.4,14,9,8,10,Approved with Deviation,6.58
+Gamma Industries,glass,40.47,5.9,0.85,13,1,2,20,Not Approved,5.16
+Delta Corp,copper,15.83,1.9,4.98,21,9,1,3,Not Approved,3.97
+Epsilon Ltd,copper,57.7,6.5,1.88,23,9,6,9,Approved,5.33
+Alpha Supplies,glass,41.08,5.6,3.93,7,5,3,14,Approved with Deviation,5.79
+Beta Traders,copper,71.78,3.7,2.75,11,5,6,14,Approved with Deviation,5.13
+Beta Traders,glass,61.34,4.6,6.91,30,1,10,6,Not Approved,3.6
+Gamma Industries,rubber,29.77,5.4,7.01,22,3,3,14,Not Approved,4.62
+Delta Corp,steel,77.78,5.8,5.57,23,7,2,1,Not Approved,3.38
+Delta Corp,steel,60.28,5.6,7.56,16,1,3,13,Not Approved,4.22
+Delta Corp,plastic,72.81,2.1,2.71,9,7,3,1,Not Approved,3.8
+Epsilon Ltd,steel,82.05,2,1.16,30,5,1,9,Approved,2.24
+Epsilon Ltd,copper,54.98,3.7,1.19,10,1,1,18,Not Approved,4.4
+Alpha Supplies,copper,64.55,7.8,5.78,8,1,3,7,Approved with Deviation,4.68
+Alpha Supplies,plastic,23.29,2.1,4.43,20,5,9,4,Approved,4.64
+Epsilon Ltd,plastic,54.95,4.7,0.51,8,9,1,20,Approved,6.08
+Gamma Industries,steel,12.6,7.1,2.41,20,10,1,2,Approved with Deviation,5.2
+Delta Corp,glass,26.15,4,7.79,15,7,6,2,Approved with Deviation,5.01
+Epsilon Ltd,steel,50.65,6.1,7.42,7,10,1,13,Approved,6.12
+Beta Traders,rubber,45.08,6.6,1.6,25,8,3,9,Approved with Deviation,4.8
+Alpha Supplies,glass,14.54,2.1,3.39,12,7,2,10,Not Approved,5
+Beta Traders,glass,46.61,1.7,5.51,18,1,6,12,Approved with Deviation,3.89
+Alpha Supplies,aluminum,82.42,1.7,6.79,20,2,8,5,Approved with Deviation,3.15
+Gamma Industries,aluminum,11.13,8.1,7,19,5,3,11,Approved,5.71
+Gamma Industries,aluminum,19.6,7.5,6.85,23,1,10,1,Not Approved,4.9
+Gamma Industries,plastic,90.8,4.3,3.05,3,6,4,12,Approved,5.2
+Epsilon Ltd,steel,53.12,2.1,4.86,8,4,10,17,Not Approved,5.96
+Beta Traders,steel,75.65,8.1,7.8,2,4,7,11,Approved,6.33
+Beta Traders,aluminum,24.06,1.1,0.93,1,4,1,1,Approved with Deviation,4.12
+Alpha Supplies,aluminum,74.96,5.2,1.86,1,5,8,2,Approved,5.45
+Epsilon Ltd,rubber,60.3,8.4,4.96,6,1,9,14,Approved,6.43
+Delta Corp,glass,95.01,3.3,2.87,7,4,7,18,Not Approved,5.27
+Beta Traders,aluminum,93.55,9.4,5.27,19,10,5,10,Approved with Deviation,5.71
+Delta Corp,copper,44.47,2.5,5.5,11,9,10,3,Approved,5.67
+Delta Corp,rubber,78.12,4.2,3.24,15,8,10,15,Not Approved,5.99
+Epsilon Ltd,rubber,30.96,5,3.34,21,9,4,5,Approved,4.96
+Beta Traders,glass,14.49,8.9,2.95,11,1,5,16,Approved,6.43
+Alpha Supplies,steel,97.94,5.8,2.29,16,3,4,1,Approved,3.25
+Delta Corp,rubber,92.05,1.6,7.09,21,3,6,10,Approved with Deviation,3.14
+Beta Traders,copper,69.96,2.8,0.52,11,10,1,12,Not Approved,4.83
+Beta Traders,rubber,21.32,5.5,2.17,15,4,9,8,Approved with Deviation,5.83
+Beta Traders,steel,90.88,6.6,3.75,13,3,7,19,Approved with Deviation,5.52
+Gamma Industries,aluminum,62.15,9.2,5.84,1,9,9,20,Not Approved,8.54
+Epsilon Ltd,glass,96.65,7.4,0.82,20,3,8,12,Approved,4.75
+Epsilon Ltd,aluminum,90.74,3.5,2.13,22,9,3,7,Approved,3.7
+Epsilon Ltd,steel,93.51,1.8,6.94,7,8,4,17,Approved with Deviation,5.07
+Beta Traders,copper,46.77,8,7.43,25,8,9,9,Not Approved,5.96
+Alpha Supplies,plastic,31.84,8.4,5.22,6,8,9,19,Approved with Deviation,8.28
+Epsilon Ltd,rubber,68.16,4.5,6.06,4,3,2,6,Approved with Deviation,4.31
+Epsilon Ltd,aluminum,80.4,6,0.95,12,1,7,19,Not Approved,5.32
+Delta Corp,aluminum,24.86,2.9,5.41,25,1,1,17,Not Approved,3.62
+Alpha Supplies,glass,65.02,2.4,6.31,22,8,8,13,Not Approved,4.91
+Alpha Supplies,glass,79.14,7,6.17,20,3,3,14,Approved,4.33
+Delta Corp,steel,54.25,5.9,6.45,28,7,3,20,Not Approved,5
+Alpha Supplies,copper,38.17,2,1.42,19,10,5,3,Approved with Deviation,4.54
+Delta Corp,glass,21.78,6.2,5.11,7,4,5,3,Approved,5.52
+Alpha Supplies,copper,32.61,2.8,1.86,25,6,6,19,Not Approved,5.13
+Beta Traders,steel,12.17,6.6,6.83,10,1,2,15,Approved with Deviation,5.55
+Beta Traders,glass,87.52,9.3,7.25,30,8,9,10,Approved with Deviation,5.35
+Epsilon Ltd,plastic,61.03,8.8,1.25,21,3,3,7,Approved,4.37
+Delta Corp,rubber,18.98,6.8,4.39,29,2,9,5,Approved with Deviation,4.67
+Gamma Industries,copper,14.48,7.4,3.26,8,7,4,17,Not Approved,7.15
+Gamma Industries,rubber,20.43,8.7,3.22,30,6,6,3,Not Approved,4.96
+Beta Traders,plastic,89.64,7.6,4.56,18,10,7,14,Not Approved,6.08
+Gamma Industries,glass,48.95,1.8,2,2,8,1,10,Not Approved,5.09
+Epsilon Ltd,steel,30.42,4.1,4.79,18,9,9,12,Approved with Deviation,6.26
+Alpha Supplies,rubber,91.3,7.5,2.66,1,6,5,4,Not Approved,5.51
+Alpha Supplies,rubber,30.09,10,7.37,20,3,3,2,Not Approved,4.77
+Delta Corp,copper,86.64,6.7,4.51,22,5,3,11,Not Approved,4.1
+Beta Traders,steel,26.25,5.3,4.81,15,9,4,18,Not Approved,6.47
+Alpha Supplies,rubber,34.47,4.5,3.62,4,1,10,10,Approved with Deviation,6.02
+Epsilon Ltd,plastic,88.43,3.4,5.65,22,2,4,9,Not Approved,2.96
+Epsilon Ltd,steel,48,2.4,6.7,10,10,10,2,Approved with Deviation,5.74
+Gamma Industries,steel,91.65,4.2,0.67,26,6,4,8,Approved with Deviation,3.33
+Delta Corp,steel,67.73,2.3,3.49,5,1,10,12,Approved,5.16
+Delta Corp,plastic,73.88,9.5,3.67,30,1,7,5,Not Approved,3.87
+Beta Traders,aluminum,57.24,5.6,4.21,12,5,8,18,Approved,6.26
+Alpha Supplies,plastic,29.11,9.6,6.37,6,6,4,2,Not Approved,6.23
+Beta Traders,rubber,30.68,2.7,4.38,19,6,7,12,Not Approved,5.16
+Gamma Industries,glass,70.92,5.4,3.77,20,5,6,10,Approved,4.58
+Beta Traders,aluminum,55.08,2.8,5.64,17,1,3,18,Not Approved,4.05
+Alpha Supplies,copper,45.73,2.6,0.75,11,7,5,20,Not Approved,5.9
+Beta Traders,plastic,56.27,6,2.7,7,3,4,6,Approved,4.89
+Delta Corp,copper,54.73,8.8,7.51,11,1,7,1,Approved with Deviation,4.98
+Gamma Industries,plastic,71.83,5.8,6.47,7,4,8,9,Not Approved,5.59
+Epsilon Ltd,steel,15.94,2.4,5.69,23,4,4,20,Approved with Deviation,4.91
+Beta Traders,steel,82.56,9.9,7.89,22,2,4,17,Approved with Deviation,4.95
+Alpha Supplies,glass,24.52,6.4,1.31,18,4,2,16,Approved with Deviation,5.31
+Gamma Industries,rubber,46.29,6.5,1.41,5,10,2,2,Approved with Deviation,5.72
+Delta Corp,steel,86.98,1.9,2.27,11,4,4,9,Approved,3.72
+Epsilon Ltd,glass,66.35,2.9,6.55,6,8,7,13,Approved,5.91
+Alpha Supplies,glass,94.79,2.6,6.29,28,10,6,3,Approved with Deviation,3.36
+Delta Corp,glass,19.38,2.2,3.05,25,9,10,8,Approved,5.43
+Delta Corp,aluminum,11.64,3.4,6.63,21,4,6,19,Approved,5.53
+Gamma Industries,steel,51.92,3,4.33,17,7,5,5,Approved,4.36
+Beta Traders,aluminum,55.54,5.5,7.02,9,6,5,20,Approved with Deviation,6.32
+Delta Corp,plastic,82.29,5.5,6.33,24,4,2,15,Not Approved,3.79
+Alpha Supplies,copper,73.96,3.4,6.79,28,1,4,4,Not Approved,2.25
+Alpha Supplies,copper,54.55,5.5,1.58,8,2,4,20,Approved,5.65
+Beta Traders,aluminum,39.08,8.2,5.6,23,1,8,20,Not Approved,5.87
+Epsilon Ltd,copper,43.98,8.1,7.84,9,9,8,19,Approved,7.84
+Delta Corp,plastic,80.01,7.8,4.45,10,9,10,9,Not Approved,6.72
+Alpha Supplies,aluminum,23.37,1.7,5.17,22,6,6,6,Approved,4.27
+Alpha Supplies,plastic,89.06,4.1,2.07,23,1,6,20,Approved,4
+Gamma Industries,copper,30.5,8.6,1.16,6,3,6,18,Approved with Deviation,7.06
+Alpha Supplies,plastic,36.22,3.2,7.81,16,7,10,13,Approved with Deviation,6.06
+Gamma Industries,copper,38.02,1.6,6.72,29,2,4,4,Approved,2.52
+Delta Corp,copper,33.98,8.1,2.97,19,7,4,3,Approved with Deviation,5.22
+Gamma Industries,rubber,15.98,1.7,5.38,30,5,2,17,Approved,3.93
+Epsilon Ltd,glass,17.59,4.2,3.78,1,5,5,5,Not Approved,5.88
+Beta Traders,steel,24.26,4.3,4.68,6,8,9,4,Approved with Deviation,6.45
+Gamma Industries,rubber,75.42,9.2,5.53,3,1,4,1,Approved with Deviation,4.83
+Beta Traders,rubber,58.94,8.4,2.65,13,9,10,9,Not Approved,6.95
+Epsilon Ltd,glass,74.95,1.1,3.63,25,6,5,1,Not Approved,2.65
+Gamma Industries,steel,57.42,8.4,6.65,13,4,2,3,Not Approved,4.58
+Beta Traders,steel,85.25,6.9,3.71,7,8,3,18,Approved with Deviation,6.13
+Delta Corp,rubber,28.96,9.7,5.12,9,6,3,8,Approved,6.36
+Gamma Industries,plastic,55.62,6.8,2.72,12,9,8,5,Not Approved,6.15
+Epsilon Ltd,copper,16.02,3.9,6.51,16,5,2,14,Approved,5.07
+Gamma Industries,glass,79.33,3.8,5.41,15,9,4,14,Not Approved,5.07
+Delta Corp,steel,42.37,9.4,6.69,29,7,8,15,Not Approved,6.19
+Delta Corp,steel,72.08,4.6,2.58,18,9,6,9,Approved with Deviation,5.06
+Beta Traders,rubber,36.59,8.4,4.96,5,9,1,1,Approved with Deviation,5.87
+Alpha Supplies,steel,29.47,2.7,7.17,12,3,1,17,Not Approved,4.67
+Alpha Supplies,steel,54.43,8.5,2.3,22,2,2,20,Approved,5.02
+Delta Corp,copper,21.27,7.8,5.42,8,2,8,8,Approved,6.31
+Alpha Supplies,rubber,95,9.2,2.55,24,7,1,8,Not Approved,4.12
+Alpha Supplies,rubber,73.94,10,2.45,24,1,4,9,Not Approved,4.22
+Gamma Industries,rubber,82.72,2.8,3.38,20,7,5,2,Approved with Deviation,3.44
+Delta Corp,aluminum,78.86,5.5,4.94,14,5,7,12,Not Approved,5.18
+Gamma Industries,copper,40.79,9.4,5.91,1,9,5,8,Approved,7.4
+Gamma Industries,plastic,50.67,1.2,3.78,8,3,1,1,Approved,3.12
+Delta Corp,rubber,67.4,3.1,1.01,13,6,4,8,Not Approved,4.34
+Delta Corp,plastic,52.52,8.3,0.99,19,8,10,12,Approved,6.71
+Gamma Industries,steel,33.74,5.2,6.29,2,9,4,19,Not Approved,7.28
+Epsilon Ltd,plastic,16.69,5.3,3.62,22,5,2,20,Approved with Deviation,5.39
+Gamma Industries,glass,24.83,4.3,3.26,14,9,1,17,Approved with Deviation,5.83
+Epsilon Ltd,steel,30.5,2.4,7.65,28,2,7,3,Approved with Deviation,3.23
+Epsilon Ltd,aluminum,86.79,3.2,6.54,24,8,10,11,Not Approved,4.76
+Epsilon Ltd,steel,53.16,9.3,2.31,28,6,7,7,Approved with Deviation,5.17
+Beta Traders,aluminum,38.4,4.4,7.91,8,2,6,8,Approved with Deviation,5.07
+Alpha Supplies,plastic,10.49,8.4,4.28,6,8,10,6,Approved with Deviation,7.77
+Alpha Supplies,steel,18.62,6.6,7.68,19,7,9,3,Not Approved,5.9
+Gamma Industries,rubber,97.51,2.2,7.66,27,10,2,14,Approved with Deviation,3.53
+Epsilon Ltd,glass,72.01,3.1,6.91,27,6,8,13,Not Approved,4.31
+Epsilon Ltd,steel,15.67,3.5,6.13,11,5,7,13,Approved,6.01
+Alpha Supplies,plastic,18.71,7,6.91,18,4,10,19,Approved with Deviation,6.94
+Delta Corp,rubber,99.62,1.1,6.29,20,8,9,8,Not Approved,4.04
+Epsilon Ltd,steel,67.87,2,7.94,18,6,1,15,Approved,3.86
+Delta Corp,rubber,56.18,6.6,4.6,9,6,2,4,Approved with Deviation,4.88
+Epsilon Ltd,rubber,65,6.3,0.67,28,10,5,6,Approved with Deviation,4.62
+Beta Traders,copper,76.6,6,6.23,24,2,1,5,Approved with Deviation,2.78
+Alpha Supplies,steel,26.1,2.7,7.67,3,5,7,1,Approved,5.32
+Alpha Supplies,aluminum,27.15,6.4,2.24,29,6,1,13,Not Approved,4.46
+Gamma Industries,plastic,28.57,5.2,1.9,17,7,8,2,Approved with Deviation,5.38
+Epsilon Ltd,steel,15.96,6.2,5.47,26,9,3,8,Approved with Deviation,5.17
+Delta Corp,aluminum,63.09,3.5,7.78,2,7,4,6,Approved with Deviation,5.22
+Gamma Industries,steel,22.55,3.7,2.11,18,8,10,12,Approved with Deviation,6.3
+Epsilon Ltd,plastic,91.59,4.9,7.03,29,3,1,17,Approved with Deviation,3.05
+Delta Corp,glass,34.7,4,2.79,30,6,2,15,Approved,4.1
+Epsilon Ltd,aluminum,50.15,6.3,1.06,29,1,5,16,Approved,4.17
+Delta Corp,steel,66.16,4.5,3.75,12,10,6,1,Approved,5.08
+Delta Corp,steel,65.78,5.9,5.82,6,6,5,19,Approved with Deviation,6.37
+Delta Corp,rubber,56.15,6.2,1.8,20,10,2,18,Not Approved,5.71
+Beta Traders,plastic,93.96,5.6,6.41,15,8,4,17,Not Approved,5.29
+Gamma Industries,steel,41.72,9.2,6.24,22,9,8,9,Not Approved,6.47
+Beta Traders,copper,12.38,2,6.49,19,8,4,19,Approved,5.67
+Alpha Supplies,plastic,50.31,3.4,3.98,5,9,1,9,Approved,5.27
+Beta Traders,aluminum,38.21,4.9,0.59,15,2,6,10,Not Approved,4.86
+Beta Traders,steel,39.71,1.6,4.03,21,5,8,4,Approved with Deviation,4.07
+Delta Corp,rubber,94.39,3.2,3.92,30,4,9,17,Not Approved,3.95
+Delta Corp,steel,27.02,7.2,2.21,9,4,2,12,Approved with Deviation,5.73
+Beta Traders,copper,57.98,4.5,2.34,17,3,2,5,Not Approved,3.52
+Beta Traders,aluminum,79.72,3.8,6.69,25,9,3,11,Approved,4.02
+Gamma Industries,rubber,37.31,1.1,3.72,8,8,6,14,Approved with Deviation,5.78
+Epsilon Ltd,glass,13.13,9.9,7.87,8,5,10,4,Approved with Deviation,7.3
+Epsilon Ltd,copper,37.15,2.4,7.52,25,7,6,2,Approved,3.86
+Beta Traders,copper,72.36,1.5,1.17,29,3,8,2,Approved,2.58
+Delta Corp,plastic,83.47,2.9,7.73,9,10,7,8,Approved with Deviation,5.38
+Beta Traders,rubber,72.46,6.5,2.71,15,10,4,13,Not Approved,5.79
+Epsilon Ltd,plastic,23.47,1.7,6.26,6,2,1,6,Approved with Deviation,3.99
+Beta Traders,plastic,81.75,1.6,1.15,9,9,8,20,Approved,6.04
+Delta Corp,steel,91.88,7.3,2.27,2,2,5,3,Approved,4.72
+Alpha Supplies,glass,86.44,6.1,0.53,24,4,10,2,Not Approved,4.07
+Beta Traders,aluminum,53.43,9.6,6.14,7,2,1,14,Approved,5.65
+Alpha Supplies,rubber,33.88,8.3,5.9,4,2,4,4,Approved with Deviation,5.59
+Alpha Supplies,steel,91.5,3.8,1.28,29,3,9,19,Not Approved,4.18
+Beta Traders,glass,83.59,2.6,7.27,6,1,5,13,Not Approved,4.24
+Gamma Industries,glass,84.33,8.7,1.46,19,2,5,1,Approved with Deviation,3.83
+Gamma Industries,glass,76.52,1.6,2.38,20,10,8,18,Approved with Deviation,5.39
+Delta Corp,glass,77.54,4.6,5.37,8,5,3,5,Not Approved,4.3
+Epsilon Ltd,copper,21.64,9.9,3.75,27,2,8,2,Approved with Deviation,5.01
+Gamma Industries,plastic,60.69,3.4,3.89,22,5,9,12,Approved with Deviation,4.8
+Gamma Industries,steel,41.55,3.2,5.02,21,4,9,7,Approved,4.59
+Gamma Industries,aluminum,22.6,1.6,6.27,26,6,10,16,Approved,5.35
+Beta Traders,aluminum,68.97,2.2,0.56,1,3,1,15,Approved,4.56
+Gamma Industries,aluminum,79.05,4.2,5.44,20,1,1,19,Approved,3.55
+Beta Traders,rubber,47.35,2.4,3.97,27,10,5,18,Not Approved,5.07
+Epsilon Ltd,aluminum,51.07,7.9,3.66,26,9,8,17,Not Approved,6.41
+Beta Traders,plastic,75.41,1.8,6.78,14,2,10,6,Approved with Deviation,4.05
+Epsilon Ltd,glass,15.29,7.7,5.07,22,3,1,17,Approved with Deviation,5.22
+Alpha Supplies,plastic,64.3,7.8,5.5,29,6,1,16,Not Approved,4.41
+Beta Traders,aluminum,65.89,3.6,1.77,18,8,8,15,Approved,5.56
+Epsilon Ltd,rubber,83.45,4.9,3.2,2,9,5,15,Not Approved,6.32
+Epsilon Ltd,aluminum,90.87,2.9,2.73,4,9,10,6,Approved with Deviation,5.75
+Gamma Industries,steel,88.29,4.5,2.49,30,3,10,10,Not Approved,3.78
+Alpha Supplies,aluminum,47.3,1.1,2.11,7,8,8,16,Approved with Deviation,6.14
+Delta Corp,glass,52.93,6.8,4.93,28,8,3,3,Approved with Deviation,4.07
+Delta Corp,copper,49.42,1.3,3.39,16,2,2,9,Approved with Deviation,3.23
+Epsilon Ltd,aluminum,50.94,4.1,1.41,14,2,2,8,Approved with Deviation,3.82
+Epsilon Ltd,glass,69.72,6.6,6.41,1,8,10,14,Not Approved,7.46
+Epsilon Ltd,steel,93.11,5,6.42,10,4,10,4,Not Approved,4.84
+Alpha Supplies,aluminum,19.78,4.6,1.16,15,9,3,12,Not Approved,5.82
+Beta Traders,steel,37.7,8,6.79,1,2,10,12,Approved,7.17
+Delta Corp,steel,69.82,4.6,2.15,28,7,9,4,Not Approved,4.21
+Delta Corp,rubber,72.96,8.4,7.51,18,3,2,17,Approved with Deviation,4.91
+Alpha Supplies,plastic,88,8.5,7.38,20,7,4,10,Approved with Deviation,4.95
+Gamma Industries,aluminum,35.87,8.5,7.96,17,10,10,13,Approved,7.5
+Beta Traders,steel,82.72,9.1,2.5,19,7,9,10,Approved,5.96
+Beta Traders,steel,51.92,9.8,6.88,8,8,4,8,Not Approved,6.55
+Gamma Industries,plastic,27.9,9,7.93,16,9,3,13,Not Approved,6.59
+Alpha Supplies,plastic,52.94,5,6.21,10,6,1,16,Approved with Deviation,5.29
+Epsilon Ltd,aluminum,77.6,10,4.35,14,7,9,4,Approved with Deviation,6.1
+Gamma Industries,plastic,73.04,3.9,1.42,8,8,7,9,Approved,5.58
+Epsilon Ltd,plastic,68.88,4,3.26,4,7,4,2,Approved,4.8
+Alpha Supplies,aluminum,68.95,5.9,5.36,7,4,7,2,Approved with Deviation,4.98
+Epsilon Ltd,steel,15.55,3.2,1.11,4,9,8,19,Approved,7.62
+Epsilon Ltd,plastic,35.98,6.6,2.39,29,7,4,10,Not Approved,4.75
+Delta Corp,rubber,42.34,1.6,6.91,11,1,9,13,Approved,4.93
+Gamma Industries,rubber,88.02,7.6,2.49,8,6,9,8,Approved with Deviation,6.02
+Beta Traders,aluminum,86.21,3.7,6.42,15,10,1,12,Approved with Deviation,4.5
+Alpha Supplies,glass,76.04,6.9,0.84,24,10,3,10,Approved,4.84
+Epsilon Ltd,aluminum,19.81,7.9,1.78,30,5,9,16,Approved with Deviation,6.08
+Delta Corp,glass,29.53,8.1,0.79,28,4,10,8,Not Approved,5.51
+Epsilon Ltd,aluminum,78.53,1.2,2.66,15,7,2,18,Approved with Deviation,4.26
+Epsilon Ltd,glass,59.73,5.5,1.05,30,6,9,15,Approved,5.08
+Gamma Industries,rubber,97.83,9.3,7.35,1,1,2,10,Approved with Deviation,5.03
+Delta Corp,rubber,48.08,9.8,5.43,10,1,9,17,Approved,6.85
+Gamma Industries,glass,87.21,9.3,5.5,27,4,10,16,Approved,5.55
+Epsilon Ltd,rubber,20,8.6,3.36,4,1,1,2,Approved with Deviation,5.1
+Epsilon Ltd,steel,89.06,5.7,3.61,9,8,5,4,Not Approved,4.95
+Gamma Industries,aluminum,32.52,1.7,4.75,17,5,1,4,Approved with Deviation,3.42
+Gamma Industries,rubber,70.32,3.3,1.78,8,4,8,9,Approved with Deviation,5.05
+Delta Corp,rubber,64.56,6,1.08,23,1,1,9,Approved with Deviation,3.17
+Alpha Supplies,aluminum,20.44,8.2,3.36,13,4,4,3,Approved with Deviation,5.39
+Beta Traders,steel,58.71,2.7,0.95,18,6,4,8,Approved,4.06
+Alpha Supplies,copper,56.49,8.9,4.51,4,8,2,3,Not Approved,5.89
+Gamma Industries,plastic,89.6,9.4,1.2,15,10,4,10,Approved,5.89
+Delta Corp,glass,16.26,8.7,1.58,12,7,9,4,Approved with Deviation,6.9
+Epsilon Ltd,aluminum,21.6,5.2,4.69,30,7,8,11,Approved with Deviation,5.29
+Gamma Industries,plastic,33.16,5.8,2.47,7,3,7,13,Not Approved,6.17
+Alpha Supplies,aluminum,67,3.2,3.91,10,4,9,5,Not Approved,4.79
+Beta Traders,rubber,77.7,4.8,6.87,9,4,10,4,Approved,5.09
+Epsilon Ltd,steel,14.33,8.7,0.72,24,4,6,16,Approved,6.13
+Delta Corp,aluminum,29.74,7,1.15,19,10,1,14,Approved with Deviation,5.89
+Gamma Industries,plastic,76.67,1.3,3.55,27,3,5,14,Not Approved,3.06
+Delta Corp,aluminum,49.83,4,6.01,15,1,3,19,Not Approved,4.58
+Gamma Industries,copper,74.47,10,1.56,10,6,3,20,Not Approved,6.57
+Alpha Supplies,glass,43.21,1.3,7.45,15,3,8,15,Approved,4.89
+Alpha Supplies,glass,17.06,8.3,5.56,4,1,3,2,Not Approved,5.39
+Beta Traders,aluminum,27.35,5.7,6.68,15,4,6,6,Approved with Deviation,5.18
+Epsilon Ltd,plastic,31.21,2,7.88,26,8,4,11,Approved,4.32
+Delta Corp,copper,19.89,5.3,2.58,26,3,8,16,Not Approved,5.38
+Epsilon Ltd,aluminum,79,4.5,0.76,7,2,1,16,Approved,4.4
+Delta Corp,rubber,49.34,6.8,1.49,30,6,5,19,Approved,5.19
+Beta Traders,copper,92.17,7.5,7.26,1,2,10,9,Not Approved,6.03
+Delta Corp,copper,97.29,6.5,6.14,22,7,9,4,Not Approved,4.57
+Delta Corp,copper,14.67,5.3,6.95,29,3,2,20,Approved,4.66
+Gamma Industries,steel,48.25,1.9,3.78,9,5,2,1,Not Approved,3.68
+Beta Traders,rubber,34.2,6.5,6.18,18,8,9,18,Not Approved,6.99
+Gamma Industries,rubber,44.14,6,7.66,19,10,3,18,Approved with Deviation,6.07
+Delta Corp,steel,37.31,9.3,2.78,2,8,6,18,Not Approved,8.12
+Delta Corp,rubber,74.15,7.9,5.36,13,5,7,4,Approved with Deviation,5.2
+Beta Traders,aluminum,86.54,9.5,1.5,11,6,6,7,Approved,5.69
+Beta Traders,steel,77.2,2.4,6.24,12,5,1,10,Approved with Deviation,3.67
+Beta Traders,aluminum,74.98,7,2.19,26,10,3,16,Not Approved,5.19
+Gamma Industries,copper,45.61,9.3,1.8,21,9,8,20,Not Approved,7.33
+Alpha Supplies,plastic,28.35,7.9,4.27,15,6,3,20,Not Approved,6.5
+Beta Traders,aluminum,93.57,7,6.86,10,1,9,10,Not Approved,5.08
+Epsilon Ltd,copper,24.92,8.7,3.38,9,6,4,7,Approved,6.29
+Delta Corp,plastic,96.2,5.2,6.14,13,7,9,13,Approved,5.61
+Beta Traders,glass,15.36,7.6,7.71,16,8,6,20,Not Approved,7.32
+Alpha Supplies,glass,51.07,3.1,5.52,17,9,8,5,Not Approved,5.15
+Epsilon Ltd,steel,42.94,8.4,6.85,20,9,8,12,Approved,6.65
+Gamma Industries,glass,44.16,8.3,3.63,20,9,10,18,Approved with Deviation,7.36
+Beta Traders,plastic,16.71,3.5,5.03,29,8,10,8,Approved with Deviation,5.32
+Delta Corp,steel,11.8,2,6.46,4,5,5,3,Approved with Deviation,5.18
+Alpha Supplies,glass,63.41,7.6,2.25,27,8,7,11,Approved,5.34
+Epsilon Ltd,plastic,33,1.7,0.65,12,9,8,17,Approved with Deviation,6.37
+Epsilon Ltd,glass,18.9,5.9,2.03,23,6,10,13,Approved,6.24
+Beta Traders,glass,91.63,3.6,4.28,14,10,2,6,Not Approved,4.16
+Beta Traders,steel,10.25,6.4,6.43,19,6,8,8,Approved,6.06
+Delta Corp,steel,33.23,6.9,1.71,15,5,7,2,Not Approved,5.33
+Alpha Supplies,rubber,44.19,8.2,6.93,8,1,9,20,Approved,6.94
+Delta Corp,copper,41.18,5.9,6.77,14,3,6,13,Approved,5.45
+Gamma Industries,plastic,11.89,8.7,5.47,19,4,7,15,Approved with Deviation,6.57
+Alpha Supplies,copper,16.28,4.2,2.86,8,4,2,4,Approved with Deviation,4.76
+Gamma Industries,rubber,32.69,4.8,6.05,20,5,2,4,Not Approved,3.99
+Gamma Industries,steel,20.2,8,3.22,1,6,1,16,Approved,6.98
+Gamma Industries,steel,14.1,4,6.98,25,10,1,8,Approved with Deviation,4.67
+Beta Traders,aluminum,66.62,3.6,6.39,8,3,6,10,Not Approved,4.79
+Epsilon Ltd,aluminum,85.84,6.8,4.32,26,7,9,2,Not Approved,4.39
+Epsilon Ltd,steel,35.01,2.5,2.17,10,8,1,4,Not Approved,4.46
+Gamma Industries,glass,67.59,1.4,7.63,15,10,9,4,Approved,4.92
+Delta Corp,glass,70.25,2.3,6.9,23,5,1,20,Approved with Deviation,3.77
+Gamma Industries,aluminum,22.67,4.8,3.69,5,2,9,14,Not Approved,6.49
+Epsilon Ltd,glass,47.65,9.8,3.15,30,9,6,4,Approved with Deviation,5.3
+Delta Corp,glass,36.99,5.9,4.85,24,4,4,9,Not Approved,4.4
+Delta Corp,aluminum,60.56,8.4,3.13,28,1,3,5,Approved,3.38
+Epsilon Ltd,plastic,22.14,3.1,4.21,4,7,3,9,Not Approved,5.7
+Alpha Supplies,aluminum,84.37,4.1,6.1,9,2,1,6,Approved with Deviation,3.35
+Gamma Industries,steel,68.96,9,4.91,29,10,3,13,Approved,5.26
+Alpha Supplies,copper,12.97,2.5,4.11,16,9,2,12,Approved,5.29
+Alpha Supplies,aluminum,21.37,2.6,5.41,2,2,8,1,Approved with Deviation,5.14
+Alpha Supplies,glass,46.63,6.5,5.89,19,10,7,14,Approved,6.43
+Alpha Supplies,aluminum,46.97,1.1,6.19,18,3,10,13,Approved with Deviation,4.74
+Delta Corp,glass,67.36,8,5.52,28,9,1,7,Not Approved,4.25
+Delta Corp,aluminum,32.96,3.6,7.73,7,5,5,8,Not Approved,5.36
+Delta Corp,rubber,44.87,9.7,7.25,27,3,8,7,Not Approved,5.14
+Beta Traders,steel,15.67,4.3,2.61,9,6,2,19,Not Approved,6.15
+Beta Traders,plastic,58.36,9.1,2.99,6,5,7,15,Not Approved,6.97
+Delta Corp,plastic,18.63,8.7,2.4,9,7,7,4,Not Approved,6.76
+Alpha Supplies,copper,27.08,9.7,0.69,6,8,2,6,Approved with Deviation,6.58
+Epsilon Ltd,glass,21.86,3,5.4,9,5,10,17,Approved,6.7
+Gamma Industries,plastic,28.67,7.4,1.64,15,8,6,19,Approved,7.07
+Gamma Industries,copper,40.52,2.6,5.39,9,7,10,11,Approved,6.19
+Alpha Supplies,copper,18.14,3.2,4.04,9,3,9,14,Approved with Deviation,6.12
+Alpha Supplies,steel,30.51,8.6,1.05,9,1,1,1,Not Approved,4.54
+Epsilon Ltd,glass,65.9,1.2,1.5,11,9,6,16,Not Approved,5.47
+Epsilon Ltd,plastic,68.3,2.7,2.86,19,3,7,5,Not Approved,3.62
+Gamma Industries,steel,39.17,2.2,7.66,5,8,1,8,Approved,4.97
+Gamma Industries,aluminum,65.05,2.2,4.57,12,8,8,13,Approved with Deviation,5.54
+Gamma Industries,steel,10.44,1.1,6.22,19,3,4,17,Approved,4.62
+Alpha Supplies,aluminum,88.39,9.6,2.41,14,1,3,3,Approved with Deviation,3.99
+Epsilon Ltd,steel,37.2,1.6,7.89,2,5,6,19,Approved,6.2
+Epsilon Ltd,plastic,39.02,8.1,2.16,8,3,1,10,Not Approved,5.35
+Beta Traders,steel,44.09,7.8,4.18,6,5,5,16,Approved with Deviation,6.7
+Beta Traders,glass,18.45,5.3,7.3,25,6,9,19,Not Approved,6.29
+Alpha Supplies,copper,55.67,3.4,7.76,23,1,2,11,Approved with Deviation,3.09
+Epsilon Ltd,glass,61.15,6.5,1.69,1,9,4,20,Not Approved,7.27
+Delta Corp,glass,72.04,7.8,0.59,30,5,9,5,Not Approved,4.45
+Beta Traders,plastic,10.64,1.2,2.76,14,4,4,14,Approved with Deviation,4.9
+Alpha Supplies,glass,31.76,6.1,2.92,14,10,10,7,Approved,6.84
+Alpha Supplies,steel,48.51,9.9,3.33,4,1,6,11,Approved,6.36
+Gamma Industries,aluminum,26.95,9.5,0.57,26,4,8,11,Approved,5.89
+Delta Corp,copper,30.96,5.5,7.59,7,2,6,8,Not Approved,5.47
+Alpha Supplies,plastic,15.21,9.6,0.8,15,7,6,15,Approved with Deviation,7.27
+Delta Corp,aluminum,79.35,4.1,0.97,7,3,9,20,Not Approved,5.96
+Gamma Industries,glass,47.68,1.3,2.18,11,6,1,17,Approved with Deviation,4.64
+Gamma Industries,aluminum,86.7,1.8,6.56,17,4,3,14,Not Approved,3.53
+Epsilon Ltd,steel,81.68,9.4,6.83,4,9,10,19,Approved with Deviation,8.16
+Alpha Supplies,rubber,73.86,2.9,2.05,22,10,4,2,Not Approved,3.76
+Alpha Supplies,steel,84.55,8.5,5.98,12,2,2,7,Approved with Deviation,4.26
+Epsilon Ltd,steel,18.6,7,6.91,17,5,8,4,Not Approved,5.74
+Gamma Industries,steel,45.08,8.1,6.72,25,4,6,4,Approved,4.58
+Epsilon Ltd,steel,17.68,4,6.38,2,10,9,13,Approved,7.73
+Delta Corp,copper,78.46,7.2,5.15,28,8,1,16,Approved,4.45
+Delta Corp,rubber,92.03,1.7,1.78,29,10,5,6,Approved,3.23
+Gamma Industries,rubber,16.94,1.7,0.9,10,10,10,16,Approved with Deviation,7.12
+Alpha Supplies,aluminum,51.56,2.8,5.25,25,4,3,15,Approved with Deviation,3.79
+Gamma Industries,steel,17.36,1.3,6.88,21,8,9,9,Approved,5.32
+Epsilon Ltd,rubber,85.94,3.2,0.86,22,8,9,3,Approved,4.16
+Alpha Supplies,aluminum,10.38,1.7,5.69,6,7,9,7,Not Approved,6.21
+Gamma Industries,plastic,14.81,4,0.5,19,3,10,20,Approved with Deviation,6.26
+Delta Corp,plastic,72.68,9.2,2.52,23,6,7,13,Not Approved,5.64
+Epsilon Ltd,plastic,27.99,9.7,4.68,12,9,6,17,Approved,7.75
+Beta Traders,steel,24.86,1.6,5.65,5,4,8,4,Approved with Deviation,5.21
+Epsilon Ltd,glass,28.61,1.4,4.72,11,8,7,5,Not Approved,5.24
+Beta Traders,glass,98.8,7.1,1.56,5,6,3,19,Approved with Deviation,5.88
+Delta Corp,glass,24.56,8.1,7.15,18,7,5,9,Not Approved,6.03
+Beta Traders,copper,12.17,4.8,4.55,25,2,5,14,Approved with Deviation,4.71
+Beta Traders,plastic,11.3,5.7,5.5,3,3,2,18,Approved,6.37
+Beta Traders,copper,17.49,3.5,2.26,12,6,9,17,Approved with Deviation,6.66
+Alpha Supplies,aluminum,86.51,4.9,4.98,13,3,2,19,Approved,4.49
+Delta Corp,copper,78.55,1.9,3.03,30,8,2,14,Approved,3.25
+Alpha Supplies,aluminum,82.61,1.9,2.07,9,9,10,15,Approved with Deviation,6.02
+Alpha Supplies,copper,11.76,3.4,4.4,10,5,9,9,Approved with Deviation,6.11
+Gamma Industries,rubber,75.97,4.7,3.5,21,7,4,11,Approved,4.38
+Alpha Supplies,aluminum,85.55,2.6,7.19,6,5,3,17,Approved with Deviation,4.81
+Epsilon Ltd,rubber,82.86,7.3,7.9,18,1,3,4,Approved,3.42
+Epsilon Ltd,steel,83.09,7,4.91,16,8,5,14,Not Approved,5.59
+Alpha Supplies,glass,85.98,5.5,0.86,11,8,8,13,Approved,5.95
+Delta Corp,copper,19.06,2.6,1.99,4,10,9,9,Not Approved,6.99
+Gamma Industries,steel,90.55,4.8,7.63,9,5,2,15,Approved,4.68
+Gamma Industries,aluminum,39.6,8.8,5.74,17,6,4,16,Approved,6.23
+Beta Traders,rubber,97.77,7.3,8,10,1,4,1,Not Approved,3.65
+Epsilon Ltd,copper,67.45,6.2,6,29,9,10,13,Not Approved,5.62
+Alpha Supplies,copper,91.05,7.7,2.81,2,6,2,1,Approved,4.82
+Epsilon Ltd,rubber,97.68,4.6,3.66,9,6,8,3,Not Approved,4.68
+Gamma Industries,plastic,95.04,4.1,5.59,18,3,5,15,Approved,4.02
+Beta Traders,copper,23.14,6.4,6.79,29,4,1,15,Approved with Deviation,4.37
+Epsilon Ltd,steel,15.1,3.2,4.09,13,7,5,7,Not Approved,5.37
+Epsilon Ltd,aluminum,66.59,8.3,7.25,26,2,10,16,Approved,5.43
+Delta Corp,glass,15.43,2.9,5.95,4,1,3,12,Approved,5.08
+Epsilon Ltd,aluminum,43.34,9.9,3.57,28,8,7,14,Approved,6.26
+Gamma Industries,steel,54.9,9.3,5.41,9,10,10,1,Approved with Deviation,7.01
+Beta Traders,rubber,90.71,1.4,4.18,19,7,6,2,Approved,3.25
+Alpha Supplies,aluminum,86.35,1.6,5.14,7,7,6,9,Not Approved,4.68
+Gamma Industries,steel,52.09,3.4,2.94,22,5,5,7,Approved with Deviation,3.96
+Delta Corp,steel,53.78,5.6,2.8,19,10,6,18,Not Approved,6.3
+Alpha Supplies,steel,71.39,7.3,1.29,25,2,10,11,Approved,4.85
+Alpha Supplies,copper,24.33,3.1,6.73,8,9,2,14,Approved,5.92
+Epsilon Ltd,glass,87.96,7.4,6.38,7,8,7,9,Approved,6.12
+Epsilon Ltd,steel,70.13,5.2,6.63,5,4,10,14,Approved with Deviation,6.3
+Alpha Supplies,copper,81.04,2.9,4.9,4,9,9,4,Not Approved,5.6
+Delta Corp,glass,75.83,3,1.82,23,8,7,13,Approved,4.65
+Gamma Industries,glass,69.48,3,3.38,9,9,6,4,Not Approved,5.01
+Alpha Supplies,plastic,60.45,5.5,0.94,15,2,8,12,Approved,5.09
+Beta Traders,rubber,31.87,8.1,5.14,11,1,8,9,Approved,5.93
+Epsilon Ltd,rubber,48.43,10,4.26,5,3,5,5,Approved with Deviation,6.02
+Gamma Industries,aluminum,19.49,1.5,3.92,13,8,3,17,Not Approved,5.57
+Beta Traders,glass,87.94,9.9,5.74,11,5,1,2,Not Approved,4.48
+Delta Corp,steel,45.09,8.1,3.08,12,3,3,13,Approved,5.52
+Alpha Supplies,aluminum,73.26,2.4,5.85,25,9,3,19,Approved,4.44
+Gamma Industries,rubber,74.02,6.4,4.39,5,7,5,15,Not Approved,6.26
+Gamma Industries,steel,54.29,6.9,5.38,4,4,4,16,Approved,6.2
+Gamma Industries,copper,62.29,6.9,4.09,13,5,2,12,Not Approved,5.03
+Delta Corp,rubber,30.02,8.7,1.08,7,7,4,17,Approved,7.25
+Epsilon Ltd,steel,43.56,9.3,2.65,19,2,9,4,Approved with Deviation,5.39
+Beta Traders,rubber,57.51,1.8,5.9,5,5,2,6,Approved with Deviation,4.16
+Gamma Industries,steel,98.36,5,2.88,20,8,2,2,Not Approved,3.34
+Delta Corp,plastic,37.01,3.3,6.44,23,2,5,13,Not Approved,4.1
+Alpha Supplies,glass,20.84,4.1,3.74,22,7,9,6,Approved,5.39
+Alpha Supplies,plastic,27.45,4.1,1.55,4,7,8,20,Approved,7.39
+Epsilon Ltd,plastic,76.74,7.4,6.88,11,2,2,14,Approved with Deviation,4.75
+Gamma Industries,plastic,92.36,6.8,7.42,16,10,6,17,Approved,6.08
+Delta Corp,steel,85.94,9,6.58,22,9,1,4,Approved with Deviation,4.34
+Delta Corp,aluminum,34.45,8.1,6.97,4,6,7,18,Approved with Deviation,7.64
+Delta Corp,glass,32.62,6.3,3.4,21,8,5,2,Approved with Deviation,4.97
+Gamma Industries,plastic,78.86,5.6,1.64,4,6,5,18,Approved with Deviation,6.17
+Gamma Industries,copper,16.47,4.2,0.86,26,8,4,4,Not Approved,4.46
+Alpha Supplies,plastic,85.07,4.8,4.72,29,6,4,20,Not Approved,4.25
+Beta Traders,copper,17.93,5.4,1.06,11,3,1,20,Approved with Deviation,5.68
+Gamma Industries,copper,54.51,5.5,6.79,9,4,10,16,Approved with Deviation,6.48
+Alpha Supplies,plastic,31.88,5.7,4.33,4,6,6,12,Approved with Deviation,6.6
+Beta Traders,aluminum,92.33,3,1.36,26,6,10,5,Approved,3.76
+Epsilon Ltd,glass,59.54,9.5,7.72,13,1,6,1,Not Approved,4.77
+Beta Traders,copper,83.48,4.2,2.82,5,4,3,17,Approved,5.08
+Beta Traders,glass,35.21,8.4,6.14,8,8,1,18,Approved with Deviation,6.82
+Epsilon Ltd,rubber,53.61,3.3,6.14,4,8,10,7,Not Approved,6.31
+Beta Traders,glass,29.99,1.5,3.56,25,3,5,12,Approved,3.78
+Gamma Industries,rubber,92.03,1.8,3.45,27,3,3,19,Not Approved,3
+Gamma Industries,copper,30.95,1.6,6.35,20,6,6,16,Not Approved,5.02
+Delta Corp,steel,56.97,7.3,1.87,1,4,6,4,Not Approved,5.84
+Beta Traders,rubber,69.06,3.3,0.8,13,8,4,12,Approved with Deviation,4.96
+Epsilon Ltd,glass,79.15,7.8,1.39,5,2,8,7,Not Approved,5.56
+Delta Corp,glass,71.33,4,0.5,15,9,2,20,Approved with Deviation,5.38
+Epsilon Ltd,steel,71.67,5.1,5.17,14,4,9,16,Not Approved,5.66
+Alpha Supplies,rubber,48.47,1.1,6.99,30,6,1,11,Approved,2.87
+Delta Corp,glass,96.92,9.4,2.4,3,1,10,4,Not Approved,5.68
+Beta Traders,glass,10.58,4.6,4.22,26,7,6,3,Approved,4.7
+Delta Corp,copper,39.2,4,5.04,3,10,4,8,Approved,6.21
+Beta Traders,glass,91.04,7.8,7.36,14,9,8,9,Approved,5.99
+Epsilon Ltd,plastic,93.34,2.3,2.88,22,6,4,1,Approved,2.67
+Delta Corp,copper,78.95,5.8,2.59,12,4,1,13,Approved with Deviation,4.4
+Alpha Supplies,glass,45.91,4.5,1.92,7,8,9,9,Approved,6.47
+Alpha Supplies,steel,98.97,4.1,3,18,8,7,9,Approved,4.56
+Alpha Supplies,glass,55.38,2.1,4.28,14,2,4,16,Approved with Deviation,4.26
+Alpha Supplies,rubber,97.32,2.6,2.53,9,8,4,1,Approved,3.84
+Delta Corp,rubber,98.57,3.6,7.97,13,9,6,13,Approved with Deviation,5.1
+Beta Traders,rubber,12.29,3.8,7.76,11,3,10,11,Approved,6.12
+Gamma Industries,steel,97.44,9,2.04,1,2,10,14,Approved with Deviation,6.62
+Epsilon Ltd,copper,55.97,3.4,5.56,8,6,7,3,Approved,4.98
+Delta Corp,rubber,28.01,8,3.46,17,6,5,5,Not Approved,5.57
+Beta Traders,copper,89.31,3.4,3.2,3,8,6,1,Approved with Deviation,4.82
+Epsilon Ltd,steel,44.53,4.9,2.2,15,8,8,8,Not Approved,5.81
+Epsilon Ltd,copper,90.75,8.1,6.21,13,10,2,13,Not Approved,5.67
+Delta Corp,aluminum,45.32,5.5,2.17,3,1,6,20,Approved with Deviation,6.27
+Alpha Supplies,glass,61.15,5.2,2.41,16,10,5,18,Not Approved,6.16
+Delta Corp,aluminum,45.69,3.7,3,8,1,10,14,Approved with Deviation,5.72
+Gamma Industries,glass,44.83,1.3,7.29,25,3,7,19,Approved with Deviation,4.35
+Epsilon Ltd,steel,82.68,2.9,2.75,28,9,9,12,Not Approved,4.57
+Epsilon Ltd,plastic,50.66,9.9,6.02,3,6,1,13,Approved,6.55
+Delta Corp,rubber,41.18,5.1,3.66,16,8,5,7,Not Approved,5.31
+Alpha Supplies,copper,58.36,2,1.05,25,8,1,2,Approved,2.86
+Gamma Industries,copper,15.02,3.1,7.29,5,1,2,12,Approved with Deviation,4.91
+Beta Traders,glass,30.38,1,3.96,28,5,1,20,Not Approved,3.78
+Epsilon Ltd,copper,94.86,2.8,4.39,28,10,5,14,Approved with Deviation,4.07
+Delta Corp,plastic,93.32,1.9,5.04,10,6,9,1,Approved,4.14
+Alpha Supplies,rubber,89.03,5.2,6.52,10,4,3,5,Not Approved,3.96
+Delta Corp,rubber,51.98,7.5,3.13,3,4,3,18,Approved with Deviation,6.42
+Gamma Industries,glass,55.1,3.2,1.69,14,3,8,9,Approved,4.71
+Epsilon Ltd,plastic,19.48,9.7,6.54,28,2,2,7,Not Approved,4.41
+Delta Corp,rubber,52.54,1.9,6.75,19,5,1,14,Approved,3.78
+Delta Corp,plastic,93.42,3.1,5.42,16,5,7,8,Approved with Deviation,4.05
+Beta Traders,copper,14.79,9.5,6.83,24,9,8,7,Not Approved,6.65
+Epsilon Ltd,plastic,48.47,7.6,0.69,16,9,5,11,Approved,6.15
+Beta Traders,aluminum,89.69,6.6,2.46,14,3,2,16,Approved,4.49
+Alpha Supplies,copper,53.78,9.8,3.33,14,5,4,9,Approved,5.74
+Beta Traders,plastic,23.31,4.1,2.14,26,4,3,17,Approved,4.56
+Gamma Industries,plastic,26.09,7.7,5.3,15,5,6,10,Approved,6.05
+Alpha Supplies,rubber,60.58,5.5,6.4,26,3,4,17,Approved with Deviation,4.28
+Epsilon Ltd,plastic,26.76,1.6,1.98,29,2,5,4,Approved with Deviation,2.84
+Gamma Industries,aluminum,89.94,5.3,2.75,12,10,4,15,Not Approved,5.64
+Delta Corp,aluminum,58.04,5.3,4.09,16,2,4,6,Approved,3.97
+Delta Corp,glass,84.71,7.9,0.53,19,6,2,13,Approved with Deviation,4.72
+Alpha Supplies,steel,33.76,7.4,7.02,30,10,7,4,Not Approved,5.32
+Epsilon Ltd,aluminum,62.1,2.1,5.51,10,9,6,4,Not Approved,4.87
+Alpha Supplies,aluminum,10.24,7.6,4.15,27,9,6,9,Approved,5.99
+Beta Traders,steel,56.29,7.9,6.8,17,9,8,11,Approved with Deviation,6.48
+Gamma Industries,plastic,69.95,4.1,4.84,13,2,8,18,Approved with Deviation,5.25
+Gamma Industries,glass,75.38,8.7,6.02,30,4,4,16,Not Approved,4.51
+Alpha Supplies,plastic,36.01,7.4,7.91,13,8,2,8,Approved,5.67
+Delta Corp,aluminum,37.69,1,2.32,12,2,4,12,Not Approved,4.13
+Alpha Supplies,rubber,19.53,6.3,3.66,15,4,8,15,Approved,6.39
+Gamma Industries,rubber,49.74,5.7,2.5,28,6,3,4,Approved,3.68
+Gamma Industries,steel,21.19,8.7,7.74,26,3,6,13,Approved,5.51
+Beta Traders,copper,13.64,6.4,6.95,26,6,7,20,Approved with Deviation,6.29
+Beta Traders,glass,84.8,9.5,3.74,8,3,7,15,Approved with Deviation,6.22
+Alpha Supplies,copper,22.77,2.8,1.74,12,9,1,11,Not Approved,5.24
+Epsilon Ltd,copper,94.06,6.1,6.08,11,4,3,3,Approved,3.85
+Alpha Supplies,rubber,93.54,3.1,2.83,5,1,7,14,Approved with Deviation,4.63
+Gamma Industries,steel,85.58,6,5.1,25,1,2,20,Approved with Deviation,3.7
+Delta Corp,plastic,87.41,7,1.75,8,10,10,11,Not Approved,6.88
+Delta Corp,glass,22.52,9.3,5.11,10,1,4,4,Not Approved,5.41
+Delta Corp,glass,12.16,6.3,3.25,11,8,1,20,Approved,6.69
+Gamma Industries,glass,95.56,4,6.87,18,7,1,10,Approved,3.62
+Gamma Industries,copper,43.98,7.2,2.89,6,9,1,7,Approved,5.91
+Delta Corp,copper,19.91,1.5,3.82,3,6,8,17,Approved with Deviation,6.68
+Gamma Industries,copper,20.28,9.6,7.4,15,7,2,7,Not Approved,5.99
+Epsilon Ltd,plastic,93.17,9.4,5.77,11,5,5,11,Not Approved,5.57
+Delta Corp,rubber,11.32,3,2.08,2,4,2,3,Not Approved,4.92
+Alpha Supplies,steel,98.43,9.2,7.88,9,10,3,6,Approved with Deviation,5.66
+Beta Traders,copper,96.6,8.2,6.92,23,4,3,3,Approved,3.43
+Delta Corp,steel,96.4,3.7,0.93,13,6,9,1,Not Approved,4.25
+Gamma Industries,copper,14.56,1.6,2.5,1,1,2,9,Not Approved,4.66
+Epsilon Ltd,glass,55,3.4,3.23,7,10,1,11,Not Approved,5.36
+Gamma Industries,copper,17.39,4.7,4.18,15,3,7,17,Approved with Deviation,5.95
+Gamma Industries,plastic,72.49,4.9,7.45,16,5,3,14,Approved with Deviation,4.58
+Delta Corp,aluminum,65.56,8.7,1.73,15,5,1,12,Not Approved,5.06
+Epsilon Ltd,copper,76.64,6.2,4.59,26,4,7,9,Approved,4.18
+Delta Corp,plastic,90.98,4.1,3.48,22,7,10,12,Approved,4.94
+Gamma Industries,plastic,86.41,4.8,4.12,26,2,10,11,Not Approved,4.06
+Beta Traders,rubber,83.5,4.1,2.65,28,7,3,3,Not Approved,2.93
+Beta Traders,rubber,45.35,2.9,1.36,18,2,5,14,Approved,4.3
+Delta Corp,steel,75.33,6.6,1.29,9,3,2,12,Not Approved,4.74
+Gamma Industries,steel,89.25,5.9,3.38,14,9,10,16,Not Approved,6.46
+Gamma Industries,aluminum,27.41,5.8,7.77,27,3,3,5,Approved,3.72
+Epsilon Ltd,aluminum,39.71,2.9,7.34,2,3,2,19,Approved,5.53
+Beta Traders,copper,90.99,2.2,4.29,23,10,7,8,Approved with Deviation,4.19
+Beta Traders,copper,40.48,7.9,4.17,12,7,2,18,Not Approved,6.37
+Alpha Supplies,aluminum,60.19,1.6,5.09,5,6,1,5,Approved with Deviation,4.01
+Delta Corp,steel,39.2,3.6,1.16,1,3,7,11,Approved,5.89
+Alpha Supplies,copper,91.12,2.1,0.5,13,7,4,8,Approved with Deviation,3.94
+Beta Traders,plastic,23.5,4.2,4.55,20,4,5,4,Approved,4.3
+Epsilon Ltd,steel,89.5,3.1,5.93,17,10,10,16,Approved with Deviation,5.84
+Alpha Supplies,copper,22.43,1.8,7.53,11,4,6,20,Approved with Deviation,5.79
+Delta Corp,copper,15.91,7.9,3.54,9,7,2,5,Not Approved,5.97
+Alpha Supplies,aluminum,69.65,3.5,3.63,5,4,4,11,Approved,4.85
+Alpha Supplies,rubber,43.66,8.3,5.11,16,2,9,9,Not Approved,5.76
+Epsilon Ltd,steel,14.92,1.4,5.58,5,2,6,6,Approved with Deviation,4.87
+Gamma Industries,plastic,29.52,1.2,3.66,2,4,4,15,Approved with Deviation,5.49
+Gamma Industries,rubber,86.64,9,1.26,26,9,4,19,Approved,5.64
+Alpha Supplies,glass,82.97,5.8,1.5,4,6,4,3,Not Approved,4.87
+Epsilon Ltd,steel,59.12,1.3,3.17,7,5,1,16,Approved with Deviation,4.51
+Delta Corp,rubber,86.29,1.9,3.22,23,3,9,19,Not Approved,4.28
+Beta Traders,plastic,59.01,4.2,7.71,9,9,1,19,Approved with Deviation,5.78
+Epsilon Ltd,steel,11.59,6.6,3.03,16,9,3,19,Approved,6.8
+Gamma Industries,rubber,37.9,4.2,6.25,19,7,2,7,Approved with Deviation,4.38
+Delta Corp,glass,98.22,8.9,7.93,6,4,10,1,Not Approved,5.58
+Alpha Supplies,copper,52.68,7.7,7.99,4,7,10,14,Not Approved,7.58
+Delta Corp,copper,30.93,4.7,2.53,6,5,1,20,Approved with Deviation,5.98
+Gamma Industries,aluminum,66.1,3.3,5.53,25,9,7,12,Not Approved,4.8
+Beta Traders,copper,96.53,4.3,7.34,18,2,3,14,Not Approved,3.51
+Beta Traders,copper,70.41,9,4.92,11,8,10,6,Not Approved,6.66
+Gamma Industries,steel,60.02,2.7,7.05,15,3,7,13,Not Approved,4.61
+Epsilon Ltd,rubber,92.66,8,1.4,12,10,9,18,Not Approved,7.11
+Gamma Industries,glass,86.47,4.7,2.25,7,6,3,17,Approved,5.3
+Delta Corp,steel,88.18,1.1,0.73,7,1,9,16,Approved with Deviation,4.63
+Epsilon Ltd,steel,96.04,4.6,1.5,9,7,9,18,Not Approved,6.13
+Alpha Supplies,steel,53.24,1.5,3.56,8,1,8,18,Approved with Deviation,5.17
+Beta Traders,copper,32.95,3.3,6.79,25,7,10,8,Approved with Deviation,5.15
+Epsilon Ltd,copper,30.54,3.9,0.68,23,4,6,9,Approved with Deviation,4.46
+Delta Corp,steel,84.59,9.2,4.8,28,9,2,19,Approved,5.28
+Delta Corp,glass,27.13,7.3,4.09,30,3,2,7,Approved with Deviation,3.83
+Beta Traders,steel,90.34,2.2,3.85,14,1,6,8,Approved with Deviation,3.3
+Delta Corp,plastic,79.81,5.1,4.66,10,1,10,2,Approved with Deviation,4.46
+Epsilon Ltd,rubber,63.52,6.6,1.59,16,7,4,6,Approved with Deviation,4.9
+Epsilon Ltd,rubber,98.56,7,3.76,13,9,1,15,Approved with Deviation,5.18
+Gamma Industries,glass,86.31,2.4,1.08,27,5,5,9,Approved,3.06
+Gamma Industries,plastic,24.13,5.5,5.94,28,4,6,1,Not Approved,3.95
+Epsilon Ltd,glass,33.77,1.6,4.09,17,8,8,9,Approved,5.26
+Epsilon Ltd,aluminum,13.04,8.6,6.72,2,2,3,12,Approved,6.54
+Epsilon Ltd,glass,42.95,9.3,0.98,13,8,4,8,Approved,6.25
+Alpha Supplies,aluminum,64.4,1.6,1.64,9,4,5,5,Approved with Deviation,3.98
+Epsilon Ltd,glass,21.73,1.5,5.69,23,6,8,5,Approved,4.42
+Beta Traders,glass,93.13,4.3,1.35,4,5,8,1,Approved with Deviation,4.72
+Beta Traders,rubber,85.4,2,3.74,2,5,2,7,Approved with Deviation,4.06
+Alpha Supplies,steel,46.67,2.4,4.61,26,7,1,19,Not Approved,4.17
+Beta Traders,rubber,40.43,6.9,4.44,25,3,1,5,Approved with Deviation,3.58
+Epsilon Ltd,plastic,94.05,7.3,1.08,23,7,7,17,Approved with Deviation,5.39
+Delta Corp,glass,30.05,5.6,2.69,18,8,9,19,Approved with Deviation,6.94
+Gamma Industries,glass,61.99,7.5,1.99,30,10,6,12,Approved with Deviation,5.37
+Beta Traders,copper,19.34,7.7,0.58,8,1,5,12,Not Approved,6.02
+Delta Corp,plastic,80.27,9.4,3.14,5,7,10,3,Approved with Deviation,6.62
+Epsilon Ltd,copper,82.54,3.9,7.24,12,8,10,8,Approved,5.54
+Alpha Supplies,steel,10.01,5.7,6.03,6,7,7,20,Approved,7.69
+Epsilon Ltd,copper,25.03,2.3,0.85,11,2,7,15,Not Approved,5.33
+Gamma Industries,rubber,10.01,7.1,2.86,13,2,10,4,Approved with Deviation,6
+Epsilon Ltd,aluminum,41.99,3.5,4.96,10,3,7,18,Approved,5.75
+Beta Traders,copper,13.75,5.1,6.98,19,1,5,1,Not Approved,4.02
+Gamma Industries,steel,83.16,5.8,3.58,6,3,5,9,Not Approved,4.89
+Gamma Industries,rubber,83.76,8.9,7.62,24,10,5,19,Approved with Deviation,6.1
+Epsilon Ltd,glass,81.32,1.8,1.19,10,4,1,16,Approved with Deviation,3.92
+Gamma Industries,plastic,41.57,1.1,7.3,9,5,10,4,Not Approved,5.05
+Epsilon Ltd,plastic,40.3,7.2,0.53,25,10,2,15,Not Approved,5.59
+Epsilon Ltd,rubber,24.79,3.1,5.46,11,5,7,14,Approved with Deviation,5.86
+Delta Corp,aluminum,74.85,1.3,5.45,29,1,2,10,Approved with Deviation,1.9
+Beta Traders,steel,50.8,4.2,5.03,24,9,3,4,Approved,4.08
+Alpha Supplies,rubber,14.87,4.4,3.96,19,10,7,12,Approved,6.34
+Delta Corp,aluminum,42.69,2.3,7.8,16,1,4,3,Approved with Deviation,3.23
+Epsilon Ltd,plastic,77.73,2.9,6.15,6,4,3,19,Not Approved,4.99
+Gamma Industries,aluminum,41.74,8.3,3.16,11,5,6,14,Approved,6.5
+Beta Traders,plastic,30.35,3.6,4.77,25,5,2,8,Not Approved,3.75
+Beta Traders,rubber,40.07,4.2,5.79,6,2,8,14,Not Approved,5.89
+Beta Traders,copper,17.72,6,4.45,25,8,7,1,Not Approved,5.09
+Gamma Industries,plastic,85.05,8.9,4.5,8,10,6,17,Approved with Deviation,7.15
+Gamma Industries,plastic,28.61,7.6,0.68,3,3,9,17,Approved with Deviation,7.47
+Delta Corp,rubber,93.82,5.7,1.12,29,8,10,14,Not Approved,5.05
+Epsilon Ltd,plastic,96.22,9.9,7.47,12,3,1,16,Not Approved,5.04
+Alpha Supplies,steel,28.55,7.3,3.33,11,2,8,18,Not Approved,6.65
+Gamma Industries,rubber,19.04,2.5,2.87,25,3,4,4,Approved,3.4
+Beta Traders,copper,61.87,2,3.79,22,5,7,14,Approved,4.36
+Gamma Industries,rubber,81.97,9.8,2.96,27,7,8,1,Approved,4.76
+Delta Corp,plastic,68.17,8.1,2.17,7,1,9,4,Approved,5.43
+Epsilon Ltd,rubber,37.75,4.9,5.02,17,5,10,3,Approved,5.26
+Epsilon Ltd,steel,23.32,9.9,6.28,10,8,2,9,Approved with Deviation,6.64
+Epsilon Ltd,steel,43.02,2.1,5.38,11,2,2,3,Not Approved,3.37
+Epsilon Ltd,rubber,25.52,2.6,3.11,6,10,4,17,Approved,6.61
+Alpha Supplies,copper,56.1,9.2,7.35,26,9,5,8,Approved with Deviation,5.47
+Gamma Industries,glass,67.81,2.4,1.06,17,6,9,3,Approved with Deviation,4.3
+Epsilon Ltd,rubber,46.12,9.9,4.01,15,3,6,4,Approved with Deviation,5.44
+Epsilon Ltd,copper,83.79,4,5.6,29,6,3,11,Not Approved,3.28
+Epsilon Ltd,copper,42.68,8.2,1.35,9,6,4,3,Not Approved,5.62
+Delta Corp,copper,10.78,6.4,1.07,21,6,7,15,Approved with Deviation,6.29
+Gamma Industries,glass,95.99,5.4,3.99,13,3,3,5,Not Approved,3.55
+Delta Corp,steel,17.51,5.2,2.87,25,4,2,7,Not Approved,4.04
+Gamma Industries,rubber,95.77,8.5,2.88,28,1,6,2,Approved with Deviation,3.1
+Alpha Supplies,copper,69.07,9.4,7.04,23,9,5,9,Approved with Deviation,5.59
+Beta Traders,rubber,84.86,5.2,7.33,28,2,3,13,Not Approved,3.13
+Beta Traders,rubber,41.75,5.6,6.21,9,9,10,17,Not Approved,7.52
+Alpha Supplies,copper,32,6.8,6.52,8,7,6,18,Approved,7.15
+Epsilon Ltd,aluminum,28.67,5.7,1.59,2,9,1,5,Approved,5.95
+Beta Traders,copper,90.26,5.6,4.24,12,9,3,14,Not Approved,5.32
+Beta Traders,glass,83.21,2,6.03,24,9,4,14,Not Approved,4.05
+Gamma Industries,copper,85.09,1.2,6.02,7,7,2,19,Approved with Deviation,4.77
+Epsilon Ltd,copper,55.38,4.9,1.74,27,9,7,4,Not Approved,4.55
+Alpha Supplies,plastic,50.4,7.8,7.16,17,2,10,16,Approved,6.17
+Delta Corp,steel,19.52,8,4.83,21,1,4,2,Approved,4.31
+Gamma Industries,rubber,49.79,1.4,7.66,10,3,5,16,Not Approved,4.77
+Beta Traders,aluminum,29.49,8.6,5.79,14,5,1,10,Approved with Deviation,5.49
+Epsilon Ltd,rubber,14.55,2.9,3.4,5,6,3,9,Approved with Deviation,5.55
+Alpha Supplies,copper,59.29,2.9,1.89,25,1,10,13,Not Approved,4.15
+Beta Traders,aluminum,17.67,6.1,2.61,29,1,6,10,Not Approved,4.32
+Gamma Industries,rubber,43.88,9.3,6.54,8,7,7,2,Approved,6.42
+Delta Corp,steel,65.02,7.6,5.16,6,10,7,4,Approved,6.49
+Gamma Industries,aluminum,96.87,8,0.5,13,4,9,12,Approved with Deviation,5.63
+Delta Corp,glass,24.32,2.8,6.18,24,6,5,8,Approved,4.35
+Alpha Supplies,steel,16.3,2.9,3.11,26,8,8,7,Approved,5.03
+Epsilon Ltd,glass,73.24,5.3,1.43,16,6,3,4,Approved,4.04
